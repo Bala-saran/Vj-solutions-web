@@ -1,6 +1,15 @@
 {
- "updated": "2026-11-29T05:29:05.916Z",
+ "updated": "2026-11-29T15:00:37.733Z",
  "articles": [
+  {
+   "id": "7c0a91ae8467",
+   "title": "Poetry for Engineers: Prompt Engineering for Odysseus",
+   "summary": "I. Odysseus asks the oracle: Shortest route to Ithaca? Avoid Cyclops. Avoid Sirens. Prefer ferries with Wi-Fi. The oracle thinks for three seconds: Recalculating... Thinking... Would you like a more scenic route? II. Odysseus tries again: Tell me what lies beyond the known world. The oracle offers t",
+   "url": "https://spectrum.ieee.org/poetry-for-engineers-odysseus",
+   "source": "IEEE Spectrum",
+   "category": "Robotics and Automation",
+   "published": "2026-11-28T14:00:01.000Z"
+  },
   {
    "id": "0f9957586415",
    "title": "This ER Doctor Became a Hospital’s First Clinical AI Engineer",
@@ -3591,92 +3600,83 @@
    "source": "arXiv cs.AI",
    "category": "AI Research",
    "published": "2026-11-27T05:00:00.000Z"
-  },
-  {
-   "id": "4f8a4b9b16a7",
-   "title": "ASTERISM: Do Multimodal LLMs Actually Look at All the Images?",
-   "summary": "arXiv:2611.32316v2 Announce Type: replace-cross Abstract: Multi-image benchmarks aim to test whether a multimodal large language model (MLLM) combines evidence across images, but many of their items can be answered from a single image. Across about 33k items from 19 public benchmarks, our audit and ",
-   "url": "https://arxiv.org/abs/2611.32316",
-   "source": "arXiv cs.AI",
-   "category": "AI Research",
-   "published": "2026-11-27T05:00:00.000Z"
   }
  ],
  "sources": {
   "aws-ml": {
    "ok": true,
    "count": 20,
-   "at": "2026-11-29T05:29:05.374Z"
+   "at": "2026-11-29T15:00:37.142Z"
   },
   "arxiv-ai": {
    "ok": true,
    "count": 0,
-   "at": "2026-11-29T05:29:05.375Z"
+   "at": "2026-11-29T15:00:37.143Z"
   },
   "huggingface": {
    "ok": true,
    "count": 919,
-   "at": "2026-11-29T05:29:05.373Z"
+   "at": "2026-11-29T15:00:37.141Z"
   },
   "github": {
    "ok": true,
    "count": 10,
-   "at": "2026-11-29T05:29:05.376Z"
+   "at": "2026-11-29T15:00:37.144Z"
   },
   "openai": {
    "ok": true,
    "count": 1430,
-   "at": "2026-11-29T05:29:05.327Z"
+   "at": "2026-11-29T15:00:37.114Z"
   },
   "meta-eng": {
    "ok": true,
    "count": 9,
-   "at": "2026-11-29T05:29:05.378Z"
+   "at": "2026-11-29T15:00:37.146Z"
   },
   "ars": {
    "ok": true,
    "count": 20,
-   "at": "2026-11-29T05:29:05.385Z"
+   "at": "2026-11-29T15:00:37.151Z"
   },
   "aws": {
    "ok": true,
    "count": 20,
-   "at": "2026-11-29T05:29:05.382Z"
+   "at": "2026-11-29T15:00:37.149Z"
   },
   "ieee": {
    "ok": true,
    "count": 30,
-   "at": "2026-11-29T05:29:05.384Z"
+   "at": "2026-11-29T15:00:37.151Z"
   },
   "mit-tr": {
    "ok": true,
    "count": 10,
-   "at": "2026-11-29T05:29:05.384Z"
+   "at": "2026-11-29T15:00:37.151Z"
   },
   "cloudflare": {
    "ok": true,
    "count": 20,
-   "at": "2026-11-29T05:29:05.383Z"
+   "at": "2026-11-29T15:00:37.150Z"
   },
   "cisa": {
    "ok": true,
    "count": 30,
-   "at": "2026-11-29T05:29:05.379Z"
+   "at": "2026-11-29T15:00:37.147Z"
   },
   "krebs": {
    "ok": true,
    "count": 10,
-   "at": "2026-11-29T05:29:05.380Z"
+   "at": "2026-11-29T15:00:37.148Z"
   },
   "google-ai": {
    "ok": true,
    "count": 20,
-   "at": "2026-11-29T05:29:05.371Z"
+   "at": "2026-11-29T15:00:37.140Z"
   },
   "android": {
    "ok": true,
    "count": 20,
-   "at": "2026-11-29T05:29:05.383Z"
+   "at": "2026-11-29T15:00:37.150Z"
   }
  }
 }
