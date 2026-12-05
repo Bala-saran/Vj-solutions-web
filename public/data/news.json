@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T15:11:09.431Z",
+ "updated": "2026-12-05T23:48:37.589Z",
  "articles": [
   {
    "id": "ad8ab30bcfe6",
@@ -9,6 +9,15 @@
    "source": "IEEE Spectrum",
    "category": "Robotics and Automation",
    "published": "2026-12-05T14:00:01.000Z"
+  },
+  {
+   "id": "819f28e69b8a",
+   "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
+   "summary": "OpenAI and Anthropic report weaknesses in some cryptography used online and support faster adoption of NIST’s post-quantum standards, which are unaffected.",
+   "url": "https://openai.com/index/joint-statement-recent-advances-cryptography",
+   "source": "OpenAI News",
+   "category": "Artificial Intelligence",
+   "published": "2026-12-05T09:00:00.000Z"
   },
   {
    "id": "0b1da702bef1",
@@ -3591,92 +3600,83 @@
    "source": "arXiv cs.AI",
    "category": "AI Research",
    "published": "2026-12-04T05:00:00.000Z"
-  },
-  {
-   "id": "7f39161661c9",
-   "title": "FVH-Bench: Evaluating Image Generator Safety Beyond Overtly Harmful Imagery",
-   "summary": "arXiv:2610.37722v2 Announce Type: replace-cross Abstract: Modern image generators can produce complex visual artifacts, including diagrams, interfaces, and records that combine text, graphics, and layout to convey detailed information. They may refuse requests for overtly harmful imagery yet still g",
-   "url": "https://arxiv.org/abs/2610.37722",
-   "source": "arXiv cs.AI",
-   "category": "AI Research",
-   "published": "2026-12-04T05:00:00.000Z"
   }
  ],
  "sources": {
   "aws-ml": {
    "ok": true,
    "count": 20,
-   "at": "2026-12-05T15:11:08.789Z"
+   "at": "2026-12-05T23:48:36.444Z"
   },
   "arxiv-ai": {
    "ok": true,
    "count": 0,
-   "at": "2026-12-05T15:11:08.789Z"
+   "at": "2026-12-05T23:48:36.445Z"
   },
   "huggingface": {
    "ok": true,
    "count": 928,
-   "at": "2026-12-05T15:11:08.787Z"
+   "at": "2026-12-05T23:48:36.443Z"
   },
   "github": {
    "ok": true,
    "count": 10,
-   "at": "2026-12-05T15:11:08.790Z"
+   "at": "2026-12-05T23:48:36.446Z"
   },
   "openai": {
    "ok": true,
-   "count": 1446,
-   "at": "2026-12-05T15:11:08.768Z"
+   "count": 1447,
+   "at": "2026-12-05T23:48:36.412Z"
   },
   "meta-eng": {
    "ok": true,
    "count": 9,
-   "at": "2026-12-05T15:11:08.792Z"
+   "at": "2026-12-05T23:48:36.448Z"
   },
   "ars": {
    "ok": true,
    "count": 20,
-   "at": "2026-12-05T15:11:08.796Z"
+   "at": "2026-12-05T23:48:36.455Z"
   },
   "aws": {
    "ok": true,
    "count": 20,
-   "at": "2026-12-05T15:11:08.794Z"
+   "at": "2026-12-05T23:48:36.452Z"
   },
   "ieee": {
    "ok": true,
    "count": 30,
-   "at": "2026-12-05T15:11:08.795Z"
+   "at": "2026-12-05T23:48:36.454Z"
   },
   "mit-tr": {
    "ok": true,
    "count": 10,
-   "at": "2026-12-05T15:11:08.795Z"
+   "at": "2026-12-05T23:48:36.454Z"
   },
   "cloudflare": {
    "ok": true,
    "count": 20,
-   "at": "2026-12-05T15:11:08.794Z"
+   "at": "2026-12-05T23:48:36.452Z"
   },
   "cisa": {
    "ok": true,
    "count": 30,
-   "at": "2026-12-05T15:11:08.792Z"
+   "at": "2026-12-05T23:48:36.449Z"
   },
   "krebs": {
    "ok": true,
    "count": 10,
-   "at": "2026-12-05T15:11:08.793Z"
+   "at": "2026-12-05T23:48:36.450Z"
   },
   "google-ai": {
    "ok": true,
    "count": 20,
-   "at": "2026-12-05T15:11:08.787Z"
+   "at": "2026-12-05T23:48:36.442Z"
   },
   "android": {
    "ok": true,
    "count": 20,
-   "at": "2026-12-05T15:11:08.795Z"
+   "at": "2026-12-05T23:48:36.453Z"
   }
  }
 }
