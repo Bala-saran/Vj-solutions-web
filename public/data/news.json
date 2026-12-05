@@ -1,6 +1,15 @@
 {
- "updated": "2026-12-05T00:38:03.607Z",
+ "updated": "2026-12-05T15:11:09.431Z",
  "articles": [
+  {
+   "id": "ad8ab30bcfe6",
+   "title": "The Ups and Downs of Robot Sounds",
+   "summary": "Some of the most beloved robots of science fiction don’t use speech to communicate. Instead, robots like R2-D2, WALL-E, and Iron Giant rely on functional sounds (beeps, whirs), transformative sounds (altered versions of other sounds), and emotional sounds (melodic patterns that signal feelings like ",
+   "url": "https://spectrum.ieee.org/robot-sounds",
+   "source": "IEEE Spectrum",
+   "category": "Robotics and Automation",
+   "published": "2026-12-05T14:00:01.000Z"
+  },
   {
    "id": "0b1da702bef1",
    "title": "Meta Long Memory Search Modeling: How Meta Is Scaling Extended History Context for Ads Recommendation Modeling",
@@ -3591,92 +3600,83 @@
    "source": "arXiv cs.AI",
    "category": "AI Research",
    "published": "2026-12-04T05:00:00.000Z"
-  },
-  {
-   "id": "a73447233668",
-   "title": "TailSteer: Trajectory-Tail Steering for Drift-Resistant Multi-turn Image Editing",
-   "summary": "arXiv:2611.06741v2 Announce Type: replace-cross Abstract: Strong single-turn editing performance does not guarantee reliable multi-turn interaction: as edited outputs are repeatedly reused, small unintended changes can accumulate into severe visual drift. This long-term drift is often mitigated thro",
-   "url": "https://arxiv.org/abs/2611.06741",
-   "source": "arXiv cs.AI",
-   "category": "AI Research",
-   "published": "2026-12-04T05:00:00.000Z"
   }
  ],
  "sources": {
   "aws-ml": {
    "ok": true,
    "count": 20,
-   "at": "2026-12-05T00:38:02.957Z"
+   "at": "2026-12-05T15:11:08.789Z"
   },
   "arxiv-ai": {
    "ok": true,
-   "count": 419,
-   "at": "2026-12-05T00:38:02.958Z"
+   "count": 0,
+   "at": "2026-12-05T15:11:08.789Z"
   },
   "huggingface": {
    "ok": true,
    "count": 928,
-   "at": "2026-12-05T00:38:02.956Z"
+   "at": "2026-12-05T15:11:08.787Z"
   },
   "github": {
    "ok": true,
    "count": 10,
-   "at": "2026-12-05T00:38:02.959Z"
+   "at": "2026-12-05T15:11:08.790Z"
   },
   "openai": {
    "ok": true,
    "count": 1446,
-   "at": "2026-12-05T00:38:02.934Z"
+   "at": "2026-12-05T15:11:08.768Z"
   },
   "meta-eng": {
    "ok": true,
    "count": 9,
-   "at": "2026-12-05T00:38:02.960Z"
+   "at": "2026-12-05T15:11:08.792Z"
   },
   "ars": {
    "ok": true,
    "count": 20,
-   "at": "2026-12-05T00:38:02.965Z"
+   "at": "2026-12-05T15:11:08.796Z"
   },
   "aws": {
    "ok": true,
    "count": 20,
-   "at": "2026-12-05T00:38:02.963Z"
+   "at": "2026-12-05T15:11:08.794Z"
   },
   "ieee": {
    "ok": true,
    "count": 30,
-   "at": "2026-12-05T00:38:02.965Z"
+   "at": "2026-12-05T15:11:08.795Z"
   },
   "mit-tr": {
    "ok": true,
    "count": 10,
-   "at": "2026-12-05T00:38:02.965Z"
+   "at": "2026-12-05T15:11:08.795Z"
   },
   "cloudflare": {
    "ok": true,
    "count": 20,
-   "at": "2026-12-05T00:38:02.964Z"
+   "at": "2026-12-05T15:11:08.794Z"
   },
   "cisa": {
    "ok": true,
    "count": 30,
-   "at": "2026-12-05T00:38:02.960Z"
+   "at": "2026-12-05T15:11:08.792Z"
   },
   "krebs": {
    "ok": true,
    "count": 10,
-   "at": "2026-12-05T00:38:02.962Z"
+   "at": "2026-12-05T15:11:08.793Z"
   },
   "google-ai": {
    "ok": true,
    "count": 20,
-   "at": "2026-12-05T00:38:02.955Z"
+   "at": "2026-12-05T15:11:08.787Z"
   },
   "android": {
    "ok": true,
    "count": 20,
-   "at": "2026-12-05T00:38:02.964Z"
+   "at": "2026-12-05T15:11:08.795Z"
   }
  }
 }
