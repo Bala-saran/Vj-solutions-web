@@ -1,6 +1,69 @@
 {
- "updated": "2026-12-04T12:51:41.703Z",
+ "updated": "2026-12-05T00:38:03.607Z",
  "articles": [
+  {
+   "id": "0b1da702bef1",
+   "title": "Meta Long Memory Search Modeling: How Meta Is Scaling Extended History Context for Ads Recommendation Modeling",
+   "summary": "Meta Long Memory Search Modeling is Meta’s machine learning (ML) technology that leverages longer user engagement history to improve ads recommendations and deliver value to people and our advertisers. This modeling approach adapts retrieval-augmented generation (RAG) techniques from large language ",
+   "url": "https://engineering.fb.com/2026/12/04/ml-applications/meta-long-memory-search/",
+   "source": "Engineering at Meta",
+   "category": "Machine Learning",
+   "published": "2026-12-04T18:56:54.000Z"
+  },
+  {
+   "id": "9d2088865661",
+   "title": "Expanding AI access for California’s public servants",
+   "summary": "Eligible California state and local agencies can get ChatGPT Enterprise with no monthly platform fee per user and 50% off usage. Learn how to request a quote.",
+   "url": "https://openai.com/index/expanding-ai-access-california-government",
+   "source": "OpenAI News",
+   "category": "Artificial Intelligence",
+   "published": "2026-12-04T16:00:00.000Z"
+  },
+  {
+   "id": "f3f1592bf6a2",
+   "title": "Monitor AWS Quick and Kiro usage and adoption across your organization",
+   "summary": "AWS Quick provides native usage datasets that record who uses Quick and Kiro, how much, and where agent hours go. This post shows how to set up the four usage datasets, ask questions about them in plain language, control who can read them, and extend them with Kiro and organizational data.",
+   "url": "https://aws.amazon.com/blogs/machine-learning/monitor-aws-quick-and-kiro-usage-and-adoption-across-your-organization/",
+   "source": "AWS Machine Learning Blog",
+   "category": "Data Science",
+   "published": "2026-12-04T15:47:36.000Z"
+  },
+  {
+   "id": "294380d1fa5d",
+   "title": "Ash: a leading Physical AI model built for the edge",
+   "summary": "",
+   "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model",
+   "source": "Hugging Face Blog",
+   "category": "Machine Learning",
+   "published": "2026-12-04T15:30:06.000Z"
+  },
+  {
+   "id": "977b13d55e77",
+   "title": "Anthropic’s Claude Still Falls for Old Jailbreak Exploits",
+   "summary": "Last month, I was watching news of Anthropic’s initial public offering with a mix of awe and trepidation. Awe because this was the biggest IPO in history, valuing the company at a trillion and a half dollars; trepidation because of my security concerns with chatbots in general, and Claude in particu",
+   "url": "https://spectrum.ieee.org/anthropic-ipo-security",
+   "source": "IEEE Spectrum",
+   "category": "Cybersecurity",
+   "published": "2026-12-04T14:00:01.000Z"
+  },
+  {
+   "id": "991c0bb33808",
+   "title": "The Download: Air-breathing satellites and AI&#8217;s drug industry takeover",
+   "summary": "This is today&#8217;s edition of The Download, our weekday newsletter that provides a daily dose of what&#8217;s going on in the world of technology. Air-breathing engines are in a race for the lowest Earth orbits An international race is on for dominion over very low Earth orbit, the region of spac",
+   "url": "https://www.technologyreview.com/2026/12/04/1150892/the-download-air-breathing-satellites-ai-drug-industry/",
+   "source": "MIT Technology Review",
+   "category": "Artificial Intelligence",
+   "published": "2026-12-04T13:10:00.000Z"
+  },
+  {
+   "id": "e5bffe57f495",
+   "title": "CISA Adds Three Known Exploited Vulnerabilities to Catalog",
+   "summary": "CISA has added three new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2026-80325 Ping Identity PingIDM Incorrect Permission Assignment for Critical Resource Vulnerability CVE-2026-80326 Ping Identity PingIDM Improper Preservatio",
+   "url": "https://www.cisa.gov/news-events/alerts/2026/12/04/cisa-adds-three-known-exploited-vulnerabilities-catalog",
+   "source": "CISA Advisories",
+   "category": "Cybersecurity",
+   "published": "2026-12-04T12:00:00.000Z"
+  },
   {
    "id": "81df4b47cf7a",
    "title": "Here’s how AI is hijacking the drug industry from the inside",
@@ -3537,146 +3600,83 @@
    "source": "arXiv cs.AI",
    "category": "AI Research",
    "published": "2026-12-04T05:00:00.000Z"
-  },
-  {
-   "id": "7a3c0dbcfe26",
-   "title": "The price of knowing how a network computes",
-   "summary": "arXiv:2611.08469v3 Announce Type: replace-cross Abstract: Whether an artificial neural network is safe, correctly explained or conscious depends on how it computes, not only on what it outputs. Such claims are tested by intervening on internal components, but no theory says which a finite experiment",
-   "url": "https://arxiv.org/abs/2611.08469",
-   "source": "arXiv cs.AI",
-   "category": "AI Research",
-   "published": "2026-12-04T05:00:00.000Z"
-  },
-  {
-   "id": "29f8cd1f7ad4",
-   "title": "Subliminal Learning in Vision-Language Models",
-   "summary": "arXiv:2611.08538v2 Announce Type: replace-cross Abstract: Subliminal learning is a phenomenon in large language models (LLMs) where a teacher passes a hidden preference to a student through training data unrelated to that preference. We study whether subliminal learning also occurs in vision-languag",
-   "url": "https://arxiv.org/abs/2611.08538",
-   "source": "arXiv cs.AI",
-   "category": "AI Research",
-   "published": "2026-12-04T05:00:00.000Z"
-  },
-  {
-   "id": "b90cd7aa3670",
-   "title": "TLRS-DPO: Token-Level Risk Scoring for Better Direct Preference Optimization",
-   "summary": "arXiv:2611.11232v2 Announce Type: replace-cross Abstract: Direct Preference Optimization (DPO) is a simple and widely used alternative to RLHF for aligning large language models (LLMs), but its sequence-level objective cannot precisely locate or suppress the local patterns that make an otherwise acc",
-   "url": "https://arxiv.org/abs/2611.11232",
-   "source": "arXiv cs.AI",
-   "category": "AI Research",
-   "published": "2026-12-04T05:00:00.000Z"
-  },
-  {
-   "id": "e06f8a425c48",
-   "title": "ErosionBench: Probing Alignment Decay in Enterprise Multi-Agent Systems",
-   "summary": "arXiv:2611.11266v2 Announce Type: replace-cross Abstract: As enterprises delegate consequential work to multi-agent language-model systems, benign-looking requests can escalate into unsafe actions as they propagate across sessions through poisoned shared state, long-context documents, and trusted pe",
-   "url": "https://arxiv.org/abs/2611.11266",
-   "source": "arXiv cs.AI",
-   "category": "AI Research",
-   "published": "2026-12-04T05:00:00.000Z"
-  },
-  {
-   "id": "244054ed4b8f",
-   "title": "Eco3R: Pinned-Key Inference for Efficient and Streamable Feed-Forward 3D Reconstruction from Long Videos",
-   "summary": "arXiv:2611.18099v3 Announce Type: replace-cross Abstract: Feed-forward multi-view Transformers such as VGGT recover camera poses and scene geometry in a single forward pass, but their cross-frame attention scales quadratically with the number of frames, while reconstruction accuracy degrades on long",
-   "url": "https://arxiv.org/abs/2611.18099",
-   "source": "arXiv cs.AI",
-   "category": "AI Research",
-   "published": "2026-12-04T05:00:00.000Z"
-  },
-  {
-   "id": "5b84507c6dd3",
-   "title": "Reusing formal Vlasov-Maxwell proofs to audit plasma simulations",
-   "summary": "arXiv:2611.23319v2 Announce Type: replace-cross Abstract: Three-dimensional relativistic plasma equations rarely admit exact nonlinear solutions. Code verification therefore relies on global energy and mass conservation. Here we turn machine-checked lemmas from a Lean 4 Vlasov-Maxwell library into i",
-   "url": "https://arxiv.org/abs/2611.23319",
-   "source": "arXiv cs.AI",
-   "category": "AI Research",
-   "published": "2026-12-04T05:00:00.000Z"
-  },
-  {
-   "id": "273ce5e5c457",
-   "title": "NullTok: empirical-null token selection for training-free long video understanding",
-   "summary": "arXiv:2611.23881v2 Announce Type: replace-cross Abstract: Long video understanding remains a daunting challenge for existing multimodal large language models (MLLMs), mainly due to the large number of visual tokens accumulated in long videos. Currently, frame selection and token selection are two ma",
-   "url": "https://arxiv.org/abs/2611.23881",
-   "source": "arXiv cs.AI",
-   "category": "AI Research",
-   "published": "2026-12-04T05:00:00.000Z"
   }
  ],
  "sources": {
   "aws-ml": {
    "ok": true,
    "count": 20,
-   "at": "2026-12-04T12:51:40.986Z"
+   "at": "2026-12-05T00:38:02.957Z"
   },
   "arxiv-ai": {
    "ok": true,
    "count": 419,
-   "at": "2026-12-04T12:51:40.987Z"
+   "at": "2026-12-05T00:38:02.958Z"
   },
   "huggingface": {
    "ok": true,
-   "count": 927,
-   "at": "2026-12-04T12:51:40.985Z"
+   "count": 928,
+   "at": "2026-12-05T00:38:02.956Z"
   },
   "github": {
    "ok": true,
    "count": 10,
-   "at": "2026-12-04T12:51:40.988Z"
+   "at": "2026-12-05T00:38:02.959Z"
   },
   "openai": {
    "ok": true,
-   "count": 1444,
-   "at": "2026-12-04T12:51:40.962Z"
+   "count": 1446,
+   "at": "2026-12-05T00:38:02.934Z"
   },
   "meta-eng": {
    "ok": true,
    "count": 9,
-   "at": "2026-12-04T12:51:40.988Z"
+   "at": "2026-12-05T00:38:02.960Z"
   },
   "ars": {
    "ok": true,
    "count": 20,
-   "at": "2026-12-04T12:51:40.994Z"
+   "at": "2026-12-05T00:38:02.965Z"
   },
   "aws": {
    "ok": true,
    "count": 20,
-   "at": "2026-12-04T12:51:40.992Z"
+   "at": "2026-12-05T00:38:02.963Z"
   },
   "ieee": {
    "ok": true,
    "count": 30,
-   "at": "2026-12-04T12:51:40.994Z"
+   "at": "2026-12-05T00:38:02.965Z"
   },
   "mit-tr": {
    "ok": true,
    "count": 10,
-   "at": "2026-12-04T12:51:40.993Z"
+   "at": "2026-12-05T00:38:02.965Z"
   },
   "cloudflare": {
    "ok": true,
    "count": 20,
-   "at": "2026-12-04T12:51:40.992Z"
+   "at": "2026-12-05T00:38:02.964Z"
   },
   "cisa": {
    "ok": true,
    "count": 30,
-   "at": "2026-12-04T12:51:40.990Z"
+   "at": "2026-12-05T00:38:02.960Z"
   },
   "krebs": {
    "ok": true,
    "count": 10,
-   "at": "2026-12-04T12:51:40.991Z"
+   "at": "2026-12-05T00:38:02.962Z"
   },
   "google-ai": {
    "ok": true,
    "count": 20,
-   "at": "2026-12-04T12:51:40.984Z"
+   "at": "2026-12-05T00:38:02.955Z"
   },
   "android": {
    "ok": true,
    "count": 20,
-   "at": "2026-12-04T12:51:40.993Z"
+   "at": "2026-12-05T00:38:02.964Z"
   }
  }
 }
