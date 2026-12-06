@@ -38,3 +38,10 @@ Not included (no internet access in the build environment). To add: put licensed
 ## Morphing Matter hero (added)
 `src/components/MorphingMatter.tsx` replaces the previous hero visual on the home page (`src/app/page.tsx`, hero section only; `HeroHead.tsx` is left in the repo but no longer used). A liquid-chrome body (vertex-shader displacement, smooth normals), three flowing ribbons and a light particle shell. Scroll through the pinned hero (200svh) moves through three stages: liquid form, flowing ribbons, sculpted structure. CSS poster orb shows until the first WebGL frame; the poster stays if WebGL is unavailable; prefers-reduced-motion renders a still frame and does not animate; mobile uses a lighter mesh, fewer particles and 2 ribbons.
 Run: `npm ci && npm run dev` (or `npm run build` → static export in `out/`).
+
+## GitHub projects sync ("More from GitHub" on /projects)
+- `.github/workflows/deploy.yml` (already every 6 hours) runs `npm run projects:fetch` → `public/data/github-projects.json` (public REST API, ETag, retries; a failure keeps the previous file), commits only if changed, then builds and deploys. Vercel also redeploys on that commit.
+- Build-time data only: no browser calls to the GitHub API, no tokens in the site. The optional `GITHUB_TOKEN` is the workflow's built-in one and only raises the rate limit.
+- Forks, archived and empty repos, the `<user>/<user>` profile repo, repos listed in `exclude`, and repos already shown as curated creations (matched by their `link`, or by name) are hidden.
+- Control it in `src/data/github-config.ts` (`featured` with custom description/demo/order, `exclude`, `includeForks`, category rules). The sync never writes that file. The four curated creations in `src/data/site.ts` and their /projects/[slug] pages are untouched; synced repos link straight to GitHub and get no detail page.
+- Tests: `npm run projects:test`. First sync: Actions → "Refresh news and deploy to GitHub Pages" → Run workflow (until then the block shows an empty-state message and the home page shows no "+N more" link).

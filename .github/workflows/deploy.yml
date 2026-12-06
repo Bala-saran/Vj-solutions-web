@@ -18,11 +18,17 @@ jobs:
       - name: Fetch news (a failure keeps the previous data)
         run: npm run news:fetch
         continue-on-error: true
-      - name: Commit news data only when it changed
+      - run: npm run projects:test
+      - name: Sync GitHub projects (a failure keeps the previous data)
+        run: npm run projects:fetch
+        continue-on-error: true
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+      - name: Commit news and GitHub project data only when changed
         run: |
           git config user.name "news-bot"; git config user.email "news-bot@users.noreply.github.com"
-          git add public/data/news.json
-          if git diff --cached --quiet; then echo "no change"; else git commit -m "chore: refresh news"; git pull --rebase; git push; fi
+          git add public/data/news.json public/data/github-projects.json
+          if git diff --cached --quiet; then echo "no change"; else git commit -m "chore: refresh news and GitHub projects"; git pull --rebase; git push; fi
       - name: Base path
         run: |
           if [ -n "${{ vars.CUSTOM_DOMAIN }}" ] || [[ "${{ github.event.repository.name }}" == *.github.io ]]; then echo "NEXT_PUBLIC_BASE_PATH=" >> $GITHUB_ENV; else echo "NEXT_PUBLIC_BASE_PATH=/${{ github.event.repository.name }}" >> $GITHUB_ENV; fi

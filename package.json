@@ -8,7 +8,9 @@
     "start": "next start",
     "lint": "eslint",
     "news:fetch": "tsx scripts/fetch-news.ts",
-    "news:test": "tsx scripts/test-news.ts"
+    "news:test": "tsx scripts/test-news.ts",
+    "projects:fetch": "tsx scripts/fetch-github-projects.ts",
+    "projects:test": "tsx --test tests/github/*.test.ts"
   },
   "dependencies": {
     "fast-xml-parser": "^5.12.0",
