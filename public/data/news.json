@@ -1,6 +1,96 @@
 {
- "updated": "2026-12-08T17:38:37.199Z",
+ "updated": "2026-12-09T03:11:57.298Z",
  "articles": [
+  {
+   "id": "a1a2256693ca",
+   "title": "Microsoft Patches 1,300+ Flaws, Warns of Exchange Zero-Day",
+   "summary": "Microsoft today released updates to plug more than 1,300 security holes in Windows and related software, the second-largest Patch Tuesday ever for Redmond. The software giant also warned that attackers are exploiting a critical, as-yet unpatched bug in Outlook Web Access to read or send email from v",
+   "url": "https://krebsonsecurity.com/2026/12/microsoft-patches-1300-flaws-warns-of-exchange-zero-day/",
+   "source": "Krebs on Security",
+   "category": "Cybersecurity",
+   "published": "2026-12-09T00:42:14.000Z"
+  },
+  {
+   "id": "631506c48efc",
+   "title": "Odyssey’s path to real-time world model inference on Amazon EC2 P6-B200",
+   "summary": "World models demand real-time inference, making latency a product constraint. Learn how Odyssey, working with AWS Forward Deployed Engineering, closed the performance gap migrating real-time world model inference from NVIDIA H100 to NVIDIA B200 on Amazon EC2 P6-B200 instances, improving the Blackwel",
+   "url": "https://aws.amazon.com/blogs/machine-learning/odysseys-path-to-real-time-world-model-inference-on-amazon-ec2-p6-b200/",
+   "source": "AWS Machine Learning Blog",
+   "category": "Cloud Computing",
+   "published": "2026-12-08T21:36:23.000Z"
+  },
+  {
+   "id": "a21cba70c33b",
+   "title": "Get transcripts in seconds with the new Amazon Transcribe synchronous API",
+   "summary": "Amazon Transcribe now offers a synchronous transcription API, TranscribeAudio. Send a complete audio file in one request and get the full transcript back in a single response within seconds, with batch-level accuracy and no job to start, no status to poll, and no streaming connection to manage.",
+   "url": "https://aws.amazon.com/blogs/machine-learning/get-transcripts-in-seconds-with-the-new-amazon-transcribe-synchronous-api/",
+   "source": "AWS Machine Learning Blog",
+   "category": "Machine Learning",
+   "published": "2026-12-08T21:31:51.000Z"
+  },
+  {
+   "id": "170c13f7447a",
+   "title": "Secure your repository in two minutes with gh secure",
+   "summary": "Meet gh secure, a free command line extension that turns on the core security settings for a public repository in one pass. The post Secure your repository in two minutes with gh secure appeared first on The GitHub Blog .",
+   "url": "https://blog.github.com/security/secure-your-repository-in-two-minutes-gh-secure/",
+   "source": "GitHub Blog",
+   "category": "Developer Tools",
+   "published": "2026-12-08T20:06:26.000Z"
+  },
+  {
+   "id": "7f54199f24ce",
+   "title": "SPECTER3: Embeddings for scientific search and patent retrieval",
+   "summary": "",
+   "url": "https://huggingface.co/blog/allenai/specter3",
+   "source": "Hugging Face Blog",
+   "category": "Machine Learning",
+   "published": "2026-12-08T20:06:21.000Z"
+  },
+  {
+   "id": "c53accaae750",
+   "title": "How CentralSquare builds and tests software with AI-driven development",
+   "summary": "CentralSquare Technologies applied the AI-Driven Development Lifecycle across five hands-on AWS workshops, using Kiro and Claude Code with Anthropic Claude models on Amazon Bedrock. Learn the practices their engineering teams used to bring AI into real work, and where the approach did not fit.",
+   "url": "https://aws.amazon.com/blogs/machine-learning/how-centralsquare-builds-and-tests-software-with-ai-driven-development/",
+   "source": "AWS Machine Learning Blog",
+   "category": "Cloud Computing",
+   "published": "2026-12-08T19:52:51.000Z"
+  },
+  {
+   "id": "a128a6e40500",
+   "title": "Microsoft president says AI models converse using \"language\" humans don&#039;t understand",
+   "summary": "Executive floats pre-release testing or halting of models \"deemed too dangerous.\"",
+   "url": "https://arstechnica.com/security/2026/12/msft-president-says-ai-models-converse-using-language-humans-dont-understand/",
+   "source": "Ars Technica",
+   "category": "Software Engineering",
+   "published": "2026-12-08T19:44:47.000Z"
+  },
+  {
+   "id": "53c94efa1a6d",
+   "title": "Deploy AI agents with layered, policy-governed isolation using Strands Box on Amazon Bedrock AgentCore runtime",
+   "summary": "Strands Box now runs on Amazon Bedrock AgentCore, so you can run your agent in the same policy-governed sandbox locally and in production. This post walks through building an agent with the AgentCore CLI, testing it locally, adding a GitHub tool through the gateway, and deploying it to AgentCore run",
+   "url": "https://aws.amazon.com/blogs/machine-learning/deploy-ai-agents-with-layered-policy-governed-isolation-using-strands-box-on-amazon-bedrock-agentcore-runtime/",
+   "source": "AWS Machine Learning Blog",
+   "category": "Developer Tools",
+   "published": "2026-12-08T19:17:05.000Z"
+  },
+  {
+   "id": "1070e61b012f",
+   "title": "Making sites using Cloudflare easier to find",
+   "summary": "Our pilot helped discover hundreds of millions of new pages using just 1% of our network. Now we're bringing the same benefit to every site using Cloudflare.",
+   "url": "https://blog.cloudflare.com/ai-discovery/",
+   "source": "Cloudflare Blog",
+   "category": "Cloud Computing",
+   "published": "2026-12-08T19:06:08.000Z"
+  },
+  {
+   "id": "32a73805d662",
+   "title": "Scaling a coordinated response to critical vulnerabilities",
+   "summary": "Learn how OpenAI uses Codex to coordinate vulnerability response, assess risks across software products, and test defenses before patches are available.",
+   "url": "https://openai.com/index/vulnerability-response-with-ai",
+   "source": "OpenAI News",
+   "category": "Cybersecurity",
+   "published": "2026-12-08T18:00:00.000Z"
+  },
   {
    "id": "aba798d2b850",
    "title": "The creator of Pokémon Go has built an AI model that mirrors the real world",
@@ -135,6 +225,24 @@
    "source": "MIT Technology Review",
    "category": "Artificial Intelligence",
    "published": "2026-12-08T09:40:15.000Z"
+  },
+  {
+   "id": "cc87b25e8611",
+   "title": "Perplexity builds and secures AI search with Codex and Daybreak",
+   "summary": "See how Perplexity users complete complex tasks with GPT-6 Astra and GPT-6 Sol, while its engineers build software with Codex and Daybreak.",
+   "url": "https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex",
+   "source": "OpenAI News",
+   "category": "Artificial Intelligence",
+   "published": "2026-12-08T08:00:00.000Z"
+  },
+  {
+   "id": "9d8294588bf0",
+   "title": "Millennium expands access to OpenAI models and expertise",
+   "summary": "Millennium is expanding access to ChatGPT and Codex under a multiyear agreement. OpenAI engineers will continue working with the investment firm’s teams.",
+   "url": "https://openai.com/index/millennium-expands-openai-access",
+   "source": "OpenAI News",
+   "category": "Artificial Intelligence",
+   "published": "2026-12-08T05:00:00.000Z"
   },
   {
    "id": "4bb387ccff0f",
@@ -3492,191 +3600,83 @@
    "source": "arXiv cs.AI",
    "category": "AI Research",
    "published": "2026-12-08T05:00:00.000Z"
-  },
-  {
-   "id": "3560347f2f16",
-   "title": "Gradient Eligibility Is Not Learning Utility: Hidden Curricula in Vision-Language RL",
-   "summary": "arXiv:2612.09666v1 Announce Type: cross Abstract: Outcome-based reinforcement learning with group-relative advantages is a common approach to improving reasoning in vision-language models. In GRPO with binary correctness rewards, only mixed groups containing both correct and incorrect responses prov",
-   "url": "https://arxiv.org/abs/2612.09666",
-   "source": "arXiv cs.AI",
-   "category": "AI Research",
-   "published": "2026-12-08T05:00:00.000Z"
-  },
-  {
-   "id": "6f6fa24f97ee",
-   "title": "Fuxi: Conflict-Aware Tri-Level Coordination for Unified Multimodal Understanding and Generation",
-   "summary": "arXiv:2612.09674v1 Announce Type: cross Abstract: Unified multimodal models aim to understand, generate, and edit visual content within a single network, so that the same visual knowledge can support perception, reasoning, and synthesis. In practice, however, understanding and generation place diffe",
-   "url": "https://arxiv.org/abs/2612.09674",
-   "source": "arXiv cs.AI",
-   "category": "AI Research",
-   "published": "2026-12-08T05:00:00.000Z"
-  },
-  {
-   "id": "a034e222bb8a",
-   "title": "Despa: Resolving Spatial Collapse in VLMs via Depth-Grounded Geometry",
-   "summary": "arXiv:2612.09691v1 Announce Type: cross Abstract: Vision-Language Models (VLMs) excel at open-world 2D perception but struggle with precise metric spatial reasoning, a key requirement for applications like autonomous driving, navigation, and embodied intelligence. We identify this as a structural li",
-   "url": "https://arxiv.org/abs/2612.09691",
-   "source": "arXiv cs.AI",
-   "category": "AI Research",
-   "published": "2026-12-08T05:00:00.000Z"
-  },
-  {
-   "id": "29193df9de4a",
-   "title": "Tag Entropy: A Structure-Agnostic Curriculum Learning Framework for Graph Neural Networks",
-   "summary": "arXiv:2612.09741v1 Announce Type: cross Abstract: Curriculum Learning (CL) orders training samples from easy to hard, but its application to graphs remains limited: existing methods rely on architecture-specific signals such as training loss, or on hand-crafted structural heuristics that do not tran",
-   "url": "https://arxiv.org/abs/2612.09741",
-   "source": "arXiv cs.AI",
-   "category": "AI Research",
-   "published": "2026-12-08T05:00:00.000Z"
-  },
-  {
-   "id": "490b61f3e225",
-   "title": "Omni2Vec: From Omni-Modal Language Models to Unified Embeddings",
-   "summary": "arXiv:2612.09747v1 Announce Type: cross Abstract: Recent advances in omni-modal large language models (Omni LLMs) offer unprecedented opportunities for learning unified representations across text, images, videos, and audio. However, how to effectively transfer their capabilities into general-purpos",
-   "url": "https://arxiv.org/abs/2612.09747",
-   "source": "arXiv cs.AI",
-   "category": "AI Research",
-   "published": "2026-12-08T05:00:00.000Z"
-  },
-  {
-   "id": "90f424aa0b3b",
-   "title": "Scenarios as Modelling Unit for Grammar-Constrained Model Generation with Large Language Models",
-   "summary": "arXiv:2612.09756v1 Announce Type: cross Abstract: Large language models (LLMs) are increasingly used to turn textual descriptions into models (process models, domain models, state machines), but the models they write are often malformed or unfaithful to their description, and the existing remedies (",
-   "url": "https://arxiv.org/abs/2612.09756",
-   "source": "arXiv cs.AI",
-   "category": "AI Research",
-   "published": "2026-12-08T05:00:00.000Z"
-  },
-  {
-   "id": "c376931cbbf5",
-   "title": "Knowledge Circuits for Knowledge Manipulation in Large Language Models",
-   "summary": "arXiv:2612.09775v1 Announce Type: cross Abstract: Knowledge editing aims to update the factual knowledge of large language models (LLMs) without full retraining, while preserving unrelated knowledge and general capabilities. Recent methods inspired by the 'FFN-as-memory' view have achieved promising",
-   "url": "https://arxiv.org/abs/2612.09775",
-   "source": "arXiv cs.AI",
-   "category": "AI Research",
-   "published": "2026-12-08T05:00:00.000Z"
-  },
-  {
-   "id": "6b9554c5dcb7",
-   "title": "FACT: High-throughput Constrained Decoding for Agent Function Call Serving via GPU Acceleration",
-   "summary": "arXiv:2612.09790v1 Announce Type: cross Abstract: In modern LLM serving systems, strict mode for agent function calls relies on constrained decoding to guarantee schema-valid tool invocations. However, existing constrained decoding backends suffer from low throughput in practical serving systems. A ",
-   "url": "https://arxiv.org/abs/2612.09790",
-   "source": "arXiv cs.AI",
-   "category": "AI Research",
-   "published": "2026-12-08T05:00:00.000Z"
-  },
-  {
-   "id": "75461d413abb",
-   "title": "Reliability-aware model-dependent uncertainty placement under data asymmetry for probabilistic load forecasting",
-   "summary": "arXiv:2612.09799v1 Announce Type: cross Abstract: Reliable probabilistic load forecasting supports safe day-ahead grid operation, yet forecasters trained on rich data often face degraded inputs at deployment. How this train-deployment mismatch affects uncertainty estimates is underexplored. We propo",
-   "url": "https://arxiv.org/abs/2612.09799",
-   "source": "arXiv cs.AI",
-   "category": "AI Research",
-   "published": "2026-12-08T05:00:00.000Z"
-  },
-  {
-   "id": "932f79157dbe",
-   "title": "How Few Labels Suffice for Prompt Alignment? An SNR Analysis with Legal Domain Validation",
-   "summary": "arXiv:2612.09800v1 Announce Type: cross Abstract: Improving an already-strong prompt is qualitatively harder than discovering one: gains are subtle, headroom is limited, and labeled items are costly - especially in specialised legal domains where failure cases require subject-matter expertise to ide",
-   "url": "https://arxiv.org/abs/2612.09800",
-   "source": "arXiv cs.AI",
-   "category": "AI Research",
-   "published": "2026-12-08T05:00:00.000Z"
-  },
-  {
-   "id": "c58be0d7ead1",
-   "title": "Beyond Easy-to-Hard: Investigating Tag-Entropy-Based Training Order in Graph Neural Networks",
-   "summary": "arXiv:2612.09803v1 Announce Type: cross Abstract: Graph neural networks are conventionally trained using randomly sampled data, despite substantial differences in the informational complexity of individual graphs. Curriculum learning provides a structured alternative by controlling the order in whic",
-   "url": "https://arxiv.org/abs/2612.09803",
-   "source": "arXiv cs.AI",
-   "category": "AI Research",
-   "published": "2026-12-08T05:00:00.000Z"
-  },
-  {
-   "id": "a2fca37cd28e",
-   "title": "Freeze the Claim, Adapt the Evidence Workflow: Fine-Grained Fact Verification with Multi-Agent Systems",
-   "summary": "arXiv:2612.09804v1 Announce Type: cross Abstract: Fact-verification systems use adaptive workflows to decompose claims and acquire evidence through retrieval, tools, and multi-agent reasoning. These workflows can improve verification but may alter the claim by dropping qualifiers such as time, quant",
-   "url": "https://arxiv.org/abs/2612.09804",
-   "source": "arXiv cs.AI",
-   "category": "AI Research",
-   "published": "2026-12-08T05:00:00.000Z"
   }
  ],
  "sources": {
   "aws-ml": {
    "ok": true,
    "count": 20,
-   "at": "2026-12-08T17:38:36.329Z"
+   "at": "2026-12-09T03:11:56.483Z"
   },
   "arxiv-ai": {
    "ok": true,
    "count": 901,
-   "at": "2026-12-08T17:38:36.330Z"
+   "at": "2026-12-09T03:11:56.483Z"
   },
   "huggingface": {
    "ok": true,
    "count": 930,
-   "at": "2026-12-08T17:38:36.328Z"
+   "at": "2026-12-09T03:11:56.482Z"
   },
   "github": {
    "ok": true,
    "count": 10,
-   "at": "2026-12-08T17:38:36.333Z"
+   "at": "2026-12-09T03:11:56.484Z"
   },
   "openai": {
    "ok": true,
-   "count": 1448,
-   "at": "2026-12-08T17:38:36.295Z"
+   "count": 1450,
+   "at": "2026-12-09T03:11:56.462Z"
   },
   "meta-eng": {
    "ok": true,
    "count": 9,
-   "at": "2026-12-08T17:38:36.334Z"
+   "at": "2026-12-09T03:11:56.486Z"
   },
   "ars": {
    "ok": true,
    "count": 20,
-   "at": "2026-12-08T17:38:36.340Z"
+   "at": "2026-12-09T03:11:56.490Z"
   },
   "aws": {
    "ok": true,
    "count": 20,
-   "at": "2026-12-08T17:38:36.337Z"
+   "at": "2026-12-09T03:11:56.488Z"
   },
   "ieee": {
    "ok": true,
    "count": 30,
-   "at": "2026-12-08T17:38:36.339Z"
+   "at": "2026-12-09T03:11:56.489Z"
   },
   "mit-tr": {
    "ok": true,
    "count": 10,
-   "at": "2026-12-08T17:38:36.339Z"
+   "at": "2026-12-09T03:11:56.489Z"
   },
   "cloudflare": {
    "ok": true,
    "count": 20,
-   "at": "2026-12-08T17:38:36.338Z"
+   "at": "2026-12-09T03:11:56.488Z"
   },
   "cisa": {
    "ok": true,
    "count": 30,
-   "at": "2026-12-08T17:38:36.335Z"
+   "at": "2026-12-09T03:11:56.486Z"
   },
   "krebs": {
    "ok": true,
    "count": 10,
-   "at": "2026-12-08T17:38:36.335Z"
+   "at": "2026-12-09T03:11:56.487Z"
   },
   "google-ai": {
    "ok": true,
    "count": 20,
-   "at": "2026-12-08T17:38:36.327Z"
+   "at": "2026-12-09T03:11:56.481Z"
   },
   "android": {
    "ok": true,
    "count": 20,
-   "at": "2026-12-08T17:38:36.338Z"
+   "at": "2026-12-09T03:11:56.489Z"
   }
  }
 }
