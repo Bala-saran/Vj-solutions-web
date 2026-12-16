@@ -1,6 +1,51 @@
 {
- "updated": "2026-12-16T16:41:08.663Z",
+ "updated": "2026-12-16T23:45:03.407Z",
  "articles": [
+  {
+   "id": "4c727588d77a",
+   "title": "Build agentic customer research workflows with AWS Quick and Listen Labs",
+   "summary": "Connect the Listen Labs MCP server to AWS Quick to run customer research from goal to findings in one conversation. This post walks through designing and launching an AI-moderated concept test with a human approval step, turning finished interviews into a findings brief, and saving the process as a ",
+   "url": "https://aws.amazon.com/blogs/machine-learning/build-agentic-customer-research-workflows-with-aws-quick-and-listen-labs/",
+   "source": "AWS Machine Learning Blog",
+   "category": "Cloud Computing",
+   "published": "2026-12-16T20:36:31.000Z"
+  },
+  {
+   "id": "fc0e13b53d70",
+   "title": "How Sevii builds autonomous cyber defense agents with Amazon Bedrock",
+   "summary": "Sevii built an Autonomous Defense and Remediation (ADR) platform on AWS, using Amazon Bedrock to power autonomous Cyber Warrior agents that hunt, investigate, and remediate threats at machine speed. This post explores Sevii's AWS architecture, a customer deployment, and the security controls to cons",
+   "url": "https://aws.amazon.com/blogs/machine-learning/how-sevii-builds-autonomous-cyber-defense-agents-with-amazon-bedrock/",
+   "source": "AWS Machine Learning Blog",
+   "category": "Cybersecurity",
+   "published": "2026-12-16T19:53:32.000Z"
+  },
+  {
+   "id": "0a53828ac41d",
+   "title": "Celebrating the IEEE Future Tech Explorers Challenge Champions",
+   "summary": "What’s an engaging way to motivate IEEE’s global community to develop innovative educational programs for youngsters, sparking their interest in engineering and inspiring them to solve real-world problems? Hold a challenge to solicit their ideas. That is the aim of the IEEE Future Tech Explorers Cha",
+   "url": "https://spectrum.ieee.org/2026-ieee-future-tech-explorers",
+   "source": "IEEE Spectrum",
+   "category": "Developer Tools",
+   "published": "2026-12-16T19:00:01.000Z"
+  },
+  {
+   "id": "f3c823453d69",
+   "title": "How to use evals to make GitHub Copilot more effective",
+   "summary": "This step-by-step guide will help you make and improve the skills you use every day. The post How to use evals to make GitHub Copilot more effective appeared first on The GitHub Blog .",
+   "url": "https://blog.github.com/ai-and-ml/github-copilot/how-to-use-evals-to-make-github-copilot-more-effective/",
+   "source": "GitHub Blog",
+   "category": "Developer Tools",
+   "published": "2026-12-16T17:31:44.000Z"
+  },
+  {
+   "id": "331406e07c9d",
+   "title": "Trust in Depth at work: Let agents do more, on your terms",
+   "summary": "AI agents can now act on a company's behalf, and their value grows with the responsibility you can safely give them. Following one airline-rebooking rule through the four questions of Trust in Depth, this post shows how AWS Greenlight, AWS IAM for agents, and enforcement outside the agent let you de",
+   "url": "https://aws.amazon.com/blogs/machine-learning/trust-in-depth-at-work-let-agents-do-more-on-your-terms/",
+   "source": "AWS Machine Learning Blog",
+   "category": "Cloud Computing",
+   "published": "2026-12-16T16:43:51.000Z"
+  },
   {
    "id": "49d14c1f92e5",
    "title": "Advancing frontier cyber defense with Gemini Titanium",
@@ -29,15 +74,6 @@
    "published": "2026-12-16T14:01:07.000Z"
   },
   {
-   "id": "c2431685fe9b",
-   "title": "Bots have taken over the internet. The data confirms it",
-   "summary": "The internet has never been busier, but at the same time it feels awfully lonely out there. That might be because bots now outnumber humans for the first time.&#160; That&#8217;s the headline finding from the latest yearly review pulled together by the global internet company Cloudflare, a kind of S",
-   "url": "https://www.technologyreview.com/2026/12/16/1153039/bots-have-taken-over-the-internet-the-data-confirms-it/",
-   "source": "MIT Technology Review",
-   "category": "Cloud Computing",
-   "published": "2026-12-16T14:00:00.000Z"
-  },
-  {
    "id": "47a3318bfdaf",
    "title": "You can't leak an OIDC token your Worker never sees: OIDC bindings for Workers",
    "summary": "Authenticate Workers to AWS, Google Cloud, Anthropic, and OpenAI with zero static keys, and without exposing OIDC JWTs or short-lived access tokens to your code, logs, or dependencies.",
@@ -52,6 +88,15 @@
    "summary": "About one in three crawler requests fetches something the crawler already has. Here's what we measured, why it happens, and what would help crawlers come back only when something has changed.",
    "url": "https://blog.cloudflare.com/crawler-waste-freshness/",
    "source": "Cloudflare Blog",
+   "category": "Cloud Computing",
+   "published": "2026-12-16T14:00:00.000Z"
+  },
+  {
+   "id": "c2431685fe9b",
+   "title": "Bots have taken over the internet. The data confirms it",
+   "summary": "The internet has never been busier, but at the same time it feels awfully lonely out there. That might be because bots now outnumber humans for the first time.&#160; That&#8217;s the headline finding from the latest yearly review pulled together by the global internet company Cloudflare, a kind of S",
+   "url": "https://www.technologyreview.com/2026/12/16/1153039/bots-have-taken-over-the-internet-the-data-confirms-it/",
+   "source": "MIT Technology Review",
    "category": "Cloud Computing",
    "published": "2026-12-16T14:00:00.000Z"
   },
@@ -81,6 +126,15 @@
    "source": "Hugging Face Blog",
    "category": "Machine Learning",
    "published": "2026-12-16T12:20:44.000Z"
+  },
+  {
+   "id": "5699739de272",
+   "title": "CISA Adds 22 Known Exploited Vulnerabilities to Catalog",
+   "summary": "CISA has added 22 new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2022-0342 Zyxel Multiple Firewalls Improper Authentication Vulnerability CVE-2022-26771 Apple Multiple Products Out-of-Bounds Write Vulnerability CVE-2022-32793 ",
+   "url": "https://www.cisa.gov/news-events/alerts/2026/12/16/cisa-adds-22-known-exploited-vulnerabilities-catalog",
+   "source": "CISA Advisories",
+   "category": "Cybersecurity",
+   "published": "2026-12-16T12:00:00.000Z"
   },
   {
    "id": "f539c31fd319",
@@ -3546,137 +3600,83 @@
    "source": "arXiv cs.AI",
    "category": "AI Research",
    "published": "2026-12-16T05:00:00.000Z"
-  },
-  {
-   "id": "8d483c8e9cfd",
-   "title": "AdaExplore: Failure-Driven Adaptation and Diversity-Preserving Search for Efficient Kernel Generation",
-   "summary": "arXiv:2604.16625v3 Announce Type: replace-cross Abstract: Recent large language model (LLM) agents have shown promise in using execution feedback for test-time adaptation. However, robust self-improvement remains far from solved: most approaches still treat each problem instance independently, witho",
-   "url": "https://arxiv.org/abs/2604.16625",
-   "source": "arXiv cs.AI",
-   "category": "AI Research",
-   "published": "2026-12-16T05:00:00.000Z"
-  },
-  {
-   "id": "a11079b5a456",
-   "title": "Late Fusion Neural Operators for Extrapolation Across Parameter Space in Partial Differential Equations",
-   "summary": "arXiv:2604.16721v2 Announce Type: replace-cross Abstract: Developing neural operators that accurately predict the behaviour of systems governed by partial differential equations (PDEs) across unseen parameter regimes is crucial for robust generalization in scientific and engineering applications. Th",
-   "url": "https://arxiv.org/abs/2604.16721",
-   "source": "arXiv cs.AI",
-   "category": "AI Research",
-   "published": "2026-12-16T05:00:00.000Z"
-  },
-  {
-   "id": "b38cec54790f",
-   "title": "Before You Interpret the Profile: Validity Scaling for LLM Metacognitive Self-Report",
-   "summary": "arXiv:2604.17707v2 Announce Type: replace-cross Abstract: Clinical personality assessment screens response validity before interpreting substantive scales. LLM evaluation does not. We apply the validity scaling framework from the PAI and MMPI-3 to metacognitive probe data from 20 frontier models acr",
-   "url": "https://arxiv.org/abs/2604.17707",
-   "source": "arXiv cs.AI",
-   "category": "AI Research",
-   "published": "2026-12-16T05:00:00.000Z"
-  },
-  {
-   "id": "67f0b2b0c56a",
-   "title": "Concurrent Criterion Validation of a Validity Screen for LLM Confidence Signals via Selective Prediction",
-   "summary": "arXiv:2604.17716v2 Announce Type: replace-cross Abstract: The validity screen (Cacioli, 2026d, 2026e) classifies LLM confidence signals as Valid, Indeterminate, or Invalid. We test whether these classifications predict selective prediction performance. Twenty frontier LLMs from seven families were e",
-   "url": "https://arxiv.org/abs/2604.17716",
-   "source": "arXiv cs.AI",
-   "category": "AI Research",
-   "published": "2026-12-16T05:00:00.000Z"
-  },
-  {
-   "id": "1b56d0f301af",
-   "title": "An AI Agent Execution Environment to Safeguard User Data",
-   "summary": "arXiv:2604.19657v4 Announce Type: replace-cross Abstract: AI agents promise to serve as general-purpose personal assistants for their users, which requires them to have access to private user data. This poses a serious privacy risk: an AI model may hallucinate or make mistakes, and adversaries may a",
-   "url": "https://arxiv.org/abs/2604.19657",
-   "source": "arXiv cs.AI",
-   "category": "AI Research",
-   "published": "2026-12-16T05:00:00.000Z"
-  },
-  {
-   "id": "dd01ff827c30",
-   "title": "The Metagame of Interpretability and Meta-Attributions",
-   "summary": "arXiv:2605.06295v3 Announce Type: replace-cross Abstract: How can an arbitrary attribution method be generalized from first principles to capture interactions? We answer this with the metagame, a conceptual framework for quantifying second-order interaction effects of model explanations. We cast the",
-   "url": "https://arxiv.org/abs/2605.06295",
-   "source": "arXiv cs.AI",
-   "category": "AI Research",
-   "published": "2026-12-16T05:00:00.000Z"
   }
  ],
  "sources": {
   "aws-ml": {
    "ok": true,
    "count": 20,
-   "at": "2026-12-16T16:41:07.634Z"
+   "at": "2026-12-16T23:45:02.285Z"
   },
   "arxiv-ai": {
    "ok": true,
    "count": 453,
-   "at": "2026-12-16T16:41:07.635Z"
+   "at": "2026-12-16T23:45:02.286Z"
   },
   "huggingface": {
    "ok": true,
    "count": 941,
-   "at": "2026-12-16T16:41:07.633Z"
+   "at": "2026-12-16T23:45:02.284Z"
   },
   "github": {
    "ok": true,
    "count": 10,
-   "at": "2026-12-16T16:41:07.637Z"
+   "at": "2026-12-16T23:45:02.287Z"
   },
   "openai": {
    "ok": true,
-   "count": 1471,
-   "at": "2026-12-16T16:41:07.610Z"
+   "count": 1472,
+   "at": "2026-12-16T23:45:02.258Z"
   },
   "meta-eng": {
    "ok": true,
    "count": 9,
-   "at": "2026-12-16T16:41:07.638Z"
+   "at": "2026-12-16T23:45:02.288Z"
   },
   "ars": {
    "ok": true,
    "count": 20,
-   "at": "2026-12-16T16:41:07.643Z"
+   "at": "2026-12-16T23:45:02.294Z"
   },
   "aws": {
    "ok": true,
    "count": 20,
-   "at": "2026-12-16T16:41:07.640Z"
+   "at": "2026-12-16T23:45:02.292Z"
   },
   "ieee": {
    "ok": true,
    "count": 30,
-   "at": "2026-12-16T16:41:07.642Z"
+   "at": "2026-12-16T23:45:02.294Z"
   },
   "mit-tr": {
    "ok": true,
    "count": 10,
-   "at": "2026-12-16T16:41:07.642Z"
+   "at": "2026-12-16T23:45:02.293Z"
   },
   "cloudflare": {
    "ok": true,
    "count": 20,
-   "at": "2026-12-16T16:41:07.641Z"
+   "at": "2026-12-16T23:45:02.292Z"
   },
   "cisa": {
    "ok": true,
    "count": 30,
-   "at": "2026-12-16T16:41:07.639Z"
+   "at": "2026-12-16T23:45:02.290Z"
   },
   "krebs": {
    "ok": true,
    "count": 10,
-   "at": "2026-12-16T16:41:07.639Z"
+   "at": "2026-12-16T23:45:02.290Z"
   },
   "google-ai": {
    "ok": true,
    "count": 20,
-   "at": "2026-12-16T16:41:07.633Z"
+   "at": "2026-12-16T23:45:02.284Z"
   },
   "android": {
    "ok": true,
    "count": 20,
-   "at": "2026-12-16T16:41:07.642Z"
+   "at": "2026-12-16T23:45:02.293Z"
   }
  }
 }
