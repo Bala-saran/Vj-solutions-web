@@ -1,6 +1,15 @@
 {
- "updated": "2026-12-16T23:45:03.407Z",
+ "updated": "2026-12-17T04:34:08.035Z",
  "articles": [
+  {
+   "id": "361ad9d40533",
+   "title": "A Framework for Anonymizing Unstructured Data",
+   "summary": "Anonymization of unstructured data is a hard problem for the industry to solve. At Meta, we’ve developed a set of data transformation techniques that reduce identifiability rates of unstructured text so that the possibility of re-identification, whether by an external intruder or through internal at",
+   "url": "https://engineering.fb.com/2026/12/16/security/a-framework-for-anonymizing-unstructured-data/",
+   "source": "Engineering at Meta",
+   "category": "Developer Tools",
+   "published": "2026-12-17T00:30:37.000Z"
+  },
   {
    "id": "4c727588d77a",
    "title": "Build agentic customer research workflows with AWS Quick and Listen Labs",
@@ -74,6 +83,15 @@
    "published": "2026-12-16T14:01:07.000Z"
   },
   {
+   "id": "c2431685fe9b",
+   "title": "Bots have taken over the internet. The data confirms it",
+   "summary": "The internet has never been busier, but at the same time it feels awfully lonely out there. That might be because bots now outnumber humans for the first time.&#160; That&#8217;s the headline finding from the latest yearly review pulled together by the global internet company Cloudflare, a kind of S",
+   "url": "https://www.technologyreview.com/2026/12/16/1153039/bots-have-taken-over-the-internet-the-data-confirms-it/",
+   "source": "MIT Technology Review",
+   "category": "Cloud Computing",
+   "published": "2026-12-16T14:00:00.000Z"
+  },
+  {
    "id": "47a3318bfdaf",
    "title": "You can't leak an OIDC token your Worker never sees: OIDC bindings for Workers",
    "summary": "Authenticate Workers to AWS, Google Cloud, Anthropic, and OpenAI with zero static keys, and without exposing OIDC JWTs or short-lived access tokens to your code, logs, or dependencies.",
@@ -88,15 +106,6 @@
    "summary": "About one in three crawler requests fetches something the crawler already has. Here's what we measured, why it happens, and what would help crawlers come back only when something has changed.",
    "url": "https://blog.cloudflare.com/crawler-waste-freshness/",
    "source": "Cloudflare Blog",
-   "category": "Cloud Computing",
-   "published": "2026-12-16T14:00:00.000Z"
-  },
-  {
-   "id": "c2431685fe9b",
-   "title": "Bots have taken over the internet. The data confirms it",
-   "summary": "The internet has never been busier, but at the same time it feels awfully lonely out there. That might be because bots now outnumber humans for the first time.&#160; That&#8217;s the headline finding from the latest yearly review pulled together by the global internet company Cloudflare, a kind of S",
-   "url": "https://www.technologyreview.com/2026/12/16/1153039/bots-have-taken-over-the-internet-the-data-confirms-it/",
-   "source": "MIT Technology Review",
    "category": "Cloud Computing",
    "published": "2026-12-16T14:00:00.000Z"
   },
@@ -3591,92 +3600,83 @@
    "source": "arXiv cs.AI",
    "category": "AI Research",
    "published": "2026-12-16T05:00:00.000Z"
-  },
-  {
-   "id": "471c9dad0dbf",
-   "title": "Pragmatics Meets Culture: Culturally-adapted Artwork Description Generation and Evaluation",
-   "summary": "arXiv:2604.02557v2 Announce Type: replace-cross Abstract: Language models are known to exhibit various forms of cultural bias in decision-making tasks, yet much less is known about how attuned they are to cultural knowledge in open-ended text generation tasks. We introduce ArtBridge, the task of cul",
-   "url": "https://arxiv.org/abs/2604.02557",
-   "source": "arXiv cs.AI",
-   "category": "AI Research",
-   "published": "2026-12-16T05:00:00.000Z"
   }
  ],
  "sources": {
   "aws-ml": {
    "ok": true,
    "count": 20,
-   "at": "2026-12-16T23:45:02.285Z"
+   "at": "2026-12-17T04:34:07.189Z"
   },
   "arxiv-ai": {
    "ok": true,
    "count": 453,
-   "at": "2026-12-16T23:45:02.286Z"
+   "at": "2026-12-17T04:34:07.190Z"
   },
   "huggingface": {
    "ok": true,
    "count": 941,
-   "at": "2026-12-16T23:45:02.284Z"
+   "at": "2026-12-17T04:34:07.188Z"
   },
   "github": {
    "ok": true,
    "count": 10,
-   "at": "2026-12-16T23:45:02.287Z"
+   "at": "2026-12-17T04:34:07.191Z"
   },
   "openai": {
    "ok": true,
    "count": 1472,
-   "at": "2026-12-16T23:45:02.258Z"
+   "at": "2026-12-17T04:34:07.161Z"
   },
   "meta-eng": {
    "ok": true,
    "count": 9,
-   "at": "2026-12-16T23:45:02.288Z"
+   "at": "2026-12-17T04:34:07.193Z"
   },
   "ars": {
    "ok": true,
    "count": 20,
-   "at": "2026-12-16T23:45:02.294Z"
+   "at": "2026-12-17T04:34:07.198Z"
   },
   "aws": {
    "ok": true,
    "count": 20,
-   "at": "2026-12-16T23:45:02.292Z"
+   "at": "2026-12-17T04:34:07.195Z"
   },
   "ieee": {
    "ok": true,
    "count": 30,
-   "at": "2026-12-16T23:45:02.294Z"
+   "at": "2026-12-17T04:34:07.197Z"
   },
   "mit-tr": {
    "ok": true,
    "count": 10,
-   "at": "2026-12-16T23:45:02.293Z"
+   "at": "2026-12-17T04:34:07.197Z"
   },
   "cloudflare": {
    "ok": true,
    "count": 20,
-   "at": "2026-12-16T23:45:02.292Z"
+   "at": "2026-12-17T04:34:07.196Z"
   },
   "cisa": {
    "ok": true,
    "count": 30,
-   "at": "2026-12-16T23:45:02.290Z"
+   "at": "2026-12-17T04:34:07.194Z"
   },
   "krebs": {
    "ok": true,
    "count": 10,
-   "at": "2026-12-16T23:45:02.290Z"
+   "at": "2026-12-17T04:34:07.194Z"
   },
   "google-ai": {
    "ok": true,
    "count": 20,
-   "at": "2026-12-16T23:45:02.284Z"
+   "at": "2026-12-17T04:34:07.187Z"
   },
   "android": {
    "ok": true,
    "count": 20,
-   "at": "2026-12-16T23:45:02.293Z"
+   "at": "2026-12-17T04:34:07.197Z"
   }
  }
 }
