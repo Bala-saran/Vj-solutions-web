@@ -1,6 +1,51 @@
 {
- "updated": "2026-12-18T17:28:46.568Z",
+ "updated": "2026-12-18T21:34:35.802Z",
  "articles": [
+  {
+   "id": "8ca9653b2f31",
+   "title": "Introducing GLM 5.4 on Amazon Bedrock",
+   "summary": "GLM 5.4, the latest flagship model from Z.ai, is now available on Amazon Bedrock. In this post, we show you how to try it on the Amazon Bedrock console, call it through APIs from Python, and connect it to OpenCode for AI-assisted coding.",
+   "url": "https://aws.amazon.com/blogs/machine-learning/introducing-glm-5-4-on-amazon-bedrock/",
+   "source": "AWS Machine Learning Blog",
+   "category": "Machine Learning",
+   "published": "2026-12-18T19:10:24.000Z"
+  },
+  {
+   "id": "6ce5fb37d4f4",
+   "title": "Powering Progress With Renewable Energy",
+   "summary": "We rely on electricity to power appliances, computers, heating and cooling systems, and just about everything else. Without electricity, people cannot live comfortably or work the way they do now. That’s why Wei Jen Lee says he became a power engineer. Wei Jen Lee Employer University of Texas at Arl",
+   "url": "https://spectrum.ieee.org/wei-jen-lee-renewable-energy",
+   "source": "IEEE Spectrum",
+   "category": "Robotics and Automation",
+   "published": "2026-12-18T19:00:01.000Z"
+  },
+  {
+   "id": "f5ad7a2c1b75",
+   "title": "Set numeric targets in Amazon SageMaker AI inference recommendations",
+   "summary": "Amazon SageMaker AI inference recommendations now support numeric performance targets. Instead of optimizing toward a direction such as lowest cost or lowest latency, you set the exact latency, throughput, or cost number your application needs, and get ranked, deployment-ready recommendations marked",
+   "url": "https://aws.amazon.com/blogs/machine-learning/set-numeric-targets-in-amazon-sagemaker-ai-inference-recommendations/",
+   "source": "AWS Machine Learning Blog",
+   "category": "Machine Learning",
+   "published": "2026-12-18T18:44:55.000Z"
+  },
+  {
+   "id": "e1aff37a12f5",
+   "title": "Understanding AI agent costs: Agent-level cost visibility with Amazon Bedrock AgentCore",
+   "summary": "AI agents choose their execution paths at runtime, which makes their costs hard to predict. This first post in a series explores agent cost visibility in Amazon Bedrock AgentCore Observability: how to attribute estimated costs to agents, sessions, traces, and spans, set Amazon CloudWatch cost alarms",
+   "url": "https://aws.amazon.com/blogs/machine-learning/understanding-ai-agent-costs-agent-level-cost-visibility-with-amazon-bedrock-agentcore/",
+   "source": "AWS Machine Learning Blog",
+   "category": "Cloud Computing",
+   "published": "2026-12-18T18:17:12.000Z"
+  },
+  {
+   "id": "e54c613aa544",
+   "title": "A new era of meaner, stealthier payment card skimming attacks is dawning",
+   "summary": "A raft of reports document that more than 100 sites have been infected in recent weeks.",
+   "url": "https://arstechnica.com/security/2026/12/credit-card-skimmer-attacks-on-e-commerce-sites-are-back-in-a-big-way/",
+   "source": "Ars Technica",
+   "category": "Software Engineering",
+   "published": "2026-12-18T17:23:52.000Z"
+  },
   {
    "id": "00bed7d324c7",
    "title": "Observing BGP during an RPKI outage",
@@ -20,6 +65,15 @@
    "published": "2026-12-18T16:00:00.000Z"
   },
   {
+   "id": "2311d667b147",
+   "title": "Google’s 2026 year in review: Research breakthroughs for the agentic era",
+   "summary": "Look back on a year of progress at Google that transformed how people work, create, and solve problems.",
+   "url": "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/",
+   "source": "Google AI Blog",
+   "category": "Artificial Intelligence",
+   "published": "2026-12-18T16:00:00.000Z"
+  },
+  {
    "id": "5e8123047fa4",
    "title": "Why Tonga Is Betting on Underwater Volcano Power",
    "summary": "The Kingdom of Tonga wants to move away from the expensive imported diesel fuel it uses to generate electricity. But the South Pacific island nation’s lack of land and frequent storms discourage building new energy generation above ground—or even above water. So Tonga’s leaders are turning to someth",
@@ -36,6 +90,24 @@
    "source": "MIT Technology Review",
    "category": "Artificial Intelligence",
    "published": "2026-12-18T13:10:00.000Z"
+  },
+  {
+   "id": "a9ddf10af16b",
+   "title": "CISA Adds 10 Known Exploited Vulnerabilities to Catalog",
+   "summary": "CISA has added 10 new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2026-146857 Mitel MiCollab SQL Injection Vulnerability CVE-2026-146859 Mitel MiCollab OS Command Injection Vulnerability CVE-2026-146868 Mitel MiCollab and MiVoi",
+   "url": "https://www.cisa.gov/news-events/alerts/2026/12/18/cisa-adds-10-known-exploited-vulnerabilities-catalog",
+   "source": "CISA Advisories",
+   "category": "Cybersecurity",
+   "published": "2026-12-18T12:00:00.000Z"
+  },
+  {
+   "id": "7937d54a3be5",
+   "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
+   "summary": "OpenAI measures human oversight in AI research, tracking the decisions Codex makes when designing experiments and how often researchers can identify them.",
+   "url": "https://openai.com/index/human-oversight-of-ai-research",
+   "source": "OpenAI News",
+   "category": "Developer Tools",
+   "published": "2026-12-18T11:30:00.000Z"
   },
   {
    "id": "3d5dbc7f49e8",
@@ -3528,155 +3600,83 @@
    "source": "arXiv cs.AI",
    "category": "AI Research",
    "published": "2026-12-18T05:00:00.000Z"
-  },
-  {
-   "id": "7eb5feb621f4",
-   "title": "Inconsistency Handling in Prioritized Databases with Universal Constraints: Complexity Analysis and Links with Active Integrity Constraints",
-   "summary": "arXiv:2306.03523v4 Announce Type: replace-cross Abstract: This paper revisits the problem of repairing and querying inconsistent databases equipped with universal constraints. We adopt symmetric difference repairs, in which both deletions and additions of facts can be used to restore consistency, an",
-   "url": "https://arxiv.org/abs/2306.03523",
-   "source": "arXiv cs.AI",
-   "category": "AI Research",
-   "published": "2026-12-18T05:00:00.000Z"
-  },
-  {
-   "id": "c2bd52462256",
-   "title": "Semiring Provenance for Lightweight Description Logics",
-   "summary": "arXiv:2310.16472v5 Announce Type: replace-cross Abstract: We investigate semiring provenance--a successful framework originally defined in the relational database setting--for description logics. In this context, the ontology axioms are annotated with elements of a commutative semiring and these ann",
-   "url": "https://arxiv.org/abs/2310.16472",
-   "source": "arXiv cs.AI",
-   "category": "AI Research",
-   "published": "2026-12-18T05:00:00.000Z"
-  },
-  {
-   "id": "d15ca3792ac8",
-   "title": "Learning to Defer in Congested Systems: The Speed-Accuracy Interplay",
-   "summary": "arXiv:2402.12237v5 Announce Type: replace-cross Abstract: Applications with high job volumes and limited resources frequently use two-stage decision pipelines to balance speed and accuracy. A fast but less accurate decision maker screens each job, and when needed, defers it to a slower, more accurat",
-   "url": "https://arxiv.org/abs/2402.12237",
-   "source": "arXiv cs.AI",
-   "category": "AI Research",
-   "published": "2026-12-18T05:00:00.000Z"
-  },
-  {
-   "id": "26549b6798d1",
-   "title": "AI2STOW: End-to-End Deep Reinforcement Learning for Master Stowage Planning with Revenue Management under Demand Uncertainty",
-   "summary": "arXiv:2504.04469v2 Announce Type: replace-cross Abstract: The worldwide economy and environmental sustainability depend on efficient supply chains, in which container shipping is an environmentally friendly mode of transport. Liner shipping companies improve operational efficiency through stowage pl",
-   "url": "https://arxiv.org/abs/2504.04469",
-   "source": "arXiv cs.AI",
-   "category": "AI Research",
-   "published": "2026-12-18T05:00:00.000Z"
-  },
-  {
-   "id": "02663fe665bb",
-   "title": "A universal policy wrapper with guarantees",
-   "summary": "arXiv:2505.12354v2 Announce Type: replace-cross Abstract: Many control tasks require driving the system into a prescribed goal set and subsequently keeping it there. The considered setting assumes that a working controller is available that provably reaches and maintains the goal, albeit with subopt",
-   "url": "https://arxiv.org/abs/2505.12354",
-   "source": "arXiv cs.AI",
-   "category": "AI Research",
-   "published": "2026-12-18T05:00:00.000Z"
-  },
-  {
-   "id": "bb0f5d86e7da",
-   "title": "PARSI: Persian Authorship Recognition via Stylometric Integration",
-   "summary": "arXiv:2506.21840v2 Announce Type: replace-cross Abstract: Authorship attribution in classical Persian poetry is complicated by uneven corpus survival, shared formal conventions, short texts, and competing labels across textual witnesses. We present Persian Authorship Recognition via Stylometric Inte",
-   "url": "https://arxiv.org/abs/2506.21840",
-   "source": "arXiv cs.AI",
-   "category": "AI Research",
-   "published": "2026-12-18T05:00:00.000Z"
-  },
-  {
-   "id": "2ac99599c90a",
-   "title": "Edge Intelligence with Spiking Neural Networks: A Survey",
-   "summary": "arXiv:2507.14069v2 Announce Type: replace-cross Abstract: The convergence of artificial intelligence and edge computing has spurred growing interest in enabling intelligent services directly on resource-constrained devices. While traditional deep learning models require significant computational res",
-   "url": "https://arxiv.org/abs/2507.14069",
-   "source": "arXiv cs.AI",
-   "category": "AI Research",
-   "published": "2026-12-18T05:00:00.000Z"
-  },
-  {
-   "id": "71d21108ce63",
-   "title": "Expressive Power of Graph Transformers via Logic",
-   "summary": "arXiv:2508.01067v3 Announce Type: replace-cross Abstract: Transformers are the basis of modern large language models, but relatively little is known about their precise expressive power on graphs. We study the expressive power of graph transformers (GTs) by Dwivedi and Bresson (2020) and GPS-network",
-   "url": "https://arxiv.org/abs/2508.01067",
-   "source": "arXiv cs.AI",
-   "category": "AI Research",
-   "published": "2026-12-18T05:00:00.000Z"
   }
  ],
  "sources": {
   "aws-ml": {
    "ok": true,
    "count": 20,
-   "at": "2026-12-18T17:28:45.742Z"
+   "at": "2026-12-18T21:34:35.058Z"
   },
   "arxiv-ai": {
    "ok": true,
    "count": 480,
-   "at": "2026-12-18T17:28:45.742Z"
+   "at": "2026-12-18T21:34:35.060Z"
   },
   "huggingface": {
    "ok": true,
    "count": 100,
-   "at": "2026-12-18T17:28:45.741Z"
+   "at": "2026-12-18T21:34:35.057Z"
   },
   "github": {
    "ok": true,
    "count": 10,
-   "at": "2026-12-18T17:28:45.744Z"
+   "at": "2026-12-18T21:34:35.061Z"
   },
   "openai": {
    "ok": true,
-   "count": 1477,
-   "at": "2026-12-18T17:28:45.711Z"
+   "count": 1478,
+   "at": "2026-12-18T21:34:35.035Z"
   },
   "meta-eng": {
    "ok": true,
    "count": 9,
-   "at": "2026-12-18T17:28:45.744Z"
+   "at": "2026-12-18T21:34:35.061Z"
   },
   "ars": {
    "ok": true,
    "count": 20,
-   "at": "2026-12-18T17:28:45.751Z"
+   "at": "2026-12-18T21:34:35.066Z"
   },
   "aws": {
    "ok": true,
    "count": 20,
-   "at": "2026-12-18T17:28:45.749Z"
+   "at": "2026-12-18T21:34:35.064Z"
   },
   "ieee": {
    "ok": true,
    "count": 30,
-   "at": "2026-12-18T17:28:45.751Z"
+   "at": "2026-12-18T21:34:35.066Z"
   },
   "mit-tr": {
    "ok": true,
    "count": 10,
-   "at": "2026-12-18T17:28:45.750Z"
+   "at": "2026-12-18T21:34:35.065Z"
   },
   "cloudflare": {
    "ok": true,
    "count": 20,
-   "at": "2026-12-18T17:28:45.749Z"
+   "at": "2026-12-18T21:34:35.065Z"
   },
   "cisa": {
    "ok": true,
    "count": 30,
-   "at": "2026-12-18T17:28:45.746Z"
+   "at": "2026-12-18T21:34:35.062Z"
   },
   "krebs": {
    "ok": true,
    "count": 10,
-   "at": "2026-12-18T17:28:45.747Z"
+   "at": "2026-12-18T21:34:35.063Z"
   },
   "google-ai": {
    "ok": true,
    "count": 20,
-   "at": "2026-12-18T17:28:45.739Z"
+   "at": "2026-12-18T21:34:35.056Z"
   },
   "android": {
    "ok": true,
    "count": 20,
-   "at": "2026-12-18T17:28:45.750Z"
+   "at": "2026-12-18T21:34:35.065Z"
   }
  }
 }
