@@ -1,6 +1,42 @@
 {
- "updated": "2026-12-18T11:57:50.129Z",
+ "updated": "2026-12-18T17:28:46.568Z",
  "articles": [
+  {
+   "id": "00bed7d324c7",
+   "title": "Observing BGP during an RPKI outage",
+   "summary": "On November 18, 2026, the RIPE NCC published a renewed RPKI Trust Anchor certificate that caused an RPKI outage for some networks. Here we take a look at how this RPKI outage impacted BGP, and suggest mitigations for the future.",
+   "url": "https://blog.cloudflare.com/bgp-during-rpki-outage/",
+   "source": "Cloudflare Blog",
+   "category": "Cloud Computing",
+   "published": "2026-12-18T16:45:08.000Z"
+  },
+  {
+   "id": "d5a31a414001",
+   "title": "Adding custom CodeQL queries to Code Scanning",
+   "summary": "Learn how to configure options in the advanced setup and add custom CodeQL queries. The post Adding custom CodeQL queries to Code Scanning appeared first on The GitHub Blog .",
+   "url": "https://blog.github.com/security/adding-custom-codeql-queries-to-code-scanning/",
+   "source": "GitHub Blog",
+   "category": "Developer Tools",
+   "published": "2026-12-18T16:00:00.000Z"
+  },
+  {
+   "id": "5e8123047fa4",
+   "title": "Why Tonga Is Betting on Underwater Volcano Power",
+   "summary": "The Kingdom of Tonga wants to move away from the expensive imported diesel fuel it uses to generate electricity. But the South Pacific island nation’s lack of land and frequent storms discourage building new energy generation above ground—or even above water. So Tonga’s leaders are turning to someth",
+   "url": "https://spectrum.ieee.org/tonga-offshore-geothermal",
+   "source": "IEEE Spectrum",
+   "category": "Robotics and Automation",
+   "published": "2026-12-18T14:00:01.000Z"
+  },
+  {
+   "id": "927f00e688e8",
+   "title": "The Download: Changing Hollywood’s longevity narrative",
+   "summary": "This is today&#8217;s edition of The Download, our weekday newsletter that provides a daily dose of what&#8217;s going on in the world of technology. Longevity seekers are usually the bad guys. One couple wants to flip the script. Poor Demi Moore. Or, rather, her middle-aged character in The Substan",
+   "url": "https://www.technologyreview.com/2026/12/18/1154095/the-download-longevity-image-anthropic-claude-biology/",
+   "source": "MIT Technology Review",
+   "category": "Artificial Intelligence",
+   "published": "2026-12-18T13:10:00.000Z"
+  },
   {
    "id": "3d5dbc7f49e8",
    "title": "Why people aren’t always onboard with longevity research",
@@ -13,11 +49,29 @@
   {
    "id": "687bc979a324",
    "title": "The shocking methane math of the data center boom",
-   "summary": "In the race to secure AI computing power, some of the biggest tech companies are counting on a type of engine that could substantially boost emissions of methane, a powerful greenhouse gas. Developers of large data centers that are or were set to provide computing resources to Anthropic, Google, Met",
+   "summary": "In the race to secure AI computing power, some of the biggest tech companies are counting on a type of gas engine that could substantially boost emissions of methane, a powerful greenhouse gas. Developers of large data centers that are or were set to provide computing resources to Anthropic, Google,",
    "url": "https://www.technologyreview.com/2026/12/18/1154010/the-shocking-methane-math-of-the-data-center-development-boom/",
    "source": "MIT Technology Review",
    "category": "Artificial Intelligence",
    "published": "2026-12-18T10:00:00.000Z"
+  },
+  {
+   "id": "d7e1ba763c15",
+   "title": "How we built Intelligent UI in ChatGPT",
+   "summary": "Learn how OpenAI built Intelligent UI in ChatGPT using a new response format, server-side compiler, client runtime, and platform-native renderers.",
+   "url": "https://openai.com/index/how-we-built-intelligent-ui",
+   "source": "OpenAI News",
+   "category": "Developer Tools",
+   "published": "2026-12-18T08:00:00.000Z"
+  },
+  {
+   "id": "3aeade938fba",
+   "title": "Introducing GPT-Live-1.2 with full-duplex video",
+   "summary": "GPT-Live-1.2 brings full-duplex video to ChatGPT and the OpenAI API. It can see what you share while listening and responding to you in real time.",
+   "url": "https://openai.com/index/introducing-gpt-live-1-2",
+   "source": "OpenAI News",
+   "category": "Artificial Intelligence",
+   "published": "2026-12-18T08:00:00.000Z"
   },
   {
    "id": "e86c773126ef",
@@ -3546,137 +3600,83 @@
    "source": "arXiv cs.AI",
    "category": "AI Research",
    "published": "2026-12-18T05:00:00.000Z"
-  },
-  {
-   "id": "6d943be1fb5d",
-   "title": "Your model's energy is not your experiment's: lifecycle accounting for retrained ML models",
-   "summary": "arXiv:2511.08120v3 Announce Type: replace-cross Abstract: The energy of a machine learning model is usually reported by running a holdout or cross-validation experiment under an energy tracker. Such experiment-bound figures measure an experiment, not a deployed model, which serves every incoming ins",
-   "url": "https://arxiv.org/abs/2511.08120",
-   "source": "arXiv cs.AI",
-   "category": "AI Research",
-   "published": "2026-12-18T05:00:00.000Z"
-  },
-  {
-   "id": "0a6e916cc001",
-   "title": "Self-Guided Adaptive Safety Alignment: Synthesizing and Internalizing Guidelines in Reasoning Models",
-   "summary": "arXiv:2511.21214v5 Announce Type: replace-cross Abstract: Explicit safety policies can improve reasoning-model safety, but their effective coverage may lag behind evolving jailbreak strategies. We study whether a reasoning model can synthesize and internalize a task-specific safety guideline from a ",
-   "url": "https://arxiv.org/abs/2511.21214",
-   "source": "arXiv cs.AI",
-   "category": "AI Research",
-   "published": "2026-12-18T05:00:00.000Z"
-  },
-  {
-   "id": "a0785227bec8",
-   "title": "Humanity in the Age of AI: Reassessing 2025's Existential-Risk Narratives",
-   "summary": "arXiv:2512.04119v2 Announce Type: replace-cross Abstract: Two 2025 publications, \"AI 2027\" (Kokotajlo et al., 2025) and \"If Anyone Builds It, Everyone Dies\" (Yudkowsky & Soares, 2025), assert that superintelligent artificial intelligence will almost certainly destroy or render humanity obsolete with",
-   "url": "https://arxiv.org/abs/2512.04119",
-   "source": "arXiv cs.AI",
-   "category": "AI Research",
-   "published": "2026-12-18T05:00:00.000Z"
-  },
-  {
-   "id": "ab56f12c9d5e",
-   "title": "MaxShapley: Towards Fair Context Attribution for Generative Search",
-   "summary": "arXiv:2512.05958v3 Announce Type: replace-cross Abstract: Generative search engines based on large language models (LLMs) are replacing traditional search, fundamentally changing how information providers are compensated. To sustain this ecosystem, we need fair mechanisms to attribute and compensate",
-   "url": "https://arxiv.org/abs/2512.05958",
-   "source": "arXiv cs.AI",
-   "category": "AI Research",
-   "published": "2026-12-18T05:00:00.000Z"
-  },
-  {
-   "id": "26fd4645c16d",
-   "title": "Robust and Efficient Zeroth-Order LLM Fine-Tuning via Adaptive Bayesian Subspace Optimizer",
-   "summary": "arXiv:2601.01452v5 Announce Type: replace-cross Abstract: Fine-tuning large language models (LLMs) with zeroth-order (ZO) optimization reduces memory by approximating gradients through function evaluations. However, existing methods suffer from collapse or substantial performance degradation under l",
-   "url": "https://arxiv.org/abs/2601.01452",
-   "source": "arXiv cs.AI",
-   "category": "AI Research",
-   "published": "2026-12-18T05:00:00.000Z"
-  },
-  {
-   "id": "7d8613926e01",
-   "title": "What Do Additional Model Responses Contribute to LLM Cascades?",
-   "summary": "arXiv:2602.19509v4 Announce Type: replace-cross Abstract: What does a language-model cascade gain by asking three small models to answer a question instead of one? We studied this retrospectively in Pyramid MoA, a mixture-of-agents system we designed. Three small models answer independently. Pyramid",
-   "url": "https://arxiv.org/abs/2602.19509",
-   "source": "arXiv cs.AI",
-   "category": "AI Research",
-   "published": "2026-12-18T05:00:00.000Z"
   }
  ],
  "sources": {
   "aws-ml": {
    "ok": true,
    "count": 20,
-   "at": "2026-12-18T11:57:49.012Z"
+   "at": "2026-12-18T17:28:45.742Z"
   },
   "arxiv-ai": {
    "ok": true,
    "count": 480,
-   "at": "2026-12-18T11:57:49.013Z"
+   "at": "2026-12-18T17:28:45.742Z"
   },
   "huggingface": {
    "ok": true,
-   "count": 944,
-   "at": "2026-12-18T11:57:49.010Z"
+   "count": 100,
+   "at": "2026-12-18T17:28:45.741Z"
   },
   "github": {
    "ok": true,
    "count": 10,
-   "at": "2026-12-18T11:57:49.015Z"
+   "at": "2026-12-18T17:28:45.744Z"
   },
   "openai": {
    "ok": true,
-   "count": 1474,
-   "at": "2026-12-18T11:57:48.982Z"
+   "count": 1477,
+   "at": "2026-12-18T17:28:45.711Z"
   },
   "meta-eng": {
    "ok": true,
    "count": 9,
-   "at": "2026-12-18T11:57:49.016Z"
+   "at": "2026-12-18T17:28:45.744Z"
   },
   "ars": {
    "ok": true,
    "count": 20,
-   "at": "2026-12-18T11:57:49.022Z"
+   "at": "2026-12-18T17:28:45.751Z"
   },
   "aws": {
    "ok": true,
    "count": 20,
-   "at": "2026-12-18T11:57:49.019Z"
+   "at": "2026-12-18T17:28:45.749Z"
   },
   "ieee": {
    "ok": true,
    "count": 30,
-   "at": "2026-12-18T11:57:49.021Z"
+   "at": "2026-12-18T17:28:45.751Z"
   },
   "mit-tr": {
    "ok": true,
    "count": 10,
-   "at": "2026-12-18T11:57:49.021Z"
+   "at": "2026-12-18T17:28:45.750Z"
   },
   "cloudflare": {
    "ok": true,
    "count": 20,
-   "at": "2026-12-18T11:57:49.020Z"
+   "at": "2026-12-18T17:28:45.749Z"
   },
   "cisa": {
    "ok": true,
    "count": 30,
-   "at": "2026-12-18T11:57:49.017Z"
+   "at": "2026-12-18T17:28:45.746Z"
   },
   "krebs": {
    "ok": true,
    "count": 10,
-   "at": "2026-12-18T11:57:49.017Z"
+   "at": "2026-12-18T17:28:45.747Z"
   },
   "google-ai": {
    "ok": true,
    "count": 20,
-   "at": "2026-12-18T11:57:49.009Z"
+   "at": "2026-12-18T17:28:45.739Z"
   },
   "android": {
    "ok": true,
    "count": 20,
-   "at": "2026-12-18T11:57:49.020Z"
+   "at": "2026-12-18T17:28:45.750Z"
   }
  }
 }
