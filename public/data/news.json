@@ -1,6 +1,24 @@
 {
- "updated": "2026-12-17T21:46:22.383Z",
+ "updated": "2026-12-18T03:51:27.016Z",
  "articles": [
+  {
+   "id": "60eecbf2d5b0",
+   "title": "How GitHub Copilot Fusion picks a model, and other questions from GitHub Copilot Day",
+   "summary": "Get answers to your top questions from GitHub Copilot Day, from how Copilot Fusion picks models to fine-tuning code reviews, building automations, and keeping AI costs predictable. The post How GitHub Copilot Fusion picks a model, and other questions from GitHub Copilot Day appeared first on The Git",
+   "url": "https://blog.github.com/ai-and-ml/how-github-copilot-fusion-picks-a-model-and-other-questions-from-github-copilot-day/",
+   "source": "GitHub Blog",
+   "category": "Robotics and Automation",
+   "published": "2026-12-17T23:34:10.000Z"
+  },
+  {
+   "id": "59f1bf3e6f68",
+   "title": "Fine-Tuning NVIDIA Nemotron 3.5 Decision for Model Handoff in Agents",
+   "summary": "",
+   "url": "https://huggingface.co/blog/nvidia/nemotron-decide-handoff",
+   "source": "Hugging Face Blog",
+   "category": "Machine Learning",
+   "published": "2026-12-17T22:51:03.000Z"
+  },
   {
    "id": "78dc2600cdc6",
    "title": "Build and refine dashboards through conversation in AWS Quick",
@@ -220,7 +238,7 @@
   {
    "id": "cbc26c00e41a",
    "title": "Oxford Instruments Imaris Viewer",
-   "summary": "View CSAF Summary Successful exploitation of these vulnerabilities could allow an attacker to disclosure information and execute arbitrary code. The following versions of Oxford Instruments Imaris Viewer are affected: Imaris Viewer <=11.01 (CVE-2026-1234, CVE-2026-12345) CVSS Vendor Equipment v3 7.8",
+   "summary": "View CSAF Summary Successful exploitation of these vulnerabilities could allow an attacker to disclosure information and execute arbitrary code. The following versions of Oxford Instruments Imaris Viewer are affected: Imaris Viewer <=11.01 (CVE-2026-155310, CVE-2026-155311) CVSS Vendor Equipment v3 ",
    "url": "https://www.cisa.gov/news-events/ics-medical-advisories/icsma-26-351-02",
    "source": "CISA Advisories",
    "category": "Cybersecurity",
@@ -3521,6 +3539,15 @@
    "published": "2026-12-17T00:00:00.000Z"
   },
   {
+   "id": "e53cf76d54f9",
+   "title": "Meet the developers shaping the next wave of Android XR apps",
+   "summary": "Google Play now features more than 200 differentiated Made for XR apps and games for immersive experiences, and several Catalyst Program teams are right in the middle of that momentum.",
+   "url": "https://developer.android.com/blog/posts/meet-the-developers-shaping-the-next-wave-of-android-xr-apps-2026",
+   "source": "Android Developers Blog",
+   "category": "Mobile Technology",
+   "published": "2026-12-17T00:00:00.000Z"
+  },
+  {
    "id": "ba8f43e0fa8f",
    "title": "How it works: time-based garbage collection triggering",
    "summary": "Android is fundamentally changing the way garbage collection is triggered in apps managed by the Android Runtime (ART).",
@@ -3573,110 +3600,83 @@
    "source": "AWS Machine Learning Blog",
    "category": "Cloud Computing",
    "published": "2026-12-16T16:43:51.000Z"
-  },
-  {
-   "id": "49d14c1f92e5",
-   "title": "Advancing frontier cyber defense with Gemini Titanium",
-   "summary": "Gemini Titanium is our frontier cybersecurity model with state-of-the-art performance for cyber defense.",
-   "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
-   "source": "Google AI Blog",
-   "category": "Cybersecurity",
-   "published": "2026-12-16T16:00:00.000Z"
-  },
-  {
-   "id": "a37920c92225",
-   "title": "The Download: The internet&#8217;s bot takeover and introducing AI @ Work",
-   "summary": "This is today&#8217;s edition of The Download, our weekday newsletter that provides a daily dose of what&#8217;s going on in the world of technology. Bots have taken over the internet. The data confirms it.&#160; The internet has never been busier, but at the same time it feels awfully lonely out th",
-   "url": "https://www.technologyreview.com/2026/12/16/1148243/the-download-internet-bot-takeover-ai-at-work/",
-   "source": "MIT Technology Review",
-   "category": "Artificial Intelligence",
-   "published": "2026-12-16T14:10:00.000Z"
-  },
-  {
-   "id": "df3fca8138de",
-   "title": "A year in milliseconds: 2026 Radar Year in Review",
-   "summary": "Bots became the majority of HTML requests, a World Cup final moved global traffic, Starlink reached remote corners of the map, and the Internet got more secure. Here's what Cloudflare Radar saw in 2026.",
-   "url": "https://blog.cloudflare.com/radar-2026-year-in-review/",
-   "source": "Cloudflare Blog",
-   "category": "Cloud Computing",
-   "published": "2026-12-16T14:01:07.000Z"
   }
  ],
  "sources": {
   "aws-ml": {
    "ok": true,
    "count": 20,
-   "at": "2026-12-17T21:46:21.578Z"
+   "at": "2026-12-18T03:51:26.330Z"
   },
   "arxiv-ai": {
    "ok": true,
    "count": 359,
-   "at": "2026-12-17T21:46:21.579Z"
+   "at": "2026-12-18T03:51:26.331Z"
   },
   "huggingface": {
    "ok": true,
    "count": 944,
-   "at": "2026-12-17T21:46:21.577Z"
+   "at": "2026-12-18T03:51:26.329Z"
   },
   "github": {
    "ok": true,
    "count": 10,
-   "at": "2026-12-17T21:46:21.581Z"
+   "at": "2026-12-18T03:51:26.332Z"
   },
   "openai": {
    "ok": true,
    "count": 1474,
-   "at": "2026-12-17T21:46:21.553Z"
+   "at": "2026-12-18T03:51:26.305Z"
   },
   "meta-eng": {
    "ok": true,
    "count": 9,
-   "at": "2026-12-17T21:46:21.582Z"
+   "at": "2026-12-18T03:51:26.333Z"
   },
   "ars": {
    "ok": true,
    "count": 20,
-   "at": "2026-12-17T21:46:21.587Z"
+   "at": "2026-12-18T03:51:26.339Z"
   },
   "aws": {
    "ok": true,
    "count": 20,
-   "at": "2026-12-17T21:46:21.584Z"
+   "at": "2026-12-18T03:51:26.336Z"
   },
   "ieee": {
    "ok": true,
    "count": 30,
-   "at": "2026-12-17T21:46:21.587Z"
+   "at": "2026-12-18T03:51:26.338Z"
   },
   "mit-tr": {
    "ok": true,
    "count": 10,
-   "at": "2026-12-17T21:46:21.586Z"
+   "at": "2026-12-18T03:51:26.338Z"
   },
   "cloudflare": {
    "ok": true,
    "count": 20,
-   "at": "2026-12-17T21:46:21.585Z"
+   "at": "2026-12-18T03:51:26.337Z"
   },
   "cisa": {
    "ok": true,
    "count": 30,
-   "at": "2026-12-17T21:46:21.582Z"
+   "at": "2026-12-18T03:51:26.334Z"
   },
   "krebs": {
    "ok": true,
    "count": 10,
-   "at": "2026-12-17T21:46:21.583Z"
+   "at": "2026-12-18T03:51:26.335Z"
   },
   "google-ai": {
    "ok": true,
    "count": 20,
-   "at": "2026-12-17T21:46:21.576Z"
+   "at": "2026-12-18T03:51:26.328Z"
   },
   "android": {
    "ok": true,
    "count": 20,
-   "at": "2026-12-17T21:46:21.586Z"
+   "at": "2026-12-18T03:51:26.338Z"
   }
  }
 }
