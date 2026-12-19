@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T03:46:55.714Z",
+ "updated": "2026-12-19T11:28:10.338Z",
  "articles": [
   {
    "id": "c4eafe5620a7",
@@ -65,21 +65,21 @@
    "published": "2026-12-18T16:45:08.000Z"
   },
   {
-   "id": "d5a31a414001",
-   "title": "Adding custom CodeQL queries to Code Scanning",
-   "summary": "Learn how to configure options in the advanced setup and add custom CodeQL queries. The post Adding custom CodeQL queries to Code Scanning appeared first on The GitHub Blog .",
-   "url": "https://blog.github.com/security/adding-custom-codeql-queries-to-code-scanning/",
-   "source": "GitHub Blog",
-   "category": "Developer Tools",
-   "published": "2026-12-18T16:00:00.000Z"
-  },
-  {
    "id": "2311d667b147",
    "title": "Google’s 2026 year in review: Research breakthroughs for the agentic era",
    "summary": "Look back on a year of progress at Google that transformed how people work, create, and solve problems.",
    "url": "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/",
    "source": "Google AI Blog",
    "category": "Artificial Intelligence",
+   "published": "2026-12-18T16:00:00.000Z"
+  },
+  {
+   "id": "d5a31a414001",
+   "title": "Adding custom CodeQL queries to Code Scanning",
+   "summary": "Learn how to configure options in the advanced setup and add custom CodeQL queries. The post Adding custom CodeQL queries to Code Scanning appeared first on The GitHub Blog .",
+   "url": "https://blog.github.com/security/adding-custom-codeql-queries-to-code-scanning/",
+   "source": "GitHub Blog",
+   "category": "Developer Tools",
    "published": "2026-12-18T16:00:00.000Z"
   },
   {
@@ -3606,77 +3606,77 @@
   "aws-ml": {
    "ok": true,
    "count": 20,
-   "at": "2026-12-19T03:46:54.845Z"
+   "at": "2026-12-19T11:28:09.562Z"
   },
   "arxiv-ai": {
    "ok": true,
-   "count": 480,
-   "at": "2026-12-19T03:46:54.846Z"
+   "count": 0,
+   "at": "2026-12-19T11:28:09.563Z"
   },
   "huggingface": {
    "ok": true,
    "count": 100,
-   "at": "2026-12-19T03:46:54.844Z"
+   "at": "2026-12-19T11:28:09.561Z"
   },
   "github": {
    "ok": true,
    "count": 10,
-   "at": "2026-12-19T03:46:54.847Z"
+   "at": "2026-12-19T11:28:09.564Z"
   },
   "openai": {
    "ok": true,
    "count": 1481,
-   "at": "2026-12-19T03:46:54.819Z"
+   "at": "2026-12-19T11:28:09.538Z"
   },
   "meta-eng": {
    "ok": true,
    "count": 9,
-   "at": "2026-12-19T03:46:54.849Z"
+   "at": "2026-12-19T11:28:09.566Z"
   },
   "ars": {
    "ok": true,
    "count": 20,
-   "at": "2026-12-19T03:46:54.854Z"
+   "at": "2026-12-19T11:28:09.571Z"
   },
   "aws": {
    "ok": true,
    "count": 20,
-   "at": "2026-12-19T03:46:54.851Z"
+   "at": "2026-12-19T11:28:09.569Z"
   },
   "ieee": {
    "ok": true,
    "count": 30,
-   "at": "2026-12-19T03:46:54.853Z"
+   "at": "2026-12-19T11:28:09.571Z"
   },
   "mit-tr": {
    "ok": true,
    "count": 10,
-   "at": "2026-12-19T03:46:54.853Z"
+   "at": "2026-12-19T11:28:09.570Z"
   },
   "cloudflare": {
    "ok": true,
    "count": 20,
-   "at": "2026-12-19T03:46:54.852Z"
+   "at": "2026-12-19T11:28:09.569Z"
   },
   "cisa": {
    "ok": true,
    "count": 30,
-   "at": "2026-12-19T03:46:54.849Z"
+   "at": "2026-12-19T11:28:09.567Z"
   },
   "krebs": {
    "ok": true,
    "count": 10,
-   "at": "2026-12-19T03:46:54.850Z"
+   "at": "2026-12-19T11:28:09.567Z"
   },
   "google-ai": {
    "ok": true,
    "count": 20,
-   "at": "2026-12-19T03:46:54.843Z"
+   "at": "2026-12-19T11:28:09.561Z"
   },
   "android": {
    "ok": true,
    "count": 20,
-   "at": "2026-12-19T03:46:54.852Z"
+   "at": "2026-12-19T11:28:09.570Z"
   }
  }
 }
