@@ -1,6 +1,15 @@
 {
- "updated": "2026-12-18T21:34:35.802Z",
+ "updated": "2026-12-19T03:46:55.714Z",
  "articles": [
+  {
+   "id": "c4eafe5620a7",
+   "title": "PBS station learned “important lessons” after losing access to 50TB of data",
+   "summary": "Nine PBS couldn't access the data after its cloud service provider ghosted it.",
+   "url": "https://arstechnica.com/information-technology/2026/12/pbs-station-learned-important-lessons-after-losing-access-to-50tb-of-data/",
+   "source": "Ars Technica",
+   "category": "Cloud Computing",
+   "published": "2026-12-18T22:55:08.000Z"
+  },
   {
    "id": "8ca9653b2f31",
    "title": "Introducing GLM 5.4 on Amazon Bedrock",
@@ -111,7 +120,7 @@
   },
   {
    "id": "3d5dbc7f49e8",
-   "title": "Why people aren’t always onboard with longevity research",
+   "title": "Why people aren’t always on board with longevity research",
    "summary": "Picture the scene: A woman becomes acutely aware of the toll that aging is taking on her body. She’s losing work because of it. She wants to find a way to slow or potentially reverse some of the physical effects. Can you sympathize? These efforts are usually ill-fated in films and TV shows, as you’l",
    "url": "https://www.technologyreview.com/2026/12/18/1153942/why-people-arent-always-onboard-with-longevity-research/",
    "source": "MIT Technology Review",
@@ -3591,92 +3600,83 @@
    "source": "arXiv cs.AI",
    "category": "AI Research",
    "published": "2026-12-18T05:00:00.000Z"
-  },
-  {
-   "id": "8438dd054c61",
-   "title": "Probably Approximately Correct Federated Learning",
-   "summary": "arXiv:2304.04641v5 Announce Type: replace-cross Abstract: Federated learning (FL) is a decentralized learning framework that prioritizes privacy, utility, and efficiency. Determining how to balance these three objectives is important for reliable federated learning. Can the trade-off be formulated a",
-   "url": "https://arxiv.org/abs/2304.04641",
-   "source": "arXiv cs.AI",
-   "category": "AI Research",
-   "published": "2026-12-18T05:00:00.000Z"
   }
  ],
  "sources": {
   "aws-ml": {
    "ok": true,
    "count": 20,
-   "at": "2026-12-18T21:34:35.058Z"
+   "at": "2026-12-19T03:46:54.845Z"
   },
   "arxiv-ai": {
    "ok": true,
    "count": 480,
-   "at": "2026-12-18T21:34:35.060Z"
+   "at": "2026-12-19T03:46:54.846Z"
   },
   "huggingface": {
    "ok": true,
    "count": 100,
-   "at": "2026-12-18T21:34:35.057Z"
+   "at": "2026-12-19T03:46:54.844Z"
   },
   "github": {
    "ok": true,
    "count": 10,
-   "at": "2026-12-18T21:34:35.061Z"
+   "at": "2026-12-19T03:46:54.847Z"
   },
   "openai": {
    "ok": true,
-   "count": 1478,
-   "at": "2026-12-18T21:34:35.035Z"
+   "count": 1481,
+   "at": "2026-12-19T03:46:54.819Z"
   },
   "meta-eng": {
    "ok": true,
    "count": 9,
-   "at": "2026-12-18T21:34:35.061Z"
+   "at": "2026-12-19T03:46:54.849Z"
   },
   "ars": {
    "ok": true,
    "count": 20,
-   "at": "2026-12-18T21:34:35.066Z"
+   "at": "2026-12-19T03:46:54.854Z"
   },
   "aws": {
    "ok": true,
    "count": 20,
-   "at": "2026-12-18T21:34:35.064Z"
+   "at": "2026-12-19T03:46:54.851Z"
   },
   "ieee": {
    "ok": true,
    "count": 30,
-   "at": "2026-12-18T21:34:35.066Z"
+   "at": "2026-12-19T03:46:54.853Z"
   },
   "mit-tr": {
    "ok": true,
    "count": 10,
-   "at": "2026-12-18T21:34:35.065Z"
+   "at": "2026-12-19T03:46:54.853Z"
   },
   "cloudflare": {
    "ok": true,
    "count": 20,
-   "at": "2026-12-18T21:34:35.065Z"
+   "at": "2026-12-19T03:46:54.852Z"
   },
   "cisa": {
    "ok": true,
    "count": 30,
-   "at": "2026-12-18T21:34:35.062Z"
+   "at": "2026-12-19T03:46:54.849Z"
   },
   "krebs": {
    "ok": true,
    "count": 10,
-   "at": "2026-12-18T21:34:35.063Z"
+   "at": "2026-12-19T03:46:54.850Z"
   },
   "google-ai": {
    "ok": true,
    "count": 20,
-   "at": "2026-12-18T21:34:35.056Z"
+   "at": "2026-12-19T03:46:54.843Z"
   },
   "android": {
    "ok": true,
    "count": 20,
-   "at": "2026-12-18T21:34:35.065Z"
+   "at": "2026-12-19T03:46:54.852Z"
   }
  }
 }
