@@ -1,6 +1,15 @@
 {
- "updated": "2026-12-19T20:52:09.979Z",
+ "updated": "2026-12-20T03:33:39.335Z",
  "articles": [
+  {
+   "id": "1f38fae9d1a0",
+   "title": "California Compels Big Tech to Label Media to Reveal Deepfakes",
+   "summary": "Generative AI has led to a global blight of deepfake media. In 2025, deepfake video impersonation scams on social media cost consumers and businesses an estimated US $1.73 billion , cybersecurity firm Surfshark says. The chairman of an Italian private bank mistakenly transferred € 95 million (US $10",
+   "url": "https://spectrum.ieee.org/california-deepfake-law",
+   "source": "IEEE Spectrum",
+   "category": "Cybersecurity",
+   "published": "2026-12-19T14:00:01.000Z"
+  },
   {
    "id": "c4eafe5620a7",
    "title": "PBS station learned “important lessons” after losing access to 50TB of data",
@@ -3591,92 +3600,83 @@
    "source": "arXiv cs.AI",
    "category": "AI Research",
    "published": "2026-12-18T05:00:00.000Z"
-  },
-  {
-   "id": "a34bb17f27f7",
-   "title": "Codar-Bio-Bench: Evaluating Autonomous Agents on Open-Ended Bioinformatics Studies with Evidence-Grounded Multimodal Scoring",
-   "summary": "arXiv:2612.25928v2 Announce Type: replace Abstract: Open-ended bioinformatics studies admit multiple defensible conclusions. Evaluating an autonomous research agent must go beyond the final answer to ask whether each claim is backed by a reproducible analysis and by figures traceable to the data. We",
-   "url": "https://arxiv.org/abs/2612.25928",
-   "source": "arXiv cs.AI",
-   "category": "AI Research",
-   "published": "2026-12-18T05:00:00.000Z"
   }
  ],
  "sources": {
   "aws-ml": {
    "ok": true,
    "count": 20,
-   "at": "2026-12-19T20:52:09.075Z"
+   "at": "2026-12-20T03:33:38.240Z"
   },
   "arxiv-ai": {
    "ok": true,
    "count": 0,
-   "at": "2026-12-19T20:52:09.076Z"
+   "at": "2026-12-20T03:33:38.241Z"
   },
   "huggingface": {
    "ok": true,
    "count": 100,
-   "at": "2026-12-19T20:52:09.074Z"
+   "at": "2026-12-20T03:33:38.239Z"
   },
   "github": {
    "ok": true,
    "count": 10,
-   "at": "2026-12-19T20:52:09.077Z"
+   "at": "2026-12-20T03:33:38.244Z"
   },
   "openai": {
    "ok": true,
    "count": 1481,
-   "at": "2026-12-19T20:52:09.043Z"
+   "at": "2026-12-20T03:33:38.206Z"
   },
   "meta-eng": {
    "ok": true,
    "count": 9,
-   "at": "2026-12-19T20:52:09.080Z"
+   "at": "2026-12-20T03:33:38.245Z"
   },
   "ars": {
    "ok": true,
    "count": 20,
-   "at": "2026-12-19T20:52:09.086Z"
+   "at": "2026-12-20T03:33:38.251Z"
   },
   "aws": {
    "ok": true,
    "count": 20,
-   "at": "2026-12-19T20:52:09.083Z"
+   "at": "2026-12-20T03:33:38.248Z"
   },
   "ieee": {
    "ok": true,
    "count": 30,
-   "at": "2026-12-19T20:52:09.086Z"
+   "at": "2026-12-20T03:33:38.251Z"
   },
   "mit-tr": {
    "ok": true,
    "count": 10,
-   "at": "2026-12-19T20:52:09.085Z"
+   "at": "2026-12-20T03:33:38.250Z"
   },
   "cloudflare": {
    "ok": true,
    "count": 20,
-   "at": "2026-12-19T20:52:09.084Z"
+   "at": "2026-12-20T03:33:38.249Z"
   },
   "cisa": {
    "ok": true,
    "count": 30,
-   "at": "2026-12-19T20:52:09.081Z"
+   "at": "2026-12-20T03:33:38.246Z"
   },
   "krebs": {
    "ok": true,
    "count": 10,
-   "at": "2026-12-19T20:52:09.081Z"
+   "at": "2026-12-20T03:33:38.246Z"
   },
   "google-ai": {
    "ok": true,
    "count": 20,
-   "at": "2026-12-19T20:52:09.072Z"
+   "at": "2026-12-20T03:33:38.238Z"
   },
   "android": {
    "ok": true,
    "count": 20,
-   "at": "2026-12-19T20:52:09.085Z"
+   "at": "2026-12-20T03:33:38.250Z"
   }
  }
 }
