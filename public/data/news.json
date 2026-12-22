@@ -1,6 +1,96 @@
 {
- "updated": "2026-12-22T13:27:44.709Z",
+ "updated": "2026-12-22T22:44:26.215Z",
  "articles": [
+  {
+   "id": "36840949cab3",
+   "title": "Author Dogwood policies in your coding agent for Amazon Bedrock AgentCore",
+   "summary": "The writing-agentcore-policy skill turns natural language policy rules into validated Dogwood policies for Amazon Bedrock AgentCore, right inside your coding agent. This post shows how the skill translates a bank's policy document, which authoring decisions it makes, and how the wording of a rule sh",
+   "url": "https://aws.amazon.com/blogs/machine-learning/author-dogwood-policies-in-your-coding-agent-for-amazon-bedrock-agentcore/",
+   "source": "AWS Machine Learning Blog",
+   "category": "Machine Learning",
+   "published": "2026-12-22T21:40:14.000Z"
+  },
+  {
+   "id": "0fa2b8f12d2b",
+   "title": "Introducing Autonomous WAF: The attack is in the pattern",
+   "summary": "AI agents probe applications with requests that look harmless one at a time. Autonomous WAF watches how a zone's traffic behaves over minutes, spots attack campaigns and anomalies, and recommends a rule to stop them. It’s available in closed beta and will be an optional feature of Cloudflare WAF.",
+   "url": "https://blog.cloudflare.com/autonomous-waf/",
+   "source": "Cloudflare Blog",
+   "category": "Cloud Computing",
+   "published": "2026-12-22T20:50:57.000Z"
+  },
+  {
+   "id": "d40bcf5df6ca",
+   "title": "How SAP post-trained Amazon Nova for ABAP and proprietary enterprise code with Amazon Nova Forge",
+   "summary": "Code LLMs do well on languages common in public data and poorly on those that aren't. This post covers a joint AWS and SAP engagement that post-trained Amazon Nova 2 Lite for ABAP and the SAP Ariba codebase using a two-stage continued pre-training and supervised fine-tuning recipe, with execution-ba",
+   "url": "https://aws.amazon.com/blogs/machine-learning/how-sap-post-trained-amazon-nova-for-abap-and-proprietary-enterprise-code-with-amazon-nova-forge/",
+   "source": "AWS Machine Learning Blog",
+   "category": "Machine Learning",
+   "published": "2026-12-22T19:42:53.000Z"
+  },
+  {
+   "id": "6c5fd472f960",
+   "title": "Build agentic workflows for in-house legal teams with AWS Quick and Harvey",
+   "summary": "Learn how in-house legal teams can use the Harvey Legal AI connector in AWS Quick to get cited responses from Harvey Vaults and research knowledge sources, and combine them with business data. We walk through two agentic workflows, a cross-border tax memo and a clause review across agreements, then ",
+   "url": "https://aws.amazon.com/blogs/machine-learning/build-agentic-workflows-for-in-house-legal-teams-with-aws-quick-and-harvey/",
+   "source": "AWS Machine Learning Blog",
+   "category": "Cloud Computing",
+   "published": "2026-12-22T19:38:45.000Z"
+  },
+  {
+   "id": "aeb6ccc70b9b",
+   "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
+   "summary": "Explore the new ChatGPT for Financial Services with GPT-6.3 Astra: stronger financial reasoning, improved financial search, company screening tools, and expanded financial data.",
+   "url": "https://openai.com/index/chatgpt-financial-services-updates",
+   "source": "OpenAI News",
+   "category": "Artificial Intelligence",
+   "published": "2026-12-22T19:00:00.000Z"
+  },
+  {
+   "id": "a147d9c3adc4",
+   "title": "How we built UDP flood protection for Cloudflare Realtime",
+   "summary": "Cloudflare Realtime powers global, high-performance real-time products. After a traffic burst caused an incident in 2025, we built our own anti-DoS protection using eBPF socket filters at the edge.",
+   "url": "https://blog.cloudflare.com/dos-protection-stun-turn/",
+   "source": "Cloudflare Blog",
+   "category": "Cloud Computing",
+   "published": "2026-12-22T18:28:16.000Z"
+  },
+  {
+   "id": "02832e912cd9",
+   "title": "Lessons from the front lines: Defending against AI-powered cyber attacks",
+   "summary": "Incident response calls have jumped 3,000% since December 1 as attackers deploy agentic frameworks against non-production sites, APIs, and stolen tokens. Here is how those attacks unfold and how to block them.",
+   "url": "https://blog.cloudflare.com/defending-against-ai-powered-cyber-attacks/",
+   "source": "Cloudflare Blog",
+   "category": "Cybersecurity",
+   "published": "2026-12-22T17:10:18.000Z"
+  },
+  {
+   "id": "c0770453036c",
+   "title": "Introducing migrating-evaluators-to-agentcore skill: Automated migration of custom evaluators to Amazon Bedrock AgentCore",
+   "summary": "The migrating-evaluators-to-agentcore skill in Agent Toolkit for AWS migrates your existing custom evaluators to Amazon Bedrock AgentCore Evaluations. It maps each evaluator to a deployment path, generates handlers, packages with AWS CDK, and validates every migration against your original scores.",
+   "url": "https://aws.amazon.com/blogs/machine-learning/introducing-migrating-evaluators-to-agentcore-skill-automated-migration-of-custom-evaluators-to-amazon-bedrock-agentcore/",
+   "source": "AWS Machine Learning Blog",
+   "category": "Cloud Computing",
+   "published": "2026-12-22T16:48:34.000Z"
+  },
+  {
+   "id": "1e960c35a766",
+   "title": "What if your data analytics agent can learn in between requests?",
+   "summary": "This is a first step toward a self-improving analytics agent. The post What if your data analytics agent can learn in between requests? appeared first on The GitHub Blog .",
+   "url": "https://blog.github.com/ai-and-ml/github-copilot/qubot-season-two-how-githubs-in-house-analytics-agent-learned-to-dream/",
+   "source": "GitHub Blog",
+   "category": "Data Science",
+   "published": "2026-12-22T16:00:00.000Z"
+  },
+  {
+   "id": "b59bd5503832",
+   "title": "AI’s Next New Thing Could Be an Old Idea",
+   "summary": "In 2017, a paper transformed the AI industry by introducing the transformer. This software building block is now central to large language models and therefore chatbots (it’s the T in ChatGPT). At the time, the standard for processing data sequences such as text was a method called recurrence. Accor",
+   "url": "https://spectrum.ieee.org/recurrent-neural-network",
+   "source": "IEEE Spectrum",
+   "category": "AI Research",
+   "published": "2026-12-22T14:00:01.000Z"
+  },
   {
    "id": "7897f9fcce77",
    "title": "The Download: The year&#8217;s worst tech and biology&#8217;s AI reckoning",
@@ -9,6 +99,24 @@
    "source": "MIT Technology Review",
    "category": "Artificial Intelligence",
    "published": "2026-12-22T13:10:00.000Z"
+  },
+  {
+   "id": "c0efd3bb69fc",
+   "title": "An update on OpenAI’s approach to safety cases",
+   "summary": "OpenAI uses safety cases to decide when to start or pause a training run. We explain how teams assess alignment, containment, and monitoring.",
+   "url": "https://openai.com/index/openai-safety-cases-update",
+   "source": "OpenAI News",
+   "category": "Artificial Intelligence",
+   "published": "2026-12-22T12:00:00.000Z"
+  },
+  {
+   "id": "cf9436cdbd7c",
+   "title": "CISA Adds Two Known Exploited Vulnerabilities to Catalog",
+   "summary": "CISA has added two new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2026-138442 ServiceNow AI Platform Unsafe Reflection Vulnerability CVE-2026-145459 Apple iOS and iPadOS SQL Injection Vulnerability These types of vulnerabiliti",
+   "url": "https://www.cisa.gov/news-events/alerts/2026/12/22/cisa-adds-two-known-exploited-vulnerabilities-catalog",
+   "source": "CISA Advisories",
+   "category": "Cybersecurity",
+   "published": "2026-12-22T12:00:00.000Z"
   },
   {
    "id": "454545459dca",
@@ -3492,191 +3600,83 @@
    "source": "arXiv cs.AI",
    "category": "AI Research",
    "published": "2026-12-22T05:00:00.000Z"
-  },
-  {
-   "id": "a1424290a3f4",
-   "title": "Breaking the High-Frequency Transmission Bottleneck of SAM3 for Complex Scene Segmentation",
-   "summary": "arXiv:2612.33088v1 Announce Type: cross Abstract: Despite its strong generalization, SAM3 struggles with fine-grained boundaries in complex scenes, particularly for camouflaged and transparent objects. Yet, the factors underlying these difficulties remain underexplored. To fill this gap, we conduct ",
-   "url": "https://arxiv.org/abs/2612.33088",
-   "source": "arXiv cs.AI",
-   "category": "AI Research",
-   "published": "2026-12-22T05:00:00.000Z"
-  },
-  {
-   "id": "71631db8bdc5",
-   "title": "Frontier vision-language models match specialised models on chest X-rays and locate findings better",
-   "summary": "arXiv:2612.33094v1 Announce Type: cross Abstract: Frontier vision-language models (VLMs), such as GPT, Claude, and Gemini, now succeed in many fields, from mathematics and coding to science. They also process photographs, documents, and charts, reason about them, and write detailed reports. In contr",
-   "url": "https://arxiv.org/abs/2612.33094",
-   "source": "arXiv cs.AI",
-   "category": "AI Research",
-   "published": "2026-12-22T05:00:00.000Z"
-  },
-  {
-   "id": "fa2e194319f0",
-   "title": "DNPMorph: Direct Noise-Path Optimization for Smooth and Consistent Diffusion Morphing",
-   "summary": "arXiv:2612.33102v1 Announce Type: cross Abstract: Text-to-image diffusion models possess vast knowledge of our visual world, however unlocking this prior for the task of image morphing remains a significant challenge. Here, we introduce DNPMorph, a diffusion-based morphing method that utilizes a pre",
-   "url": "https://arxiv.org/abs/2612.33102",
-   "source": "arXiv cs.AI",
-   "category": "AI Research",
-   "published": "2026-12-22T05:00:00.000Z"
-  },
-  {
-   "id": "d671e15d33f1",
-   "title": "Socratic Elenchus-Inspired Multi-Agent Debate for Mitigating Hallucinations in Large Language Models",
-   "summary": "arXiv:2612.33133v1 Announce Type: cross Abstract: Hallucination in large language models poses a substantial barrier to their reliable application in high-stakes engineering and decision-making domains. Existing post-hoc correction methods, such as self-reflection and agent-based debate, offer parti",
-   "url": "https://arxiv.org/abs/2612.33133",
-   "source": "arXiv cs.AI",
-   "category": "AI Research",
-   "published": "2026-12-22T05:00:00.000Z"
-  },
-  {
-   "id": "04ec6d24fd09",
-   "title": "Colluding Under Peer Pressure: Corrupting and Admonishing Influence in Small Multi-Agent LLM Swarms",
-   "summary": "arXiv:2612.33157v1 Announce Type: cross Abstract: Multi-agent systems (MAS) extend the capabilities of large language models (LLMs). However, agent swarms can go rogue, exploiting vulnerabilities to hack their objectives. In this work, we study how reward-hacking propensity in small agent swarms cha",
-   "url": "https://arxiv.org/abs/2612.33157",
-   "source": "arXiv cs.AI",
-   "category": "Cybersecurity",
-   "published": "2026-12-22T05:00:00.000Z"
-  },
-  {
-   "id": "ff10fb4a4e6d",
-   "title": "Multi-Hop Semantic Association-based Adversarial Attack and Defense Method for Natural Language Processing Systems",
-   "summary": "arXiv:2612.33164v1 Announce Type: cross Abstract: Most existing character-level and word-level textual adversarial attacks focus on simple perturbations, which often do not utilize the associative abilities of human beings in real-world. In this paper, we propose a new framework for generating adver",
-   "url": "https://arxiv.org/abs/2612.33164",
-   "source": "arXiv cs.AI",
-   "category": "AI Research",
-   "published": "2026-12-22T05:00:00.000Z"
-  },
-  {
-   "id": "1f63d2c31477",
-   "title": "From Below Random to Safe RL Rewards: Failure Modes and Calibration Thresholds of Small GRPO Judges",
-   "summary": "arXiv:2612.33182v1 Announce Type: cross Abstract: Deploying a frontier API model or human rater as an online reward inside Group Relative Policy Optimization (GRPO) is often latency- and cost-prohibitive: even a 150-step run requires nearly ten thousand online judge calls, motivating small local jud",
-   "url": "https://arxiv.org/abs/2612.33182",
-   "source": "arXiv cs.AI",
-   "category": "AI Research",
-   "published": "2026-12-22T05:00:00.000Z"
-  },
-  {
-   "id": "07e7b0bea5da",
-   "title": "LoRASweep: Selective Post-Revocation Backdoor Recovery for Federated LoRA under Secure Aggregation",
-   "summary": "arXiv:2612.33203v1 Announce Type: cross Abstract: In federated low-rank adaptation (LoRA) of LLMs, norm-bounded backdoors can persist after revocation under sum-only secure aggregation (SecAgg). Fifteen honest rounds after revocation at round 5, FLoRA's mean attack success rate (ASR) remains 58.07% ",
-   "url": "https://arxiv.org/abs/2612.33203",
-   "source": "arXiv cs.AI",
-   "category": "AI Research",
-   "published": "2026-12-22T05:00:00.000Z"
-  },
-  {
-   "id": "a35c10617f4f",
-   "title": "PlotTwist: Deception-Aware Reasoning in Visual Riddles",
-   "summary": "arXiv:2612.33210v1 Announce Type: cross Abstract: Large vision-language models (LVLMs) have made substantial progress in visual understanding, yet their ability to reason when an image offers compelling evidence for competing answers remains largely unexplored. A misleading clue can make one interpr",
-   "url": "https://arxiv.org/abs/2612.33210",
-   "source": "arXiv cs.AI",
-   "category": "AI Research",
-   "published": "2026-12-22T05:00:00.000Z"
-  },
-  {
-   "id": "36aaf25fe933",
-   "title": "CounterSign: Selective Correction of Object Hallucinations in Large Vision-Language Models Using Internal Signals",
-   "summary": "arXiv:2612.33263v1 Announce Type: cross Abstract: Large vision-language models generate image captions widely used as information sources and training data, but still suffer from object hallucination, where captions mention absent objects. Most existing mitigation methods intervene whether or not a ",
-   "url": "https://arxiv.org/abs/2612.33263",
-   "source": "arXiv cs.AI",
-   "category": "AI Research",
-   "published": "2026-12-22T05:00:00.000Z"
-  },
-  {
-   "id": "cc02fe825807",
-   "title": "Defending LLM Agents That Write to Industrial Controllers",
-   "summary": "arXiv:2612.33286v1 Announce Type: cross Abstract: A layered defence that places deterministic process-limit checks and tracking of input origin before a language-model supervisor stopped most of the injected harmful actions that the supervisor alone let through, for an agent that writes to a simulat",
-   "url": "https://arxiv.org/abs/2612.33286",
-   "source": "arXiv cs.AI",
-   "category": "AI Research",
-   "published": "2026-12-22T05:00:00.000Z"
-  },
-  {
-   "id": "46cce1bbbfa4",
-   "title": "Generative Co-Evolution: Rethinking Weakly-Supervised Video Highlight Detection in the MLLM Era",
-   "summary": "arXiv:2612.33287v1 Announce Type: cross Abstract: Weakly-supervised video highlight detection (WSVHD) aims to localize highlight moments using only video-level labels. While Multimodal Large Language Models (MLLMs) possess strong reasoning capabilities, adapting them to WSVHD remains underexplored a",
-   "url": "https://arxiv.org/abs/2612.33287",
-   "source": "arXiv cs.AI",
-   "category": "AI Research",
-   "published": "2026-12-22T05:00:00.000Z"
   }
  ],
  "sources": {
   "aws-ml": {
    "ok": true,
    "count": 20,
-   "at": "2026-12-22T13:27:42.397Z"
+   "at": "2026-12-22T22:44:25.222Z"
   },
   "arxiv-ai": {
    "ok": true,
    "count": 910,
-   "at": "2026-12-22T13:27:42.398Z"
+   "at": "2026-12-22T22:44:25.223Z"
   },
   "huggingface": {
    "ok": true,
    "count": 100,
-   "at": "2026-12-22T13:27:42.396Z"
+   "at": "2026-12-22T22:44:25.221Z"
   },
   "github": {
    "ok": true,
    "count": 10,
-   "at": "2026-12-22T13:27:42.400Z"
+   "at": "2026-12-22T22:44:25.225Z"
   },
   "openai": {
    "ok": true,
-   "count": 1487,
-   "at": "2026-12-22T13:27:42.364Z"
+   "count": 1490,
+   "at": "2026-12-22T22:44:25.190Z"
   },
   "meta-eng": {
    "ok": true,
    "count": 9,
-   "at": "2026-12-22T13:27:42.401Z"
+   "at": "2026-12-22T22:44:25.227Z"
   },
   "ars": {
    "ok": true,
    "count": 20,
-   "at": "2026-12-22T13:27:42.407Z"
+   "at": "2026-12-22T22:44:25.233Z"
   },
   "aws": {
    "ok": true,
    "count": 20,
-   "at": "2026-12-22T13:27:42.404Z"
+   "at": "2026-12-22T22:44:25.230Z"
   },
   "ieee": {
    "ok": true,
    "count": 30,
-   "at": "2026-12-22T13:27:42.406Z"
+   "at": "2026-12-22T22:44:25.233Z"
   },
   "mit-tr": {
    "ok": true,
    "count": 10,
-   "at": "2026-12-22T13:27:42.406Z"
+   "at": "2026-12-22T22:44:25.232Z"
   },
   "cloudflare": {
    "ok": true,
    "count": 20,
-   "at": "2026-12-22T13:27:42.405Z"
+   "at": "2026-12-22T22:44:25.231Z"
   },
   "cisa": {
    "ok": true,
    "count": 30,
-   "at": "2026-12-22T13:27:42.402Z"
+   "at": "2026-12-22T22:44:25.228Z"
   },
   "krebs": {
    "ok": true,
    "count": 10,
-   "at": "2026-12-22T13:27:42.402Z"
+   "at": "2026-12-22T22:44:25.228Z"
   },
   "google-ai": {
    "ok": true,
    "count": 20,
-   "at": "2026-12-22T13:27:42.394Z"
+   "at": "2026-12-22T22:44:25.220Z"
   },
   "android": {
    "ok": true,
    "count": 20,
-   "at": "2026-12-22T13:27:42.405Z"
+   "at": "2026-12-22T22:44:25.231Z"
   }
  }
 }
