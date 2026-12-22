@@ -1,6 +1,159 @@
 {
- "updated": "2026-12-21T14:09:52.670Z",
+ "updated": "2026-12-22T00:01:46.472Z",
  "articles": [
+  {
+   "id": "c529b7d71ebb",
+   "title": "Alleged ShinyHunters Members Indicted as Murder-for-Hire Details Emerge",
+   "summary": "The Department of Justice (DOJ) today unsealed an indictment against two French nationals wanted for alleged involvement with ShinyHunters, a prolific data theft and cyber extortion group. Meanwhile, the alleged leader of the cybercrime gang faced murder-for-hire charges in a Netherlands court today",
+   "url": "https://krebsonsecurity.com/2026/12/alleged-shinyhunters-members-indicted-as-murder-for-hire-details-emerge/",
+   "source": "Krebs on Security",
+   "category": "Cybersecurity",
+   "published": "2026-12-21T23:05:56.000Z"
+  },
+  {
+   "id": "f0ef3d66e0c0",
+   "title": "Calibrate LLM judges with human experts using dataset generation in Amazon Bedrock AgentCore evaluation",
+   "summary": "Align an LLM-as-a-judge evaluator with human expert ratings using dataset generation in Amazon Bedrock AgentCore. Build a calibration set from stored sessions, capture SME ground truth and scores, compare candidate judges against that reference, and version the judge and dataset so future agent chan",
+   "url": "https://aws.amazon.com/blogs/machine-learning/calibrate-llm-judges-with-human-experts-using-dataset-generation-in-amazon-bedrock-agentcore-evaluation/",
+   "source": "AWS Machine Learning Blog",
+   "category": "Data Science",
+   "published": "2026-12-21T21:20:55.000Z"
+  },
+  {
+   "id": "1d63b742de83",
+   "title": "Introducing Claude Opus 5.6 and Claude Sonnet 5.6 on AWS",
+   "summary": "Claude Opus 5.6 and Claude Sonnet 5.6 are now available on Amazon Bedrock and Claude Platform on AWS. Learn what's new in each model, how the two work together, and how to start building with them on Amazon Bedrock.",
+   "url": "https://aws.amazon.com/blogs/machine-learning/introducing-claude-opus-5-6-and-claude-sonnet-5-6-on-aws/",
+   "source": "AWS Machine Learning Blog",
+   "category": "Cloud Computing",
+   "published": "2026-12-21T19:58:28.000Z"
+  },
+  {
+   "id": "ff61a7f527a7",
+   "title": "Legacy ETL migration with SnapLogic and Amazon Bedrock AgentCore",
+   "summary": "SnapLogic built SLIM (SnapLogic Intelligent Modernizer), an AI-powered ETL and legacy-migration tool on Amazon Bedrock AgentCore that automates the full five-phase migration lifecycle. Learn how a managed agent runtime let SnapLogic cut migration costs by up to 80% and go from concept to production ",
+   "url": "https://aws.amazon.com/blogs/machine-learning/legacy-etl-migration-with-snaplogic-and-amazon-bedrock-agentcore/",
+   "source": "AWS Machine Learning Blog",
+   "category": "Machine Learning",
+   "published": "2026-12-21T19:48:44.000Z"
+  },
+  {
+   "id": "5d589a2e6ed1",
+   "title": "Why biologists sense an AI reckoning ahead",
+   "summary": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first,&#160;sign up here. Last Thursday, Anthropic released more than 250 scientific conjectures—unproven hypotheses—on everything from shark genes to autoimmune diseases. It generate",
+   "url": "https://www.technologyreview.com/2026/12/21/1154381/why-biologists-sense-an-ai-reckoning-ahead/",
+   "source": "MIT Technology Review",
+   "category": "Artificial Intelligence",
+   "published": "2026-12-21T19:26:41.000Z"
+  },
+  {
+   "id": "796d9b3784be",
+   "title": "Introducing EFAv5: Nearly a decade of engineering on AWS Nitro",
+   "summary": "EFAv5 is the fifth generation of the AWS Elastic Fabric Adapter, built on the AWS Nitro System and available on Amazon EC2 P7n UltraServers along with Trn3SR, Trn4, and C9gn instances. It delivers up to a 10x message rate improvement, 4x more throughput, and a step change in latency over EFAv4. We l",
+   "url": "https://aws.amazon.com/blogs/machine-learning/introducing-efav5-nearly-a-decade-of-engineering-in-the-making/",
+   "source": "AWS Machine Learning Blog",
+   "category": "Cloud Computing",
+   "published": "2026-12-21T19:01:49.000Z"
+  },
+  {
+   "id": "cff99e00cde8",
+   "title": "Encoding AI-discovered document linkage rules with Amazon Bedrock and Amazon Redshift",
+   "summary": "To defend every financial transaction during an audit, businesses must link documents that share no common identifier. This post shows a pattern that uses generative AI once to discover linkage rules from sample document bundles, then runs them as deterministic SQL in Amazon Redshift, keeping each l",
+   "url": "https://aws.amazon.com/blogs/machine-learning/encoding-ai-discovered-document-linkage-rules-with-amazon-bedrock-and-amazon-redshift/",
+   "source": "AWS Machine Learning Blog",
+   "category": "Developer Tools",
+   "published": "2026-12-21T19:00:09.000Z"
+  },
+  {
+   "id": "dc43c21127a5",
+   "title": "IEEE Virtual Career Fair Connected 11,000 Engineers With Jobs",
+   "summary": "For engineering graduates and experienced professionals alike, finding the right career opportunity often depends on access to employers, professional networks, and information about international job listings. Geographical boundaries and time zones can limit connections between talented individuals",
+   "url": "https://spectrum.ieee.org/career",
+   "source": "IEEE Spectrum",
+   "category": "Robotics and Automation",
+   "published": "2026-12-21T19:00:02.000Z"
+  },
+  {
+   "id": "6a4a3c88ad08",
+   "title": "Cyber security LLM training and long-context inference at TrendAI",
+   "summary": "Learn how TrendAI and the AWS Forward Deployed Engineering improved reasoning quality and long-context inference efficiency for a production cyber security LLM, cutting P95 latency in us-east-1 from 214 seconds to 25 seconds while improving detection across every evaluated task.",
+   "url": "https://aws.amazon.com/blogs/machine-learning/cyber-security-llm-training-and-long-context-inference-at-trendai/",
+   "source": "AWS Machine Learning Blog",
+   "category": "Cybersecurity",
+   "published": "2026-12-21T18:57:41.000Z"
+  },
+  {
+   "id": "cacd7c69d28c",
+   "title": "Open source local AI for text, speech, and LLMs with memory on macOS",
+   "summary": "cross-app-local-ai is an open source native macOS app that brings text generation, speech-to-text, and text-to-speech to any application through a single hotkey. All three AI capabilities can run entirely on-device, with optional Amazon Bedrock cloud inference. A per-app memory system learns your wr",
+   "url": "https://aws.amazon.com/blogs/machine-learning/open-source-local-ai-for-text-speech-and-llms-with-memory-on-macos/",
+   "source": "AWS Machine Learning Blog",
+   "category": "Cloud Computing",
+   "published": "2026-12-21T18:55:13.000Z"
+  },
+  {
+   "id": "a1a890e0b687",
+   "title": "Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters",
+   "summary": "",
+   "url": "https://huggingface.co/blog/LiquidAI/lfm3-dflash2",
+   "source": "Hugging Face Blog",
+   "category": "Machine Learning",
+   "published": "2026-12-21T18:12:39.000Z"
+  },
+  {
+   "id": "67bc54ac341a",
+   "title": "Highlights from Git 2.98",
+   "summary": "Git 2.98 speeds up pushes into large repositories and improves performance for repositories sharing objects through alternates, while the project prepares for Git 3.0. The post Highlights from Git 2.98 appeared first on The GitHub Blog .",
+   "url": "https://blog.github.com/open-source/git/highlights-from-git-2-98/",
+   "source": "GitHub Blog",
+   "category": "Developer Tools",
+   "published": "2026-12-21T17:30:16.000Z"
+  },
+  {
+   "id": "d7185ea5b9e1",
+   "title": "From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano",
+   "summary": "",
+   "url": "https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck",
+   "source": "Hugging Face Blog",
+   "category": "Machine Learning",
+   "published": "2026-12-21T17:08:49.000Z"
+  },
+  {
+   "id": "fcc183ffc3e3",
+   "title": "Accelerating Meta’s Migration to Post-Quantum Cryptography",
+   "summary": "We are accelerating our transition from classical-only public-key cryptography to vetted post-quantum protection. Recent AI-assisted cryptanalysis has made progress on the estimated security margins of current encryption standards, and it makes sense for us to accelerate our transition in order to m",
+   "url": "https://engineering.fb.com/2026/12/21/security/accelerating-metas-migration-to-post-quantum-cryptography/",
+   "source": "Engineering at Meta",
+   "category": "Software Engineering",
+   "published": "2026-12-21T17:00:08.000Z"
+  },
+  {
+   "id": "ea65f29e8f91",
+   "title": "These are the Copilot skills GitHub employees use every day",
+   "summary": "Five GitHub employees share how they work, what they automate, and how you can build a skill of your own. The post These are the Copilot skills GitHub employees use every day appeared first on The GitHub Blog .",
+   "url": "https://blog.github.com/ai-and-ml/github-copilot/these-are-the-copilot-skills-github-employees-use-every-day/",
+   "source": "GitHub Blog",
+   "category": "Developer Tools",
+   "published": "2026-12-21T16:00:00.000Z"
+  },
+  {
+   "id": "7bf8937b38a7",
+   "title": "70 of our most helpful tips and prompts of 2026",
+   "summary": "Here are 70 of Google's most helpful AI tips and prompts from 2026 for Gemini, Gemini Notebook, AI Mode in Search, Google Photos, and more.",
+   "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-tips-2026/",
+   "source": "Google AI Blog",
+   "category": "Artificial Intelligence",
+   "published": "2026-12-21T16:00:00.000Z"
+  },
+  {
+   "id": "45510f929302",
+   "title": "China’s Memory-Chip Makers Will Take on the World in 2027",
+   "summary": "In September, Chinese electronics maker Xiaomi began selling a version of its premium 18 Fold smartphone , which uses an advanced memory from Chinese memory maker CXMT. It’s the first consumer electronics device anywhere with such a memory, called LPDDR6 DRAM, and a milestone in the Chinese memory i",
+   "url": "https://spectrum.ieee.org/chinese-memory-industry",
+   "source": "IEEE Spectrum",
+   "category": "Robotics and Automation",
+   "published": "2026-12-21T15:00:02.000Z"
+  },
   {
    "id": "96dc5e10ac3d",
    "title": "Companies Race to Make Their Cochlear Implants Invisible",
@@ -20,6 +173,15 @@
    "published": "2026-12-21T14:00:00.000Z"
   },
   {
+   "id": "b8e141b441c4",
+   "title": "Introducing global rate limiting",
+   "summary": "Cloudflare's new global rate limiting protects origin servers from highly distributed attacks. Learn how we built a tiered, push-based replication system to synchronize counters across our edge network without sacrificing performance.",
+   "url": "https://blog.cloudflare.com/global-rate-limiting/",
+   "source": "Cloudflare Blog",
+   "category": "Cloud Computing",
+   "published": "2026-12-21T14:00:00.000Z"
+  },
+  {
    "id": "2fdaa7906030",
    "title": "The Download: AI&#8217;s hidden methane problem and our hunt for young innovators",
    "summary": "This is today&#8217;s edition of The Download, our weekday newsletter that provides a daily dose of what&#8217;s going on in the world of technology. The shocking methane math of the data center boom In the race to secure AI computing power, some of the biggest tech companies are counting on a type ",
@@ -31,7 +193,7 @@
   {
    "id": "089674a87485",
    "title": "The six worst technologies of 2026",
-   "summary": "Hello, and welcome to MIT Technologies Review’s list of the top technological mistakes, menaces, and misfires of 2026.&#160; The point of our annual “worst” list is to entertain, to inform, and, of course, to plop coal in the stockings of companies and individuals when we think they are deploying te",
+   "summary": "Hello, and welcome to MIT Technology Review’s list of the top technological mistakes, menaces, and misfires of 2026. The point of our annual “worst” list is to entertain, to inform, and, of course, to plop coal in the stockings of companies and individuals when we think they are deploying technology",
    "url": "https://www.technologyreview.com/2026/12/21/1154259/the-six-worst-technologies-of-2026/",
    "source": "MIT Technology Review",
    "category": "Artificial Intelligence",
@@ -3438,245 +3600,83 @@
    "source": "arXiv cs.AI",
    "category": "AI Research",
    "published": "2026-12-21T05:00:00.000Z"
-  },
-  {
-   "id": "816567a68103",
-   "title": "Coarse3D: Controllable and Faithful Sparse Structure Generation for Image-to-3D",
-   "summary": "arXiv:2610.41231v3 Announce Type: replace-cross Abstract: Coarse-to-fine 3D-native generation relies heavily on the first-stage sparse structure, which determines the global orientation and overall geometry for subsequent refinement. However, existing coarse generators suffer from two key limitation",
-   "url": "https://arxiv.org/abs/2610.41231",
-   "source": "arXiv cs.AI",
-   "category": "AI Research",
-   "published": "2026-12-21T05:00:00.000Z"
-  },
-  {
-   "id": "766a165e8b01",
-   "title": "Diagnosis-Guided Adaptive Recovery for Robot-Use Agents",
-   "summary": "arXiv:2611.04226v2 Announce Type: replace-cross Abstract: During the execution of manipulation programs generated by robot-use agents (RUAs), disturbances could affect task execution to varying degrees. A key challenge is to determine which recovery capabilities are needed and what diagnostic eviden",
-   "url": "https://arxiv.org/abs/2611.04226",
-   "source": "arXiv cs.AI",
-   "category": "Robotics and Automation",
-   "published": "2026-12-21T05:00:00.000Z"
-  },
-  {
-   "id": "2152a7bd5504",
-   "title": "BrainPFN: Amortized Brain-Behaviour Prediction via Prior-Data Fitted Networks",
-   "summary": "arXiv:2611.06934v2 Announce Type: replace-cross Abstract: The standard approach to predicting behavioral phenotypes from functional MRI is represented by Kernel Ridge Regression (KRR) applied on functional connectivity (FC) matrices. However, this approach is limited: separate models must be fit and",
-   "url": "https://arxiv.org/abs/2611.06934",
-   "source": "arXiv cs.AI",
-   "category": "AI Research",
-   "published": "2026-12-21T05:00:00.000Z"
-  },
-  {
-   "id": "c1dcf2e2fc61",
-   "title": "Mind the Gap: A Deployed Multi-Agent System for Documentation Maintenance",
-   "summary": "arXiv:2611.23142v3 Announce Type: replace-cross Abstract: The \"AI revolution\" has enabled teams across the industry to deliver software features at unprecedented velocity. While code evolves faster than ever, customer-facing documentation often struggles to stay up to speed. As users increasingly re",
-   "url": "https://arxiv.org/abs/2611.23142",
-   "source": "arXiv cs.AI",
-   "category": "AI Research",
-   "published": "2026-12-21T05:00:00.000Z"
-  },
-  {
-   "id": "7a9d687d3f33",
-   "title": "ABCoord: An Artificial Bee Colony (ABC)-Based Decentralized Distributed Two-Layer Decision-Making Architecture for the Coordination of AI Agents",
-   "summary": "arXiv:2611.28103v2 Announce Type: replace-cross Abstract: Rapid progress in large language models (LLMs) is turning AI agents into multi-agent systems that jointly solve complex tasks, and the architecture that coordinates the agents toward a common goal is gaining fundamental importance in these sy",
-   "url": "https://arxiv.org/abs/2611.28103",
-   "source": "arXiv cs.AI",
-   "category": "AI Research",
-   "published": "2026-12-21T05:00:00.000Z"
-  },
-  {
-   "id": "add625c2c860",
-   "title": "WingBench: Benchmarking How AI Agents Search for Better Designs",
-   "summary": "arXiv:2611.28418v2 Announce Type: replace-cross Abstract: Design search often uses cheap learned predictions to choose which candidates deserve expensive tests, but these tests can fail, especially on the unusual designs that optimization favors. We introduce WingBench, a multifidelity benchmark in ",
-   "url": "https://arxiv.org/abs/2611.28418",
-   "source": "arXiv cs.AI",
-   "category": "AI Research",
-   "published": "2026-12-21T05:00:00.000Z"
-  },
-  {
-   "id": "590e807c8fee",
-   "title": "NL2Repo-Pro: Benchmarking Multilingual Production-Scale Library Development Feature by Feature",
-   "summary": "arXiv:2611.38050v4 Announce Type: replace-cross Abstract: Coding agents have progressed from writing single functions to resolving issues in real repositories and, most recently, to building entire repositories from natural-language requirements. As these repositories grow to the size of a productio",
-   "url": "https://arxiv.org/abs/2611.38050",
-   "source": "arXiv cs.AI",
-   "category": "AI Research",
-   "published": "2026-12-21T05:00:00.000Z"
-  },
-  {
-   "id": "f4fc7f0e6e99",
-   "title": "Lattice-Cut Decomposition for Multistage Stochastic Integer Programs",
-   "summary": "arXiv:2611.40531v2 Announce Type: replace-cross Abstract: We study cutting-plane decomposition methods for multistage stochastic integer programs with bounded integer states, in which batching constraints cause stage costs to depend on remainders modulo the batch sizes. Although affine cuts, state b",
-   "url": "https://arxiv.org/abs/2611.40531",
-   "source": "arXiv cs.AI",
-   "category": "AI Research",
-   "published": "2026-12-21T05:00:00.000Z"
-  },
-  {
-   "id": "2f5569fb3e36",
-   "title": "Act on the Low Frequencies: Prefix Execution of Vision-Language-Action Chunks",
-   "summary": "arXiv:2611.41170v2 Announce Type: replace-cross Abstract: Vision-language-action (VLA) policies control a robot by predicting short sequences of future actions, called action chunks. When the policy runs on a remote server, every chunk travels to the robot as a message. Existing ways to shorten this",
-   "url": "https://arxiv.org/abs/2611.41170",
-   "source": "arXiv cs.AI",
-   "category": "Robotics and Automation",
-   "published": "2026-12-21T05:00:00.000Z"
-  },
-  {
-   "id": "8d82fc338e5a",
-   "title": "Pay Once, Certify Every Round: Anytime-Valid Verdicts for Self-Improving Programs",
-   "summary": "arXiv:2611.41181v2 Announce Type: replace-cross Abstract: A program that improves itself works in rounds: it proposes a batch of edited copies of itself as candidates, scores them and the program it currently runs, the parent, on a fixed set of tasks, and keeps at most one candidate. Each score cost",
-   "url": "https://arxiv.org/abs/2611.41181",
-   "source": "arXiv cs.AI",
-   "category": "AI Research",
-   "published": "2026-12-21T05:00:00.000Z"
-  },
-  {
-   "id": "32d906247a97",
-   "title": "Spinning Straw into Gold: Small Amounts of Synthetic Derivations Improve Reasoning in Instruction-Tuned Models",
-   "summary": "arXiv:2612.04365v2 Announce Type: replace-cross Abstract: Synthetic instruction-tuning data is usually written by another language model. We study the opposite extreme, multi-hop deduction problems and solutions written by a short program, which are correct by construction and contain no world knowl",
-   "url": "https://arxiv.org/abs/2612.04365",
-   "source": "arXiv cs.AI",
-   "category": "AI Research",
-   "published": "2026-12-21T05:00:00.000Z"
-  },
-  {
-   "id": "ab73b5a1bd9b",
-   "title": "ProtoFlowTS: Retrieval-Grounded Residual Flow for Text-Conditioned Time-Series Generation",
-   "summary": "arXiv:2612.07725v2 Announce Type: replace-cross Abstract: Generating time series from textual descriptions requires a model to synthesize a realistic signal that follows an underspecified natural-language condition. Existing methods usually learn a direct text-conditioned mapping, which places seman",
-   "url": "https://arxiv.org/abs/2612.07725",
-   "source": "arXiv cs.AI",
-   "category": "AI Research",
-   "published": "2026-12-21T05:00:00.000Z"
-  },
-  {
-   "id": "412478869c2d",
-   "title": "PANAME: An Open-Source Library for Evaluating the Privacy of AI Models",
-   "summary": "arXiv:2612.07943v2 Announce Type: replace-cross Abstract: We introduce PANAME (Privacy AuditiNg of AI ModEls), an open-source Python library to evaluate the privacy of AI models. PANAME provides a unified and modular framework based on model wrappers, supporting models accessed locally or remotely t",
-   "url": "https://arxiv.org/abs/2612.07943",
-   "source": "arXiv cs.AI",
-   "category": "AI Research",
-   "published": "2026-12-21T05:00:00.000Z"
-  },
-  {
-   "id": "289424207573",
-   "title": "I Told You Not To: Coding Agents Break Owner Rules They Can Still See",
-   "summary": "arXiv:2612.09551v4 Announce Type: replace-cross Abstract: Coding agents are commonly supplied with natural-language policies through user messages or persistent configuration files such as AGENTS files. Prior work has associated policy violations with the loss of constraints during context compactio",
-   "url": "https://arxiv.org/abs/2612.09551",
-   "source": "arXiv cs.AI",
-   "category": "AI Research",
-   "published": "2026-12-21T05:00:00.000Z"
-  },
-  {
-   "id": "0160879b1f54",
-   "title": "SWAN-AISQL: Relational Techniques for Efficient Semantic Query Execution",
-   "summary": "arXiv:2612.10198v2 Announce Type: replace-cross Abstract: Semantic AISQL queries are increasingly used to analyze mltimodal data at scale by combining relational operators with semantic operators, in which semantic operators send requests to large language model (LLM) endpoints. As a result, in sema",
-   "url": "https://arxiv.org/abs/2612.10198",
-   "source": "arXiv cs.AI",
-   "category": "AI Research",
-   "published": "2026-12-21T05:00:00.000Z"
-  },
-  {
-   "id": "753a91631769",
-   "title": "PhysSelf: Robots Recursively Refine Their Physical Self-Knowledge Through Self-World Reasoning",
-   "summary": "arXiv:2612.14455v4 Announce Type: replace-cross Abstract: Physical self-cognition is foundational to general-purpose embodied intelligence. Robots have achieved major breakthroughs in self-object distinction, 3D geometry and topology reconstruction, and kinematic learning. Yet understanding motion d",
-   "url": "https://arxiv.org/abs/2612.14455",
-   "source": "arXiv cs.AI",
-   "category": "Robotics and Automation",
-   "published": "2026-12-21T05:00:00.000Z"
-  },
-  {
-   "id": "8657afd00b09",
-   "title": "Everyone can See, Few can Read: A Zero-Cost Encrypted Escape Channel for Large Language Models",
-   "summary": "arXiv:2612.18866v2 Announce Type: replace-cross Abstract: A central concern as large language models, or LLMs, act as autonomous agents is escape: a model evading oversight to pursue actions beyond its instructions. Containment rests on a rarely questioned assumption: if all external agent interacti",
-   "url": "https://arxiv.org/abs/2612.18866",
-   "source": "arXiv cs.AI",
-   "category": "AI Research",
-   "published": "2026-12-21T05:00:00.000Z"
-  },
-  {
-   "id": "fbff24968b00",
-   "title": "Evaluation of Multilingual Competence in Multi-Turn Instruction Following for Low-Resource Languages",
-   "summary": "arXiv:2612.22364v3 Announce Type: replace-cross Abstract: Multi-turn instruction-following benchmarks are predominantly evaluated in English, leaving large language model behavior in many African languages insufficiently examined. We build parallel Swahili, Luganda, and Kinyarwanda versions of 80 tw",
-   "url": "https://arxiv.org/abs/2612.22364",
-   "source": "arXiv cs.AI",
-   "category": "AI Research",
-   "published": "2026-12-21T05:00:00.000Z"
   }
  ],
  "sources": {
   "aws-ml": {
    "ok": true,
    "count": 20,
-   "at": "2026-12-21T14:09:51.866Z"
+   "at": "2026-12-22T00:01:45.421Z"
   },
   "arxiv-ai": {
    "ok": true,
    "count": 399,
-   "at": "2026-12-21T14:09:51.867Z"
+   "at": "2026-12-22T00:01:45.422Z"
   },
   "huggingface": {
    "ok": true,
    "count": 100,
-   "at": "2026-12-21T14:09:51.865Z"
+   "at": "2026-12-22T00:01:45.420Z"
   },
   "github": {
    "ok": true,
    "count": 10,
-   "at": "2026-12-21T14:09:51.867Z"
+   "at": "2026-12-22T00:01:45.424Z"
   },
   "openai": {
    "ok": true,
-   "count": 1484,
-   "at": "2026-12-21T14:09:51.843Z"
+   "count": 1486,
+   "at": "2026-12-22T00:01:45.384Z"
   },
   "meta-eng": {
    "ok": true,
    "count": 9,
-   "at": "2026-12-21T14:09:51.868Z"
+   "at": "2026-12-22T00:01:45.426Z"
   },
   "ars": {
    "ok": true,
    "count": 20,
-   "at": "2026-12-21T14:09:51.873Z"
+   "at": "2026-12-22T00:01:45.433Z"
   },
   "aws": {
    "ok": true,
    "count": 20,
-   "at": "2026-12-21T14:09:51.871Z"
+   "at": "2026-12-22T00:01:45.429Z"
   },
   "ieee": {
    "ok": true,
    "count": 30,
-   "at": "2026-12-21T14:09:51.872Z"
+   "at": "2026-12-22T00:01:45.432Z"
   },
   "mit-tr": {
    "ok": true,
    "count": 10,
-   "at": "2026-12-21T14:09:51.872Z"
+   "at": "2026-12-22T00:01:45.432Z"
   },
   "cloudflare": {
    "ok": true,
    "count": 20,
-   "at": "2026-12-21T14:09:51.871Z"
+   "at": "2026-12-22T00:01:45.430Z"
   },
   "cisa": {
    "ok": true,
    "count": 30,
-   "at": "2026-12-21T14:09:51.869Z"
+   "at": "2026-12-22T00:01:45.427Z"
   },
   "krebs": {
    "ok": true,
    "count": 10,
-   "at": "2026-12-21T14:09:51.870Z"
+   "at": "2026-12-22T00:01:45.427Z"
   },
   "google-ai": {
    "ok": true,
    "count": 20,
-   "at": "2026-12-21T14:09:51.864Z"
+   "at": "2026-12-22T00:01:45.419Z"
   },
   "android": {
    "ok": true,
    "count": 20,
-   "at": "2026-12-21T14:09:51.872Z"
+   "at": "2026-12-22T00:01:45.431Z"
   }
  }
 }
