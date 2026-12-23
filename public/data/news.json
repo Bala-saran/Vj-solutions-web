@@ -1,6 +1,33 @@
 {
- "updated": "2026-12-22T22:44:26.215Z",
+ "updated": "2026-12-23T04:42:47.916Z",
  "articles": [
+  {
+   "id": "02ccfe3668f1",
+   "title": "Zuora closes the agent optimization loop: Turning production traces for agentic RL with Amazon Bedrock AgentCore and Amazon SageMaker AI",
+   "summary": "Zuora moved its on-call incident-triage agent from Claude Sonnet 4.5 to the open-weight Qwen3.6-27B model using only production traces. With Amazon Bedrock AgentCore optimization and Amazon SageMaker AI multi-turn reinforcement learning, Zuora raised P2 incident recall from 45.3% to 93.3% on live sh",
+   "url": "https://aws.amazon.com/blogs/machine-learning/zuora-closes-the-agent-optimization-loop-turning-production-traces-for-agentic-rl-with-amazon-bedrock-agentcore-and-amazon-sagemaker-ai/",
+   "source": "AWS Machine Learning Blog",
+   "category": "Machine Learning",
+   "published": "2026-12-22T23:26:22.000Z"
+  },
+  {
+   "id": "8cffe9330411",
+   "title": "From keywords to intent: How Nice One built AI-powered Arabic product search on Amazon Bedrock",
+   "summary": "Nice One, a leading beauty and personal care ecommerce platform in Saudi Arabia, replaced keyword search with AI-powered semantic search on Amazon Bedrock and Amazon OpenSearch Service. See how the team built intent-aware Arabic search, the pragmatic engineering choices they made, and the results it",
+   "url": "https://aws.amazon.com/blogs/machine-learning/from-keywords-to-intent-how-nice-one-built-ai-powered-arabic-product-search-on-amazon-bedrock/",
+   "source": "AWS Machine Learning Blog",
+   "category": "Machine Learning",
+   "published": "2026-12-22T23:03:22.000Z"
+  },
+  {
+   "id": "a13bc945143f",
+   "title": "Build a self-correcting Text-to-SQL agent with semantic caching on Amazon Bedrock",
+   "summary": "Deploy a self-correcting Text-to-SQL agent on Amazon Bedrock with the Strands Agents SDK. A single AWS CloudFormation template provisions the vector store, semantic cache, and multi-engine connectors for Amazon Redshift, Amazon RDS, and Snowflake, deployable in under 30 minutes on AgentCore runtime ",
+   "url": "https://aws.amazon.com/blogs/machine-learning/build-a-self-correcting-text-to-sql-agent-with-semantic-caching-on-amazon-bedrock/",
+   "source": "AWS Machine Learning Blog",
+   "category": "Cloud Computing",
+   "published": "2026-12-22T22:45:37.000Z"
+  },
   {
    "id": "36840949cab3",
    "title": "Author Dogwood policies in your coding agent for Amazon Bedrock AgentCore",
@@ -3573,110 +3600,83 @@
    "source": "arXiv cs.AI",
    "category": "AI Research",
    "published": "2026-12-22T05:00:00.000Z"
-  },
-  {
-   "id": "8d9775abda18",
-   "title": "CLEAR: Combining Scene Changes and Action Trajectories for Robot Control",
-   "summary": "arXiv:2612.33052v1 Announce Type: cross Abstract: World-action models guide robot control by anticipating how a scene will change. However, similar visual transitions can arise from trajectories with different motion paths, orientation changes, and gripper timing. Learning to reconstruct future obse",
-   "url": "https://arxiv.org/abs/2612.33052",
-   "source": "arXiv cs.AI",
-   "category": "Robotics and Automation",
-   "published": "2026-12-22T05:00:00.000Z"
-  },
-  {
-   "id": "c10a477a8197",
-   "title": "Understanding the \"Recursive\" in Recursive Self-Improvement: Lessons from Automated Kernel Optimization",
-   "summary": "arXiv:2612.33075v1 Announce Type: cross Abstract: Coding agents plateau in local optima during kernel optimization because successive edits tune around an unchanged hardware bottleneck. Recursive self-improvement asks whether execution experience can improve not only the target kernel, but also the ",
-   "url": "https://arxiv.org/abs/2612.33075",
-   "source": "arXiv cs.AI",
-   "category": "AI Research",
-   "published": "2026-12-22T05:00:00.000Z"
-  },
-  {
-   "id": "68377c00a0ce",
-   "title": "All-amplitude modulation in a joint Fourier-Spatial optical convolutional neural network for multi-task classification",
-   "summary": "arXiv:2612.33076v1 Announce Type: cross Abstract: Optical convolutional neural networks (OCNNs) have attracted considerable attention due to their advantages in parallel image feature extraction and optical information processing. However, existing optical convolutional architectures primarily focus",
-   "url": "https://arxiv.org/abs/2612.33076",
-   "source": "arXiv cs.AI",
-   "category": "AI Research",
-   "published": "2026-12-22T05:00:00.000Z"
   }
  ],
  "sources": {
   "aws-ml": {
    "ok": true,
    "count": 20,
-   "at": "2026-12-22T22:44:25.222Z"
+   "at": "2026-12-23T04:42:46.934Z"
   },
   "arxiv-ai": {
    "ok": true,
    "count": 910,
-   "at": "2026-12-22T22:44:25.223Z"
+   "at": "2026-12-23T04:42:46.935Z"
   },
   "huggingface": {
    "ok": true,
    "count": 100,
-   "at": "2026-12-22T22:44:25.221Z"
+   "at": "2026-12-23T04:42:46.933Z"
   },
   "github": {
    "ok": true,
    "count": 10,
-   "at": "2026-12-22T22:44:25.225Z"
+   "at": "2026-12-23T04:42:46.936Z"
   },
   "openai": {
    "ok": true,
    "count": 1490,
-   "at": "2026-12-22T22:44:25.190Z"
+   "at": "2026-12-23T04:42:46.899Z"
   },
   "meta-eng": {
    "ok": true,
    "count": 9,
-   "at": "2026-12-22T22:44:25.227Z"
+   "at": "2026-12-23T04:42:46.937Z"
   },
   "ars": {
    "ok": true,
    "count": 20,
-   "at": "2026-12-22T22:44:25.233Z"
+   "at": "2026-12-23T04:42:46.946Z"
   },
   "aws": {
    "ok": true,
    "count": 20,
-   "at": "2026-12-22T22:44:25.230Z"
+   "at": "2026-12-23T04:42:46.942Z"
   },
   "ieee": {
    "ok": true,
    "count": 30,
-   "at": "2026-12-22T22:44:25.233Z"
+   "at": "2026-12-23T04:42:46.946Z"
   },
   "mit-tr": {
    "ok": true,
    "count": 10,
-   "at": "2026-12-22T22:44:25.232Z"
+   "at": "2026-12-23T04:42:46.945Z"
   },
   "cloudflare": {
    "ok": true,
    "count": 20,
-   "at": "2026-12-22T22:44:25.231Z"
+   "at": "2026-12-23T04:42:46.943Z"
   },
   "cisa": {
    "ok": true,
    "count": 30,
-   "at": "2026-12-22T22:44:25.228Z"
+   "at": "2026-12-23T04:42:46.939Z"
   },
   "krebs": {
    "ok": true,
    "count": 10,
-   "at": "2026-12-22T22:44:25.228Z"
+   "at": "2026-12-23T04:42:46.940Z"
   },
   "google-ai": {
    "ok": true,
    "count": 20,
-   "at": "2026-12-22T22:44:25.220Z"
+   "at": "2026-12-23T04:42:46.931Z"
   },
   "android": {
    "ok": true,
    "count": 20,
-   "at": "2026-12-22T22:44:25.231Z"
+   "at": "2026-12-23T04:42:46.944Z"
   }
  }
 }
