@@ -1,6 +1,96 @@
 {
- "updated": "2026-12-23T13:04:21.254Z",
+ "updated": "2026-12-23T22:33:44.826Z",
  "articles": [
+  {
+   "id": "b520d746d426",
+   "title": "Seattle’s inaugural AWS Quick User Group: smarter workdays with agentic AI",
+   "summary": "A recap of the inaugural Seattle AWS Quick User Group meetup, where more than 120 attendees learned and built with agentic AI using AWS Quick, including a personal \"second brain\" that runs on your calendar and email and an app built and published in a single session.",
+   "url": "https://aws.amazon.com/blogs/machine-learning/seattles-inaugural-aws-quick-user-group-smarter-workdays-with-agentic-ai/",
+   "source": "AWS Machine Learning Blog",
+   "category": "Cloud Computing",
+   "published": "2026-12-23T21:52:19.000Z"
+  },
+  {
+   "id": "2f18cb91dbf4",
+   "title": "Beyond prefill-decode: scaling open-weight multimodal LLMs with TEPD disaggregation",
+   "summary": "Standard prefill-decode disaggregation falls short for serving multimodal LLMs at scale. Here’s how we disaggregated the tokenizer and vision encoder to enable more efficient routing and greater throughput.",
+   "url": "https://blog.cloudflare.com/tepd-disaggregation/",
+   "source": "Cloudflare Blog",
+   "category": "Cloud Computing",
+   "published": "2026-12-23T20:11:04.000Z"
+  },
+  {
+   "id": "77f2236660bf",
+   "title": "The problem with crop-based jet fuel",
+   "summary": "Jet fuel prices have basically doubled over the past year. Wouldn’t it be great if we could just … grow more fuel to power our planes?&#160; That’s the promise of some sustainable aviation fuels, or SAFs, which can be made from crops like corn and soybeans. But while these alternatives might seem ec",
+   "url": "https://www.technologyreview.com/2026/12/23/1153980/crop-based-jet-fuel-saf/",
+   "source": "MIT Technology Review",
+   "category": "Artificial Intelligence",
+   "published": "2026-12-23T17:00:00.000Z"
+  },
+  {
+   "id": "c400439ee7c4",
+   "title": "See the data behind our investigation of deaths at the border",
+   "summary": "Our investigation into why people are dying where some of the country’s most advanced surveillance technology watches the US-Mexico border meant we worked with lots of data. Now, MIT Technology Review is making that data accessible for others to analyze and build upon.&#160; We believe this informat",
+   "url": "https://www.technologyreview.com/2026/12/23/1154595/see-the-data-behind-our-investigation-of-deaths-at-the-border/",
+   "source": "MIT Technology Review",
+   "category": "Artificial Intelligence",
+   "published": "2026-12-23T17:00:00.000Z"
+  },
+  {
+   "id": "394918179be1",
+   "title": "Federal surveillance video could reveal the truth about border deaths. But local investigators don&#8217;t see it.",
+   "summary": "After his son’s death, Armando Ramírez received a call from the San Diego County Medical Examiner’s Office. The investigator on the phone walked Ramírez through the results of the autopsy.&#160; Ramírez knew his son Edson had crossed the US-Mexico border on foot in September 2022, that Border Patrol",
+   "url": "https://www.technologyreview.com/2026/12/23/1154786/when-migrants-die-near-the-border-federal-surveillance-could-reveal-how-and-who-was-responsible-but-local-investigators-never-find-out/",
+   "source": "MIT Technology Review",
+   "category": "Artificial Intelligence",
+   "published": "2026-12-23T17:00:00.000Z"
+  },
+  {
+   "id": "caf8bc5167ff",
+   "title": "Centralize your dashboards in AWS Quick with agentic BI migration",
+   "summary": "BI migration in AWS Quick rebuilds an existing Tableau or Power BI dashboard as an AWS Quick Sight analysis from a single conversation in Quick chat. Upload a file or pick one from a connected account, approve a migration plan, and get a working analysis plus a report of what was migrated, approxima",
+   "url": "https://aws.amazon.com/blogs/machine-learning/centralize-your-dashboards-in-aws-quick-with-agentic-bi-migration/",
+   "source": "AWS Machine Learning Blog",
+   "category": "Cloud Computing",
+   "published": "2026-12-23T16:21:50.000Z"
+  },
+  {
+   "id": "713ddaecef5e",
+   "title": "Guarding the Planet from Solar Storms",
+   "summary": "European engineers are readying a CubeSat jam-packed with innovative technologies for its mission to help protect Earth’s pipelines and power grids from the impacts of severe solar storms. The mission will also pave the way for cheaper, more agile deep-space exploration using CubeSats. HENON will be",
+   "url": "https://spectrum.ieee.org/guarding-from-solar-storms",
+   "source": "IEEE Spectrum",
+   "category": "Robotics and Automation",
+   "published": "2026-12-23T14:00:01.000Z"
+  },
+  {
+   "id": "04267a1b341b",
+   "title": "The Download: Science&#8217;s existential AI crisis and the right to know",
+   "summary": "This is today&#8217;s edition of The Download, our weekday newsletter that provides a daily dose of what&#8217;s going on in the world of technology. How AI is creating an existential crisis in science AI has swept across science, logging discoveries and igniting worry among some researchers. Its pr",
+   "url": "https://www.technologyreview.com/2026/12/23/1154783/the-download-ai-existential-crisis-science-open-records/",
+   "source": "MIT Technology Review",
+   "category": "Artificial Intelligence",
+   "published": "2026-12-23T13:10:00.000Z"
+  },
+  {
+   "id": "b98f270bbebe",
+   "title": "Can Microfluidics Solve the Biggest Data Center Cooling Challenges?",
+   "summary": "This article is brought to you by The Lee Company . Cooling accounts for up to 40 percent of a data center’s overall energy consumption — and that share is rising as modern CPUs and GPUs push processor thermal loads to new heights. As AI workloads continue to scale, energy demand is rising fast enou",
+   "url": "https://spectrum.ieee.org/ai-data-center-microfluidics-cooling",
+   "source": "IEEE Spectrum",
+   "category": "Robotics and Automation",
+   "published": "2026-12-23T12:17:45.000Z"
+  },
+  {
+   "id": "f4d505633057",
+   "title": "CISA Adds Four Known Exploited Vulnerabilities to Catalog",
+   "summary": "CISA has added four new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2026-125615 Six Apart Movable Type OS Command Injection Vulnerability CVE-2026-144980 Six Apart Movable Type Observable Discrepancy Vulnerability CVE-2026-1564",
+   "url": "https://www.cisa.gov/news-events/alerts/2026/12/23/cisa-adds-four-known-exploited-vulnerabilities-catalog",
+   "source": "CISA Advisories",
+   "category": "Cybersecurity",
+   "published": "2026-12-23T12:00:00.000Z"
+  },
   {
    "id": "8870f878293a",
    "title": "This astrophysicist’s techniques could reveal the very first stars",
@@ -3510,173 +3600,84 @@
    "source": "arXiv cs.AI",
    "category": "AI Research",
    "published": "2026-12-23T05:00:00.000Z"
-  },
-  {
-   "id": "d76bc2e1b8c9",
-   "title": "Omni-Safety under Cross-Modality Conflict: Vulnerabilities, Dynamics Mechanisms, and Efficient Alignment",
-   "summary": "arXiv:2602.10161v3 Announce Type: replace-cross Abstract: Omni-modal Large Language Models (OLLMs) greatly expand LLMs' multimodal capabilities but also introduce cross-modal safety risks. However, a systematic understanding of vulnerabilities in omni-modal interactions remains lacking. To bridge th",
-   "url": "https://arxiv.org/abs/2602.10161",
-   "source": "arXiv cs.AI",
-   "category": "Cybersecurity",
-   "published": "2026-12-23T05:00:00.000Z"
-  },
-  {
-   "id": "00ee67cf1c87",
-   "title": "GRACE: an Agentic AI for Particle Physics Experiment Design and Simulation",
-   "summary": "arXiv:2602.15039v2 Announce Type: replace-cross Abstract: We present GRACE, a simulation-native agent for autonomous experimental design in high-energy and nuclear physics. Given multimodal input in the form of a natural-language prompt or a published experimental paper, the agent extracts a structu",
-   "url": "https://arxiv.org/abs/2602.15039",
-   "source": "arXiv cs.AI",
-   "category": "AI Research",
-   "published": "2026-12-23T05:00:00.000Z"
-  },
-  {
-   "id": "e3e280f5fa01",
-   "title": "The Geometry of Alignment Collapse: When Fine-Tuning Breaks Safety",
-   "summary": "arXiv:2602.15799v2 Announce Type: replace-cross Abstract: Fine-tuning aligned language models on benign tasks (e.g. math tutoring) can degrade safety guardrails, even when training data contains no harmful content. While mechanistic approaches have shed light on where alignment resides in model weig",
-   "url": "https://arxiv.org/abs/2602.15799",
-   "source": "arXiv cs.AI",
-   "category": "AI Research",
-   "published": "2026-12-23T05:00:00.000Z"
-  },
-  {
-   "id": "5fd39c08b824",
-   "title": "MINAR: Mechanistic Interpretability for Neural Algorithmic Reasoning",
-   "summary": "arXiv:2602.21442v2 Announce Type: replace-cross Abstract: The recent field of \\emph{neural algorithmic reasoning} (NAR) studies the ability of graph neural networks (GNNs) to emulate classical algorithms like Bellman-Ford, a phenomenon known as \\emph{algorithmic alignment}. At the same time, recent ",
-   "url": "https://arxiv.org/abs/2602.21442",
-   "source": "arXiv cs.AI",
-   "category": "AI Research",
-   "published": "2026-12-23T05:00:00.000Z"
-  },
-  {
-   "id": "8c7eb2cec522",
-   "title": "SRCode: Learning to Generate Secure Code via Token-Level Rewards",
-   "summary": "arXiv:2602.23407v2 Announce Type: replace-cross Abstract: Large language models (LLMs) have demonstrated strong capabilities in code generation, yet they remain prone to producing security vulnerabilities. Existing approaches commonly suffer from two key limitations: the scarcity of high-quality sec",
-   "url": "https://arxiv.org/abs/2602.23407",
-   "source": "arXiv cs.AI",
-   "category": "Cybersecurity",
-   "published": "2026-12-23T05:00:00.000Z"
-  },
-  {
-   "id": "9ae291156997",
-   "title": "DeepXiv-SDK: An Agentic Data Interface for Scientific Literature",
-   "summary": "arXiv:2603.00084v3 Announce Type: replace-cross Abstract: LLM-agents are increasingly used to accelerate the progress of scientific research. Yet a persistent bottleneck is data access: agents not only lack readily available tools for retrieval, but also have to work with unstrcutured, human-centric",
-   "url": "https://arxiv.org/abs/2603.00084",
-   "source": "arXiv cs.AI",
-   "category": "AI Research",
-   "published": "2026-12-23T05:00:00.000Z"
-  },
-  {
-   "id": "db6bf4a08176",
-   "title": "MemSifter: Offloading LLM Memory Retrieval via Outcome-Driven Proxy Reasoning",
-   "summary": "arXiv:2603.03379v3 Announce Type: replace-cross Abstract: As Large Language Models (LLMs) are increasingly used for long-duration tasks, maintaining effective long-term memory has become a critical challenge. Current methods often face a trade-off between cost and accuracy. Simple storage methods of",
-   "url": "https://arxiv.org/abs/2603.03379",
-   "source": "arXiv cs.AI",
-   "category": "AI Research",
-   "published": "2026-12-23T05:00:00.000Z"
-  },
-  {
-   "id": "95de7fe5fd77",
-   "title": "Farther the Shift, Sparser the Representation: Analyzing OOD Mechanisms in LLMs",
-   "summary": "arXiv:2603.03415v5 Announce Type: replace-cross Abstract: In this work, we investigate how the internal representations of Large Language Models (LLMs) change with inputs of increasing difficulty. Although sparsity changes may not be obvious for individual samples, dataset-level results reveal a con",
-   "url": "https://arxiv.org/abs/2603.03415",
-   "source": "arXiv cs.AI",
-   "category": "AI Research",
-   "published": "2026-12-23T05:00:00.000Z"
-  },
-  {
-   "id": "f562c9cc3c01",
-   "title": "Multilevel Training for Kolmogorov Arnold Networks",
-   "summary": "arXiv:2603.04827v2 Announce Type: replace-cross Abstract: Algorithmic speedup of training common neural architectures is made difficult by the lack of structure guaranteed by the function compositions inherent to such networks. In contrast to multilayer perceptrons (MLPs), Kolmogorov-Arnold networks",
-   "url": "https://arxiv.org/abs/2603.04827",
-   "source": "arXiv cs.AI",
-   "category": "AI Research",
-   "published": "2026-12-23T05:00:00.000Z"
-  },
-  {
-   "id": "1b170c82852e",
-   "title": "From Baselines to Transport Geodesics: Axiomatic Attribution via Optimal Generative Flows",
-   "summary": "arXiv:2603.05093v4 Announce Type: replace-cross Abstract: Feature attributions often hide a critical modeling choice: they explain a prediction along a counterfactual path from a reference state to an input. Different baselines, interpolations, and generative trajectories define different paths and ",
-   "url": "https://arxiv.org/abs/2603.05093",
-   "source": "arXiv cs.AI",
-   "category": "AI Research",
-   "published": "2026-12-23T05:00:00.000Z"
   }
  ],
  "sources": {
   "aws-ml": {
    "ok": true,
    "count": 20,
-   "at": "2026-12-23T13:04:20.366Z"
+   "at": "2026-12-23T22:33:43.825Z"
   },
   "arxiv-ai": {
    "ok": true,
    "count": 492,
-   "at": "2026-12-23T13:04:20.367Z"
+   "at": "2026-12-23T22:33:43.827Z"
   },
   "huggingface": {
    "ok": true,
    "count": 100,
-   "at": "2026-12-23T13:04:20.365Z"
+   "at": "2026-12-23T22:33:43.824Z"
   },
   "github": {
    "ok": true,
    "count": 10,
-   "at": "2026-12-23T13:04:20.370Z"
+   "at": "2026-12-23T22:33:43.828Z"
   },
   "openai": {
    "ok": true,
-   "count": 1490,
-   "at": "2026-12-23T13:04:20.333Z"
+   "count": 1491,
+   "at": "2026-12-23T22:33:43.788Z"
   },
   "meta-eng": {
    "ok": true,
    "count": 9,
-   "at": "2026-12-23T13:04:20.370Z"
+   "at": "2026-12-23T22:33:43.829Z"
   },
   "ars": {
    "ok": true,
    "count": 20,
-   "at": "2026-12-23T13:04:20.377Z"
+   "at": "2026-12-23T22:33:43.837Z"
   },
   "aws": {
    "ok": true,
    "count": 20,
-   "at": "2026-12-23T13:04:20.374Z"
+   "at": "2026-12-23T22:33:43.834Z"
   },
   "ieee": {
    "ok": true,
    "count": 30,
-   "at": "2026-12-23T13:04:20.376Z"
+   "at": "2026-12-23T22:33:43.837Z"
   },
   "mit-tr": {
    "ok": true,
    "count": 10,
-   "at": "2026-12-23T13:04:20.376Z"
+   "at": "2026-12-23T22:33:43.836Z"
   },
   "cloudflare": {
    "ok": true,
    "count": 20,
-   "at": "2026-12-23T13:04:20.374Z"
+   "at": "2026-12-23T22:33:43.835Z"
   },
   "cisa": {
    "ok": true,
    "count": 30,
-   "at": "2026-12-23T13:04:20.371Z"
+   "at": "2026-12-23T22:33:43.832Z"
   },
   "krebs": {
    "ok": true,
    "count": 10,
-   "at": "2026-12-23T13:04:20.372Z"
+   "at": "2026-12-23T22:33:43.832Z"
   },
   "google-ai": {
    "ok": true,
    "count": 20,
-   "at": "2026-12-23T13:04:20.363Z"
+   "at": "2026-12-23T22:33:43.823Z"
   },
   "android": {
-   "ok": true,
+   "ok": false,
    "count": 20,
-   "at": "2026-12-23T13:04:20.375Z"
+   "at": "2026-12-23T22:33:43.836Z",
+   "error": "fetch failed"
   }
  }
 }
