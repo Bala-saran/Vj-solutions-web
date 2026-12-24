@@ -1,6 +1,15 @@
 {
- "updated": "2026-12-24T13:12:26.032Z",
+ "updated": "2026-12-24T22:28:58.252Z",
  "articles": [
+  {
+   "id": "3d47c2339fb4",
+   "title": "Humanoid Robots Take a Step Back From Legs",
+   "summary": "The promise of fully humanoid robots is that by replicating the human form, they will rapidly be able to integrate into all sorts of jobs that humans do now. So far, this promise remains unrealized. Despite splashy, high-profile demonstrations, humanoid robots have yet to be deployed in any large-sc",
+   "url": "https://spectrum.ieee.org/wheeled-humanoid-robot",
+   "source": "IEEE Spectrum",
+   "category": "Robotics and Automation",
+   "published": "2026-12-24T14:00:03.000Z"
+  },
   {
    "id": "28332c26199e",
    "title": "AI is giving people an extreme case of future shock",
@@ -3591,92 +3600,83 @@
    "source": "arXiv cs.AI",
    "category": "Robotics and Automation",
    "published": "2026-12-24T05:00:00.000Z"
-  },
-  {
-   "id": "7d47ee67204c",
-   "title": "CTP-FL: Common-Trajectory Gradient Prediction for Federated Learning",
-   "summary": "arXiv:2609.35130v3 Announce Type: replace-cross Abstract: Communication-efficient federated optimization commonly spends several gradient evaluations between server updates. Existing local-update methods use this computation to advance an independent model on each client. Under heterogeneous data, h",
-   "url": "https://arxiv.org/abs/2609.35130",
-   "source": "arXiv cs.AI",
-   "category": "AI Research",
-   "published": "2026-12-24T05:00:00.000Z"
   }
  ],
  "sources": {
   "aws-ml": {
    "ok": true,
    "count": 20,
-   "at": "2026-12-24T13:12:25.144Z"
+   "at": "2026-12-24T22:28:57.274Z"
   },
   "arxiv-ai": {
    "ok": true,
    "count": 453,
-   "at": "2026-12-24T13:12:25.145Z"
+   "at": "2026-12-24T22:28:57.275Z"
   },
   "huggingface": {
    "ok": true,
    "count": 100,
-   "at": "2026-12-24T13:12:25.143Z"
+   "at": "2026-12-24T22:28:57.273Z"
   },
   "github": {
    "ok": true,
    "count": 10,
-   "at": "2026-12-24T13:12:25.145Z"
+   "at": "2026-12-24T22:28:57.276Z"
   },
   "openai": {
    "ok": true,
    "count": 1492,
-   "at": "2026-12-24T13:12:25.120Z"
+   "at": "2026-12-24T22:28:57.237Z"
   },
   "meta-eng": {
    "ok": true,
    "count": 9,
-   "at": "2026-12-24T13:12:25.147Z"
+   "at": "2026-12-24T22:28:57.279Z"
   },
   "ars": {
    "ok": true,
    "count": 20,
-   "at": "2026-12-24T13:12:25.152Z"
+   "at": "2026-12-24T22:28:57.285Z"
   },
   "aws": {
    "ok": true,
    "count": 20,
-   "at": "2026-12-24T13:12:25.149Z"
+   "at": "2026-12-24T22:28:57.282Z"
   },
   "ieee": {
    "ok": true,
    "count": 30,
-   "at": "2026-12-24T13:12:25.151Z"
+   "at": "2026-12-24T22:28:57.285Z"
   },
   "mit-tr": {
    "ok": true,
    "count": 10,
-   "at": "2026-12-24T13:12:25.151Z"
+   "at": "2026-12-24T22:28:57.284Z"
   },
   "cloudflare": {
    "ok": true,
    "count": 20,
-   "at": "2026-12-24T13:12:25.150Z"
+   "at": "2026-12-24T22:28:57.283Z"
   },
   "cisa": {
    "ok": true,
    "count": 30,
-   "at": "2026-12-24T13:12:25.148Z"
+   "at": "2026-12-24T22:28:57.280Z"
   },
   "krebs": {
    "ok": true,
    "count": 10,
-   "at": "2026-12-24T13:12:25.148Z"
+   "at": "2026-12-24T22:28:57.280Z"
   },
   "google-ai": {
    "ok": true,
    "count": 20,
-   "at": "2026-12-24T13:12:25.142Z"
+   "at": "2026-12-24T22:28:57.272Z"
   },
   "android": {
    "ok": true,
    "count": 20,
-   "at": "2026-12-24T13:12:25.151Z"
+   "at": "2026-12-24T22:28:57.284Z"
   }
  }
 }
