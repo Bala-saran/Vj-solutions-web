@@ -1,6 +1,24 @@
 {
- "updated": "2026-12-23T22:33:44.826Z",
+ "updated": "2026-12-24T04:48:29.227Z",
  "articles": [
+  {
+   "id": "63d65173e7b2",
+   "title": "Bring third-party guardrails to your AI agents in Amazon Bedrock AgentCore",
+   "summary": "Amazon Bedrock AgentCore now supports third-party guardrails, so you can apply security checks from providers you already use to agent prompts, model responses, and tool interactions. AgentCore policy makes the final allow or deny decision outside the agent's code.",
+   "url": "https://aws.amazon.com/blogs/machine-learning/bring-third-party-guardrails-to-your-ai-agents-in-amazon-bedrock-agentcore/",
+   "source": "AWS Machine Learning Blog",
+   "category": "Machine Learning",
+   "published": "2026-12-24T01:38:04.000Z"
+  },
+  {
+   "id": "8af6fc305d86",
+   "title": "How Hewlett Packard Enterprise (HPE) built multicloud financial management with AWS Quick",
+   "summary": "HPE's FinOps team made multicloud cost management self-service by building an AI-powered semantic layer on AWS Quick. Engineers and executives can now ask natural language questions about AWS and other cloud provider costs and get fast, trustworthy answers in seconds, instead of filing a ticket and ",
+   "url": "https://aws.amazon.com/blogs/machine-learning/how-hewlett-packard-enterprise-hpe-built-multicloud-financial-management-with-aws-quick/",
+   "source": "AWS Machine Learning Blog",
+   "category": "Cloud Computing",
+   "published": "2026-12-23T23:54:25.000Z"
+  },
   {
    "id": "b520d746d426",
    "title": "Seattle’s inaugural AWS Quick User Group: smarter workdays with agentic AI",
@@ -3582,102 +3600,83 @@
    "source": "arXiv cs.AI",
    "category": "AI Research",
    "published": "2026-12-23T05:00:00.000Z"
-  },
-  {
-   "id": "61293c0882a6",
-   "title": "FIT to Forget: Robust Continual Unlearning for Large Language Models",
-   "summary": "arXiv:2601.21682v3 Announce Type: replace-cross Abstract: Large language models (LLMs) can memorize privacy-sensitive, copyrighted, or harmful content, creating a need to remove its influence after training. Most unlearning methods assume a \\emph{single-shot} setting, yet deletion requests arrive \\e",
-   "url": "https://arxiv.org/abs/2601.21682",
-   "source": "arXiv cs.AI",
-   "category": "AI Research",
-   "published": "2026-12-23T05:00:00.000Z"
-  },
-  {
-   "id": "ae2a3153c34d",
-   "title": "Rethinking Multi-Condition DiTs: Eliminating Redundant Attention via Position-Alignment and Keyword-Scoping",
-   "summary": "arXiv:2602.06850v3 Announce Type: replace-cross Abstract: While modern text-to-image models excel at generation from prompts, they often lack the fine-grained control necessary for specific user requirements like spatial layouts or subject appearances. Multi-condition control has emerged as a key so",
-   "url": "https://arxiv.org/abs/2602.06850",
-   "source": "arXiv cs.AI",
-   "category": "AI Research",
-   "published": "2026-12-23T05:00:00.000Z"
   }
  ],
  "sources": {
   "aws-ml": {
    "ok": true,
    "count": 20,
-   "at": "2026-12-23T22:33:43.825Z"
+   "at": "2026-12-24T04:48:28.115Z"
   },
   "arxiv-ai": {
    "ok": true,
    "count": 492,
-   "at": "2026-12-23T22:33:43.827Z"
+   "at": "2026-12-24T04:48:28.117Z"
   },
   "huggingface": {
    "ok": true,
    "count": 100,
-   "at": "2026-12-23T22:33:43.824Z"
+   "at": "2026-12-24T04:48:28.114Z"
   },
   "github": {
    "ok": true,
    "count": 10,
-   "at": "2026-12-23T22:33:43.828Z"
+   "at": "2026-12-24T04:48:28.118Z"
   },
   "openai": {
    "ok": true,
-   "count": 1491,
-   "at": "2026-12-23T22:33:43.788Z"
+   "count": 1492,
+   "at": "2026-12-24T04:48:28.082Z"
   },
   "meta-eng": {
    "ok": true,
    "count": 9,
-   "at": "2026-12-23T22:33:43.829Z"
+   "at": "2026-12-24T04:48:28.120Z"
   },
   "ars": {
    "ok": true,
    "count": 20,
-   "at": "2026-12-23T22:33:43.837Z"
+   "at": "2026-12-24T04:48:28.126Z"
   },
   "aws": {
    "ok": true,
    "count": 20,
-   "at": "2026-12-23T22:33:43.834Z"
+   "at": "2026-12-24T04:48:28.123Z"
   },
   "ieee": {
    "ok": true,
    "count": 30,
-   "at": "2026-12-23T22:33:43.837Z"
+   "at": "2026-12-24T04:48:28.126Z"
   },
   "mit-tr": {
    "ok": true,
    "count": 10,
-   "at": "2026-12-23T22:33:43.836Z"
+   "at": "2026-12-24T04:48:28.125Z"
   },
   "cloudflare": {
    "ok": true,
    "count": 20,
-   "at": "2026-12-23T22:33:43.835Z"
+   "at": "2026-12-24T04:48:28.124Z"
   },
   "cisa": {
    "ok": true,
    "count": 30,
-   "at": "2026-12-23T22:33:43.832Z"
+   "at": "2026-12-24T04:48:28.121Z"
   },
   "krebs": {
    "ok": true,
    "count": 10,
-   "at": "2026-12-23T22:33:43.832Z"
+   "at": "2026-12-24T04:48:28.122Z"
   },
   "google-ai": {
    "ok": true,
    "count": 20,
-   "at": "2026-12-23T22:33:43.823Z"
+   "at": "2026-12-24T04:48:28.113Z"
   },
   "android": {
-   "ok": false,
+   "ok": true,
    "count": 20,
-   "at": "2026-12-23T22:33:43.836Z",
-   "error": "fetch failed"
+   "at": "2026-12-24T04:48:28.125Z"
   }
  }
 }
