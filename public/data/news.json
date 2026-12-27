@@ -1,6 +1,15 @@
 {
- "updated": "2026-12-27T12:38:53.867Z",
+ "updated": "2026-12-27T21:52:30.551Z",
  "articles": [
+  {
+   "id": "618dd4f1eb2f",
+   "title": "Power-Hungry Data Centers Welcome Analog Chips in 2027",
+   "summary": "In 2027, chipmaker Mythic AI will launch Vanguard , a data-processing device designed for the hefty workloads of large language models. AI accelerators and related hardware abound these days, but Vanguard’s product isn’t like most others in one crucial regard: It does analog computation. Analog AI i",
+   "url": "https://spectrum.ieee.org/analog-ai-chips",
+   "source": "IEEE Spectrum",
+   "category": "Robotics and Automation",
+   "published": "2026-12-26T15:00:02.000Z"
+  },
   {
    "id": "2c42585982cc",
    "title": "Tiny trackers are unlocking the lives of insects",
@@ -3591,92 +3600,83 @@
    "source": "arXiv cs.AI",
    "category": "AI Research",
    "published": "2026-12-25T05:00:00.000Z"
-  },
-  {
-   "id": "0f3321ae510f",
-   "title": "ShiKuang: Autoregressive in Time, Parallel in Polyphony",
-   "summary": "arXiv:2612.39052v2 Announce Type: replace-cross Abstract: Doubling a melody in unison doubles the number of note-wise decoding steps without adding an onset. We introduce ShiKuang, which plans each onset autoregressively and generates simultaneous notes in parallel by masked diffusion. A supplied me",
-   "url": "https://arxiv.org/abs/2612.39052",
-   "source": "arXiv cs.AI",
-   "category": "AI Research",
-   "published": "2026-12-25T05:00:00.000Z"
   }
  ],
  "sources": {
   "aws-ml": {
    "ok": true,
    "count": 20,
-   "at": "2026-12-27T12:38:52.834Z"
+   "at": "2026-12-27T21:52:29.327Z"
   },
   "arxiv-ai": {
    "ok": true,
    "count": 0,
-   "at": "2026-12-27T12:38:52.835Z"
+   "at": "2026-12-27T21:52:29.327Z"
   },
   "huggingface": {
    "ok": true,
    "count": 100,
-   "at": "2026-12-27T12:38:52.833Z"
+   "at": "2026-12-27T21:52:29.326Z"
   },
   "github": {
    "ok": true,
    "count": 10,
-   "at": "2026-12-27T12:38:52.836Z"
+   "at": "2026-12-27T21:52:29.328Z"
   },
   "openai": {
    "ok": true,
    "count": 1492,
-   "at": "2026-12-27T12:38:52.804Z"
+   "at": "2026-12-27T21:52:29.303Z"
   },
   "meta-eng": {
    "ok": true,
    "count": 9,
-   "at": "2026-12-27T12:38:52.839Z"
+   "at": "2026-12-27T21:52:29.330Z"
   },
   "ars": {
    "ok": true,
    "count": 20,
-   "at": "2026-12-27T12:38:52.845Z"
+   "at": "2026-12-27T21:52:29.334Z"
   },
   "aws": {
    "ok": true,
    "count": 20,
-   "at": "2026-12-27T12:38:52.842Z"
+   "at": "2026-12-27T21:52:29.332Z"
   },
   "ieee": {
    "ok": true,
    "count": 30,
-   "at": "2026-12-27T12:38:52.844Z"
+   "at": "2026-12-27T21:52:29.334Z"
   },
   "mit-tr": {
    "ok": true,
    "count": 10,
-   "at": "2026-12-27T12:38:52.844Z"
+   "at": "2026-12-27T21:52:29.333Z"
   },
   "cloudflare": {
    "ok": true,
    "count": 20,
-   "at": "2026-12-27T12:38:52.843Z"
+   "at": "2026-12-27T21:52:29.332Z"
   },
   "cisa": {
    "ok": true,
    "count": 30,
-   "at": "2026-12-27T12:38:52.839Z"
+   "at": "2026-12-27T21:52:29.330Z"
   },
   "krebs": {
    "ok": true,
    "count": 10,
-   "at": "2026-12-27T12:38:52.840Z"
+   "at": "2026-12-27T21:52:29.331Z"
   },
   "google-ai": {
    "ok": true,
    "count": 20,
-   "at": "2026-12-27T12:38:52.832Z"
+   "at": "2026-12-27T21:52:29.325Z"
   },
   "android": {
    "ok": true,
    "count": 20,
-   "at": "2026-12-27T12:38:52.843Z"
+   "at": "2026-12-27T21:52:29.333Z"
   }
  }
 }
