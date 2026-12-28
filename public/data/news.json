@@ -1,6 +1,51 @@
 {
- "updated": "2026-12-28T04:40:11.160Z",
+ "updated": "2026-12-28T15:31:27.058Z",
  "articles": [
+  {
+   "id": "e4f45ab82bef",
+   "title": "Brain-Like Computing Is Coming to Consumers in 2027",
+   "summary": "Neuromorphic computers —which draw inspiration from the brain’s wiring and its knack for doing a lot with just a little energy—have so far remained largely in the domain of research and niche applications. But the coming year could mark a shift, in which neuromorphic chips reach consumers in a new m",
+   "url": "https://spectrum.ieee.org/neuromorphic-gadgets",
+   "source": "IEEE Spectrum",
+   "category": "Robotics and Automation",
+   "published": "2026-12-28T15:00:03.000Z"
+  },
+  {
+   "id": "535832d7115b",
+   "title": "2026 was the year that AI changed security forever",
+   "summary": "The good, the bad, and the hype of AI's role in today's security regimens.",
+   "url": "https://arstechnica.com/security/2026/12/2026-was-the-year-that-ai-changed-security-forever/",
+   "source": "Ars Technica",
+   "category": "Software Engineering",
+   "published": "2026-12-28T13:00:38.000Z"
+  },
+  {
+   "id": "acff034bb9ee",
+   "title": "This invisible light could make indoor air safer",
+   "summary": "Hitching a ride on a microscopic respiratory particle, an influenza virus ventures from an infected person’s lungs. Before anyone else breathes it in, an air filter might capture it, ventilation might carry it outside, or—if new disease-zapping lamps catch on—a beam of invisible ultraviolet light co",
+   "url": "https://www.technologyreview.com/2026/12/28/1151713/far-uvc-invisible-light-makes-indoor-air-safer/",
+   "source": "MIT Technology Review",
+   "category": "Artificial Intelligence",
+   "published": "2026-12-28T10:00:00.000Z"
+  },
+  {
+   "id": "159ea79d8866",
+   "title": "What’s next in space for 2027",
+   "summary": "In 2027 the world will mark 70 years since the dawn of the space age. It was in October 1957 that the Soviet Union launched Sputnik 1, the first human-made satellite. The USSR had dashed plans for a more sophisticated satellite in lieu of the simple, beachball-size Sputnik, which survived in Earth’s",
+   "url": "https://www.technologyreview.com/2026/12/28/1154199/whats-next-in-space-for-2027/",
+   "source": "MIT Technology Review",
+   "category": "Artificial Intelligence",
+   "published": "2026-12-28T10:00:00.000Z"
+  },
+  {
+   "id": "5757a3e1b2d3",
+   "title": "A Flying Wing Jet Speeds Toward a 2027 First Flight",
+   "summary": "A full-scale demonstration aircraft shaped like a manta ray is taking form in a hangar in California’s Mojave Desert. JetZero , a startup based in Long Beach, Calif., says this flying wing could cut airliner fuel use by up to half. The company aims to fly the demonstrator, called Jet1 , by the end o",
+   "url": "https://spectrum.ieee.org/jetzero-blended-wing-body",
+   "source": "IEEE Spectrum",
+   "category": "Robotics and Automation",
+   "published": "2026-12-27T15:00:02.000Z"
+  },
   {
    "id": "618dd4f1eb2f",
    "title": "Power-Hungry Data Centers Welcome Analog Chips in 2027",
@@ -3555,128 +3600,83 @@
    "source": "arXiv cs.AI",
    "category": "Robotics and Automation",
    "published": "2026-12-25T05:00:00.000Z"
-  },
-  {
-   "id": "94faf53dce86",
-   "title": "When World Models Stall: Execution-Conditioned Planning in Latent Space",
-   "summary": "arXiv:2612.37206v2 Announce Type: replace-cross Abstract: Latent world models can plan directly from image goals, yet their objective remains Markovian and memoryless: it measures only the predicted distance to the goal and keeps no record of what the controller has already tried. When model mismatc",
-   "url": "https://arxiv.org/abs/2612.37206",
-   "source": "arXiv cs.AI",
-   "category": "AI Research",
-   "published": "2026-12-25T05:00:00.000Z"
-  },
-  {
-   "id": "d6f812d70563",
-   "title": "AI-generated text in published peer review reports in rheumatology",
-   "summary": "arXiv:2612.37923v2 Announce Type: replace-cross Abstract: To estimate the proportion of published rheumatology peer review reports classified as containing AI-generated text, and to compare reports from 2024-2026 with those written before the release of ChatGPT. We analysed public reviewer reports f",
-   "url": "https://arxiv.org/abs/2612.37923",
-   "source": "arXiv cs.AI",
-   "category": "AI Research",
-   "published": "2026-12-25T05:00:00.000Z"
-  },
-  {
-   "id": "6309f2afc88e",
-   "title": "Exploiting Long-Horizon Temporal Redundancy in Video Streams to Build Compact Visual Memory for Intelligent Assistants",
-   "summary": "arXiv:2612.38416v2 Announce Type: replace-cross Abstract: Personal assistants need compact visual memories that preserve fine detail for questions unknown at capture time. We introduce \\textbf{LongViM}, a Visual Token Memory framework that exploits long-horizon temporal redundancy across hours and d",
-   "url": "https://arxiv.org/abs/2612.38416",
-   "source": "arXiv cs.AI",
-   "category": "Cybersecurity",
-   "published": "2026-12-25T05:00:00.000Z"
-  },
-  {
-   "id": "c2ea72a6516e",
-   "title": "Agentic Performance Analysis of Heterogeneous and Large-Scale Parallel Applications",
-   "summary": "arXiv:2612.38436v2 Announce Type: replace-cross Abstract: Performance tools for parallel applications produce profiles and traces from tens of thousands of processes, attributed to calling contexts on CPUs and GPUs, and interpreting them requires expertise in how they were measured. AI agents can wr",
-   "url": "https://arxiv.org/abs/2612.38436",
-   "source": "arXiv cs.AI",
-   "category": "AI Research",
-   "published": "2026-12-25T05:00:00.000Z"
-  },
-  {
-   "id": "37f5f1914df0",
-   "title": "The Bitter Lesson in Retrosynthesis: Minimal Agent Shells vs. Specialized LLM Harnesses",
-   "summary": "arXiv:2612.38860v2 Announce Type: replace-cross Abstract: In AI, general methods that scale with compute overtake hand-coded rules, a pattern known as the Bitter Lesson. For language-model agents, this suggests that minimal shells with basic tools may overtake specialized software harnesses as model",
-   "url": "https://arxiv.org/abs/2612.38860",
-   "source": "arXiv cs.AI",
-   "category": "AI Research",
-   "published": "2026-12-25T05:00:00.000Z"
   }
  ],
  "sources": {
   "aws-ml": {
    "ok": true,
    "count": 20,
-   "at": "2026-12-28T04:40:10.191Z"
+   "at": "2026-12-28T15:31:26.215Z"
   },
   "arxiv-ai": {
    "ok": true,
    "count": 0,
-   "at": "2026-12-28T04:40:10.191Z"
+   "at": "2026-12-28T15:31:26.216Z"
   },
   "huggingface": {
    "ok": true,
    "count": 100,
-   "at": "2026-12-28T04:40:10.190Z"
+   "at": "2026-12-28T15:31:26.214Z"
   },
   "github": {
    "ok": true,
    "count": 10,
-   "at": "2026-12-28T04:40:10.194Z"
+   "at": "2026-12-28T15:31:26.217Z"
   },
   "openai": {
    "ok": true,
    "count": 1492,
-   "at": "2026-12-28T04:40:10.163Z"
+   "at": "2026-12-28T15:31:26.190Z"
   },
   "meta-eng": {
    "ok": true,
    "count": 9,
-   "at": "2026-12-28T04:40:10.194Z"
+   "at": "2026-12-28T15:31:26.219Z"
   },
   "ars": {
    "ok": true,
    "count": 20,
-   "at": "2026-12-28T04:40:10.199Z"
+   "at": "2026-12-28T15:31:26.224Z"
   },
   "aws": {
    "ok": true,
    "count": 20,
-   "at": "2026-12-28T04:40:10.197Z"
+   "at": "2026-12-28T15:31:26.221Z"
   },
   "ieee": {
    "ok": true,
    "count": 30,
-   "at": "2026-12-28T04:40:10.199Z"
+   "at": "2026-12-28T15:31:26.223Z"
   },
   "mit-tr": {
    "ok": true,
    "count": 10,
-   "at": "2026-12-28T04:40:10.198Z"
+   "at": "2026-12-28T15:31:26.223Z"
   },
   "cloudflare": {
    "ok": true,
    "count": 20,
-   "at": "2026-12-28T04:40:10.197Z"
+   "at": "2026-12-28T15:31:26.222Z"
   },
   "cisa": {
    "ok": true,
    "count": 30,
-   "at": "2026-12-28T04:40:10.195Z"
+   "at": "2026-12-28T15:31:26.219Z"
   },
   "krebs": {
    "ok": true,
    "count": 10,
-   "at": "2026-12-28T04:40:10.195Z"
+   "at": "2026-12-28T15:31:26.220Z"
   },
   "google-ai": {
    "ok": true,
    "count": 20,
-   "at": "2026-12-28T04:40:10.189Z"
+   "at": "2026-12-28T15:31:26.213Z"
   },
   "android": {
    "ok": true,
    "count": 20,
-   "at": "2026-12-28T04:40:10.198Z"
+   "at": "2026-12-28T15:31:26.223Z"
   }
  }
 }
