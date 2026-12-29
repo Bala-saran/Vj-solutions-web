@@ -1,6 +1,60 @@
 {
- "updated": "2026-12-28T15:31:27.058Z",
+ "updated": "2026-12-29T01:28:44.106Z",
  "articles": [
+  {
+   "id": "c889e5234a10",
+   "title": "How WEX built a shared, identity-aware MCP Gateway for people and agents with Amazon Bedrock AgentCore",
+   "summary": "How WEX and AWS Professional Services built a shared, identity-aware Model Context Protocol (MCP) gateway on Amazon Bedrock AgentCore. It gives nearly 6,500 people and a growing number of AI agents governed, Okta-authenticated access to enterprise systems like Jira, GitHub, and Splunk, with every ac",
+   "url": "https://aws.amazon.com/blogs/machine-learning/how-wex-built-a-shared-identity-aware-mcp-gateway-for-people-and-agents-with-amazon-bedrock-agentcore/",
+   "source": "AWS Machine Learning Blog",
+   "category": "Cloud Computing",
+   "published": "2026-12-28T18:05:17.000Z"
+  },
+  {
+   "id": "e9f115e0c329",
+   "title": "Introducing Amazon Bedrock Managed Agents for OpenAI (preview)",
+   "summary": "Amazon Bedrock Managed Agents for OpenAI (BMA) runs OpenAI's Codex agent loop as a managed capability on Amazon Bedrock, so you can build and run stateful, long-running agents while keeping inference and session state on Amazon Bedrock and tool execution on compute you control. Learn what an agent i",
+   "url": "https://aws.amazon.com/blogs/machine-learning/introducing-amazon-bedrock-managed-agents-for-openai-preview/",
+   "source": "AWS Machine Learning Blog",
+   "category": "Machine Learning",
+   "published": "2026-12-28T17:08:11.000Z"
+  },
+  {
+   "id": "50bc3c18d2c0",
+   "title": "Astryx: Building a Design System With the Community",
+   "summary": "In June 2026, we open-sourced Astryx, a design system built from eight years of lessons learned from our own internal usage at Meta. Astryx rebuilds that foundation for customization, open contribution, and interfaces created by both people and AI agents. In the months since Astryx went public, the ",
+   "url": "https://engineering.fb.com/2026/12/28/open-source/astryx-building-a-design-system-with-the-community/",
+   "source": "Engineering at Meta",
+   "category": "Software Engineering",
+   "published": "2026-12-28T17:00:17.000Z"
+  },
+  {
+   "id": "5eda730a2e7d",
+   "title": "Design for fast-changing models: Managing foundation model end-of-life on Amazon Bedrock",
+   "summary": "Foundation models on Amazon Bedrock follow a published Active, Legacy, and End-of-Life lifecycle, yet many teams treat it as permanent and scramble when the Legacy notice lands. This post shows how to build model-lifecycle readiness at design time: a model-by-Region inventory, model ID as configurat",
+   "url": "https://aws.amazon.com/blogs/machine-learning/design-for-fast-changing-models-managing-foundation-model-end-of-life-on-amazon-bedrock/",
+   "source": "AWS Machine Learning Blog",
+   "category": "Machine Learning",
+   "published": "2026-12-28T16:30:45.000Z"
+  },
+  {
+   "id": "f02b72afedb9",
+   "title": "Re-architecting GitHub’s DNS: Building a simpler, more resilient stack",
+   "summary": "When an internal DNS lookup failed at GitHub, identifying the root cause wasn't always straightforward. A problem in the resolver, authoritative DNS server, or record synchronization system could pro… The post Re-architecting GitHub’s DNS: Building a simpler, more resilient stack appeared first on T",
+   "url": "https://blog.github.com/engineering/architecture-optimization/re-architecting-githubs-dns-building-a-simpler-more-resilient-stack/",
+   "source": "GitHub Blog",
+   "category": "Developer Tools",
+   "published": "2026-12-28T16:00:00.000Z"
+  },
+  {
+   "id": "4489be778a72",
+   "title": "6 ways to stick to your 2027 resolutions with Search",
+   "summary": "See how AI Mode, Search Live, Personal Intelligence and Google Flights can help you tackle New Year’s resolutions in 2027.",
+   "url": "https://blog.google/products-and-platforms/products/search/new-years-resolutions-tips-2027/",
+   "source": "Google AI Blog",
+   "category": "Artificial Intelligence",
+   "published": "2026-12-28T16:00:00.000Z"
+  },
   {
    "id": "e4f45ab82bef",
    "title": "Brain-Like Computing Is Coming to Consumers in 2027",
@@ -18,6 +72,15 @@
    "source": "Ars Technica",
    "category": "Software Engineering",
    "published": "2026-12-28T13:00:38.000Z"
+  },
+  {
+   "id": "538006770148",
+   "title": "CISA Adds Three Known Exploited Vulnerabilities to Catalog",
+   "summary": "CISA has added three new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2026-139968 Six Apart Movable Type Code Injection Vulnerability CVE-2026-152654 SonicWall SMA1000 Appliances Authentication Bypass Using an Alternate Path or ",
+   "url": "https://www.cisa.gov/news-events/alerts/2026/12/28/cisa-adds-three-known-exploited-vulnerabilities-catalog",
+   "source": "CISA Advisories",
+   "category": "Cybersecurity",
+   "published": "2026-12-28T12:00:00.000Z"
   },
   {
    "id": "acff034bb9ee",
@@ -3537,146 +3600,84 @@
    "source": "arXiv cs.AI",
    "category": "AI Research",
    "published": "2026-12-25T05:00:00.000Z"
-  },
-  {
-   "id": "d96d1161f84f",
-   "title": "Amortizing Both Levels of Hierarchical JEPA Planning with Learned Macro-Action Proposals and Action Decoders",
-   "summary": "arXiv:2612.27272v2 Announce Type: replace-cross Abstract: Two-level H-JEPA (Zhang et al., 2026) learns a separate latent space per level and pla ns via top-down gradient-based MPC. However, iterative gradient search at both levels is slow (25 s/task on an H200 GPU for Push-T s42, 68% in level-2 sear",
-   "url": "https://arxiv.org/abs/2612.27272",
-   "source": "arXiv cs.AI",
-   "category": "AI Research",
-   "published": "2026-12-25T05:00:00.000Z"
-  },
-  {
-   "id": "b72064791072",
-   "title": "To Fool a Judge, Fool Yourself: CoT and White-Box Monitors Can Miss Biases Learned via RL with LLM Judges",
-   "summary": "arXiv:2612.29341v2 Announce Type: replace-cross Abstract: Language models are commonly trained with reinforcement learning (RL) using reward signals that can unintentionally incentivize undesirable behaviors. We investigate whether chain-of-thought (CoT) monitoring and white-box interpretability met",
-   "url": "https://arxiv.org/abs/2612.29341",
-   "source": "arXiv cs.AI",
-   "category": "AI Research",
-   "published": "2026-12-25T05:00:00.000Z"
-  },
-  {
-   "id": "18c3136263b8",
-   "title": "General Intelligence versus Market Data in Agentic Commerce: Evidence from Bargaining on eBay",
-   "summary": "arXiv:2612.31168v2 Announce Type: replace-cross Abstract: In agentic commerce, AI agents make strategic decisions in markets on people's behalf. What makes an agent good at them: the general intelligence of a frontier model, or knowledge of the particular market? We study this question in bargaining",
-   "url": "https://arxiv.org/abs/2612.31168",
-   "source": "arXiv cs.AI",
-   "category": "AI Research",
-   "published": "2026-12-25T05:00:00.000Z"
-  },
-  {
-   "id": "46cce1bbbfa4",
-   "title": "Generative Co-Evolution: Rethinking Weakly-Supervised Video Highlight Detection in the MLLM Era",
-   "summary": "arXiv:2612.33287v2 Announce Type: replace-cross Abstract: Weakly-supervised video highlight detection (WSVHD) aims to localize highlight moments using only video-level labels. While Multimodal Large Language Models (MLLMs) possess strong reasoning capabilities, adapting them to WSVHD remains underex",
-   "url": "https://arxiv.org/abs/2612.33287",
-   "source": "arXiv cs.AI",
-   "category": "AI Research",
-   "published": "2026-12-25T05:00:00.000Z"
-  },
-  {
-   "id": "196a9e6bbf33",
-   "title": "EquiCert: Certifying Rank Reversals After Grading Revisions via Equality Archives",
-   "summary": "arXiv:2612.33486v2 Announce Type: replace-cross Abstract: Benchmark revisions can reverse pairwise rankings on fixed model outputs. We study custodian-held audits where a maintainer retains raw responses, discloses which models produced identical canonical parsed answers, and pays to regrade reviewe",
-   "url": "https://arxiv.org/abs/2612.33486",
-   "source": "arXiv cs.AI",
-   "category": "AI Research",
-   "published": "2026-12-25T05:00:00.000Z"
-  },
-  {
-   "id": "fd1cc9c2c1b9",
-   "title": "BeliefGraph: Query-Independent Conflict Detection and Resolution for Long-Term Agent Memory",
-   "summary": "arXiv:2612.36217v2 Announce Type: replace-cross Abstract: AI coworkers in a team's chat channels need one shared memory for many people over many months. The hard problem for that memory is conflict, not recall. A new fact on one topic can silently invalidate an older judgment on another, and two pe",
-   "url": "https://arxiv.org/abs/2612.36217",
-   "source": "arXiv cs.AI",
-   "category": "AI Research",
-   "published": "2026-12-25T05:00:00.000Z"
-  },
-  {
-   "id": "c0e88d62ef22",
-   "title": "HingeTrace: Learning Transferable 3D Motion Guidance for Articulated Object Manipulation",
-   "summary": "arXiv:2612.36514v2 Announce Type: replace-cross Abstract: Intermediate representations offer a way to transfer the visual-semantic knowledge of pretrained vision-language models (VLMs) to robot manipulation by connecting task understanding with execution. We introduce HingeTrace, a hierarchical fram",
-   "url": "https://arxiv.org/abs/2612.36514",
-   "source": "arXiv cs.AI",
-   "category": "Robotics and Automation",
-   "published": "2026-12-25T05:00:00.000Z"
   }
  ],
  "sources": {
   "aws-ml": {
    "ok": true,
    "count": 20,
-   "at": "2026-12-28T15:31:26.215Z"
+   "at": "2026-12-29T01:28:43.309Z"
   },
   "arxiv-ai": {
    "ok": true,
    "count": 0,
-   "at": "2026-12-28T15:31:26.216Z"
+   "at": "2026-12-29T01:28:43.310Z"
   },
   "huggingface": {
    "ok": true,
    "count": 100,
-   "at": "2026-12-28T15:31:26.214Z"
+   "at": "2026-12-29T01:28:43.308Z"
   },
   "github": {
    "ok": true,
    "count": 10,
-   "at": "2026-12-28T15:31:26.217Z"
+   "at": "2026-12-29T01:28:43.311Z"
   },
   "openai": {
    "ok": true,
    "count": 1492,
-   "at": "2026-12-28T15:31:26.190Z"
+   "at": "2026-12-29T01:28:43.283Z"
   },
   "meta-eng": {
    "ok": true,
    "count": 9,
-   "at": "2026-12-28T15:31:26.219Z"
+   "at": "2026-12-29T01:28:43.312Z"
   },
   "ars": {
    "ok": true,
    "count": 20,
-   "at": "2026-12-28T15:31:26.224Z"
+   "at": "2026-12-29T01:28:43.318Z"
   },
   "aws": {
    "ok": true,
    "count": 20,
-   "at": "2026-12-28T15:31:26.221Z"
+   "at": "2026-12-29T01:28:43.316Z"
   },
   "ieee": {
    "ok": true,
    "count": 30,
-   "at": "2026-12-28T15:31:26.223Z"
+   "at": "2026-12-29T01:28:43.318Z"
   },
   "mit-tr": {
    "ok": true,
    "count": 10,
-   "at": "2026-12-28T15:31:26.223Z"
+   "at": "2026-12-29T01:28:43.317Z"
   },
   "cloudflare": {
    "ok": true,
    "count": 20,
-   "at": "2026-12-28T15:31:26.222Z"
+   "at": "2026-12-29T01:28:43.316Z"
   },
   "cisa": {
    "ok": true,
    "count": 30,
-   "at": "2026-12-28T15:31:26.219Z"
+   "at": "2026-12-29T01:28:43.314Z"
   },
   "krebs": {
    "ok": true,
    "count": 10,
-   "at": "2026-12-28T15:31:26.220Z"
+   "at": "2026-12-29T01:28:43.314Z"
   },
   "google-ai": {
    "ok": true,
    "count": 20,
-   "at": "2026-12-28T15:31:26.213Z"
+   "at": "2026-12-29T01:28:43.307Z"
   },
   "android": {
-   "ok": true,
+   "ok": false,
    "count": 20,
-   "at": "2026-12-28T15:31:26.223Z"
+   "at": "2026-12-29T01:28:43.317Z",
+   "error": "fetch failed"
   }
  }
 }
