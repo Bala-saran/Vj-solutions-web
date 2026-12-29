@@ -1,6 +1,78 @@
 {
- "updated": "2026-12-29T14:30:47.366Z",
+ "updated": "2026-12-29T23:04:05.519Z",
  "articles": [
+  {
+   "id": "42998fc41373",
+   "title": "Reuse Layer: What compounds when AI engineers leave the room",
+   "summary": "When forward-deployed AI engineers rotate off, the prompts, pipelines, and reviews they tuned leave with them. This post lays out the architecture of a Reuse Layer, a governed catalog that ingests, enriches, and surfaces validated building blocks by intent, so both engineers and AI agents can find, ",
+   "url": "https://aws.amazon.com/blogs/machine-learning/reuse-layer-what-compounds-when-ai-engineers-leave-the-room/",
+   "source": "AWS Machine Learning Blog",
+   "category": "Machine Learning",
+   "published": "2026-12-29T16:52:04.000Z"
+  },
+  {
+   "id": "d9df964af7d6",
+   "title": "No human, no browser, no problem: governed model access with Amazon Bedrock AgentCore",
+   "summary": "Coding agents increasingly run unattended, with no human present to complete a browser sign-in. This post shows how to give each agent its own short-lived, revocable machine identity and governed access to models through Amazon Bedrock AgentCore gateway inference targets, using the OAuth 2.0 client ",
+   "url": "https://aws.amazon.com/blogs/machine-learning/no-human-no-browser-no-problem-governed-model-access-with-amazon-bedrock-agentcore/",
+   "source": "AWS Machine Learning Blog",
+   "category": "Developer Tools",
+   "published": "2026-12-29T16:50:05.000Z"
+  },
+  {
+   "id": "151ecae523cf",
+   "title": "Securing Android's network connections for the quantum era",
+   "summary": "We are upgrading Android’s network stack to be quantum-resistant to help protect users against future quantum computing threats.",
+   "url": "https://developer.android.com/blog/posts/securing-androids-network-connections-for-the-quantum-era",
+   "source": "Android Developers Blog",
+   "category": "Mobile Technology",
+   "published": "2026-12-29T16:14:07.577Z"
+  },
+  {
+   "id": "a2a1b4eb5669",
+   "title": "Niels Provos on bcrypt, honeypots, AI agents, and imagining how things go wrong",
+   "summary": "The co-creator of bcrypt talks about writing crypto code in Canada, the alleged birth of the hackathon, Google Safe Browsing, securing AI agents, cybersecurity EDM, and the forge. The post Niels Provos on bcrypt, honeypots, AI agents, and imagining how things go wrong appeared first on The GitHub Bl",
+   "url": "https://blog.github.com/security/niels-provos-on-bcrypt-honeypots-ai-agents-and-imagining-how-things-go-wrong/",
+   "source": "GitHub Blog",
+   "category": "Cybersecurity",
+   "published": "2026-12-29T16:00:00.000Z"
+  },
+  {
+   "id": "22d883547dd5",
+   "title": "Who Gets the Moon’s Radio Spectrum?",
+   "summary": "In October and November of 2027, representatives from an expected 160 or so countries will meet in Shanghai to parcel out radio frequencies for different applications— on Earth , and now on the moon, too. They’ll gather at the International Telecommunication Union ’s World Radiocommunication Confere",
+   "url": "https://spectrum.ieee.org/moon-radio-spectrum",
+   "source": "IEEE Spectrum",
+   "category": "Robotics and Automation",
+   "published": "2026-12-29T15:00:03.000Z"
+  },
+  {
+   "id": "17a126bdef40",
+   "title": "60 of our biggest announcements in 2026",
+   "summary": "A month-by-month timeline of 60 of our top Google AI launches in 2026, including Gemini 4, Gemini Omni, Pixel 11, and more.",
+   "url": "https://blog.google/innovation-and-ai/technology/ai/google-announcements-recap-2026/",
+   "source": "Google AI Blog",
+   "category": "Artificial Intelligence",
+   "published": "2026-12-29T15:00:00.000Z"
+  },
+  {
+   "id": "8f5e311dbe36",
+   "title": "The latest AI news we announced in December 2026",
+   "summary": "Here are Google’s latest AI updates from December 2026",
+   "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026/",
+   "source": "Google AI Blog",
+   "category": "Artificial Intelligence",
+   "published": "2026-12-29T15:00:00.000Z"
+  },
+  {
+   "id": "d93225689c76",
+   "title": "CISA Adds Four Known Exploited Vulnerabilities to Catalog",
+   "summary": "CISA has added four new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2020-15175 Teclib GLPI Files or Directories Accessible to External Parties Vulnerability CVE-2026-52728 pluginsGLPI GenericObject Improper Control of Generatio",
+   "url": "https://www.cisa.gov/news-events/alerts/2026/12/29/cisa-adds-four-known-exploited-vulnerabilities-catalog",
+   "source": "CISA Advisories",
+   "category": "Cybersecurity",
+   "published": "2026-12-29T12:00:00.000Z"
+  },
   {
    "id": "f7fab74bd7a1",
    "title": "How will we know when we&#8217;ve found life beyond Earth?",
@@ -3528,155 +3600,83 @@
    "source": "arXiv cs.AI",
    "category": "AI Research",
    "published": "2026-12-29T05:00:00.000Z"
-  },
-  {
-   "id": "bb8576390767",
-   "title": "Inverse Forcing for World Action Modeling",
-   "summary": "arXiv:2612.44619v1 Announce Type: cross Abstract: World Action Models (WAMs) unify visual prediction and robotic control by jointly modeling future observations and actions. However, accurate forward prediction can rely on statistical patterns in demonstrations that are sufficient to reproduce famil",
-   "url": "https://arxiv.org/abs/2612.44619",
-   "source": "arXiv cs.AI",
-   "category": "Robotics and Automation",
-   "published": "2026-12-29T05:00:00.000Z"
-  },
-  {
-   "id": "e41273a38b6b",
-   "title": "GoodRUA: A Practical Recipe for Efficient Post-Training of Robot-Use Agents",
-   "summary": "arXiv:2612.44628v1 Announce Type: cross Abstract: Robot-use agents (RUAs) leverage the reasoning and coding capabilities of vision-language models to perform robotic manipulation through closed-loop interactions. While online reinforcement learning (RL) has shown promise in improving RUAs, low learn",
-   "url": "https://arxiv.org/abs/2612.44628",
-   "source": "arXiv cs.AI",
-   "category": "Robotics and Automation",
-   "published": "2026-12-29T05:00:00.000Z"
-  },
-  {
-   "id": "e22fec7b421e",
-   "title": "Go-MLLM-Bench: Perception, Decisions, and State Updates in $19\\times 19$ Go",
-   "summary": "arXiv:2612.44651v1 Announce Type: cross Abstract: Multimodal models are increasingly expected to act on what they see, but reading a scene, choosing an action from it and updating it after the action are different skills that one success rate mixes together. We introduce Go-MLLM-Bench, which pairs i",
-   "url": "https://arxiv.org/abs/2612.44651",
-   "source": "arXiv cs.AI",
-   "category": "AI Research",
-   "published": "2026-12-29T05:00:00.000Z"
-  },
-  {
-   "id": "79f0681bc28a",
-   "title": "Reduced DM-RS Overhead in 6G NTNs with EP2D Channel Prediction",
-   "summary": "arXiv:2612.44678v1 Announce Type: cross Abstract: Sixth-generation (6G) non-terrestrial networks promise ubiquitous coverage but operate under link-budget-limited spectral efficiency. Channel prediction emerges as a key technique to reduce pilot overhead at the 6G air interface, allowing the transmi",
-   "url": "https://arxiv.org/abs/2612.44678",
-   "source": "arXiv cs.AI",
-   "category": "AI Research",
-   "published": "2026-12-29T05:00:00.000Z"
-  },
-  {
-   "id": "38a268e65a09",
-   "title": "Internet of Artifacts: An Artifact-Centric Paradigm for Networked Autonomous AI Systems",
-   "summary": "arXiv:2612.44684v1 Announce Type: cross Abstract: Current infrastructures for autonomous AI systems organize collaboration around agents. Accordingly, significant research efforts are being devoted to enabling agent interconnection, coordination, and cooperation within emerging frameworks referred t",
-   "url": "https://arxiv.org/abs/2612.44684",
-   "source": "arXiv cs.AI",
-   "category": "AI Research",
-   "published": "2026-12-29T05:00:00.000Z"
-  },
-  {
-   "id": "e799dd4014a4",
-   "title": "Forget as if Never Learned: LLM Unlearning by Agentic Weight Programming",
-   "summary": "arXiv:2612.44693v1 Announce Type: cross Abstract: Unlearning should leave a language model as it would be had it never seen the forgotten data. We treat this as a causal question: learning the data is a treatment, and unlearning should remove exactly its effect. Every forgotten fact then has its own",
-   "url": "https://arxiv.org/abs/2612.44693",
-   "source": "arXiv cs.AI",
-   "category": "AI Research",
-   "published": "2026-12-29T05:00:00.000Z"
-  },
-  {
-   "id": "70579baba05c",
-   "title": "How Conversations About Values Influence Choices in Language Models",
-   "summary": "arXiv:2612.44708v1 Announce Type: cross Abstract: Malleability of language model responses to values expressed by users can be a two-edged sword. It allows alignment with user preferences, but can also allow influence to extend beyond the issue currently being discussed. We investigate whether value",
-   "url": "https://arxiv.org/abs/2612.44708",
-   "source": "arXiv cs.AI",
-   "category": "AI Research",
-   "published": "2026-12-29T05:00:00.000Z"
-  },
-  {
-   "id": "bf31382df968",
-   "title": "LLaDA3.0-Live: Listening, Speaking, and Delegating in Real-Time Full Duplex",
-   "summary": "arXiv:2612.44721v1 Announce Type: cross Abstract: We introduce LLaDA3.0-Live, an open-source full-duplex speech-to-speech model integrating a streaming audio encoder, a 7.9B mixture-of-experts language backbone Thinker (1.3B active), and an expressive streaming audio decoder (Talker). Designed for r",
-   "url": "https://arxiv.org/abs/2612.44721",
-   "source": "arXiv cs.AI",
-   "category": "AI Research",
-   "published": "2026-12-29T05:00:00.000Z"
   }
  ],
  "sources": {
   "aws-ml": {
    "ok": true,
    "count": 20,
-   "at": "2026-12-29T14:30:46.533Z"
+   "at": "2026-12-29T23:04:04.581Z"
   },
   "arxiv-ai": {
    "ok": true,
    "count": 904,
-   "at": "2026-12-29T14:30:46.534Z"
+   "at": "2026-12-29T23:04:04.582Z"
   },
   "huggingface": {
    "ok": true,
    "count": 100,
-   "at": "2026-12-29T14:30:46.532Z"
+   "at": "2026-12-29T23:04:04.580Z"
   },
   "github": {
    "ok": true,
    "count": 10,
-   "at": "2026-12-29T14:30:46.534Z"
+   "at": "2026-12-29T23:04:04.583Z"
   },
   "openai": {
    "ok": true,
    "count": 1492,
-   "at": "2026-12-29T14:30:46.504Z"
+   "at": "2026-12-29T23:04:04.557Z"
   },
   "meta-eng": {
    "ok": true,
    "count": 9,
-   "at": "2026-12-29T14:30:46.536Z"
+   "at": "2026-12-29T23:04:04.584Z"
   },
   "ars": {
    "ok": true,
    "count": 20,
-   "at": "2026-12-29T14:30:46.541Z"
+   "at": "2026-12-29T23:04:04.590Z"
   },
   "aws": {
    "ok": true,
    "count": 20,
-   "at": "2026-12-29T14:30:46.539Z"
+   "at": "2026-12-29T23:04:04.588Z"
   },
   "ieee": {
    "ok": true,
    "count": 30,
-   "at": "2026-12-29T14:30:46.541Z"
+   "at": "2026-12-29T23:04:04.589Z"
   },
   "mit-tr": {
    "ok": true,
    "count": 10,
-   "at": "2026-12-29T14:30:46.541Z"
+   "at": "2026-12-29T23:04:04.589Z"
   },
   "cloudflare": {
    "ok": true,
    "count": 20,
-   "at": "2026-12-29T14:30:46.540Z"
+   "at": "2026-12-29T23:04:04.588Z"
   },
   "cisa": {
    "ok": true,
    "count": 30,
-   "at": "2026-12-29T14:30:46.537Z"
+   "at": "2026-12-29T23:04:04.586Z"
   },
   "krebs": {
    "ok": true,
    "count": 10,
-   "at": "2026-12-29T14:30:46.538Z"
+   "at": "2026-12-29T23:04:04.586Z"
   },
   "google-ai": {
    "ok": true,
    "count": 20,
-   "at": "2026-12-29T14:30:46.531Z"
+   "at": "2026-12-29T23:04:04.579Z"
   },
   "android": {
    "ok": true,
    "count": 20,
-   "at": "2026-12-29T14:30:46.540Z"
+   "at": "2026-12-29T23:04:04.589Z"
   }
  }
 }
