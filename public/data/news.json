@@ -1,6 +1,24 @@
 {
- "updated": "2026-12-29T23:04:05.519Z",
+ "updated": "2026-12-30T04:51:45.914Z",
  "articles": [
+  {
+   "id": "46ddb5d571c3",
+   "title": "Happy 17th Birthday to KrebsOnSecurity.com",
+   "summary": "KrebsOnSecurity celebrates its 17th anniversary today! Congratulations on making it through a rather tumultuous year that ceaselessly tested us on nearly everything we've learned about security. Despite featuring far fewer stories than ever before, somehow this blog attracted a record number of eyeb",
+   "url": "https://krebsonsecurity.com/2026/12/happy-17th-birthday-to-krebsonsecurity-com/",
+   "source": "Krebs on Security",
+   "category": "Cybersecurity",
+   "published": "2026-12-29T23:17:21.000Z"
+  },
+  {
+   "id": "713421283257",
+   "title": "Teen Mentors Open the Door to STEM Research",
+   "summary": "Seventh-grader Tejaswini Adivi stood in front of a crowded Stata Center room in October and presented a research paper she’d co-authored on axonal degeneration at the IEEE MIT Undergraduate Research Technology Conference . Her mentor and co-author, 10th-grader Diana Soltani, presented with her. The ",
+   "url": "https://spectrum.ieee.org/teen-mentors-stem-research",
+   "source": "IEEE Spectrum",
+   "category": "AI Research",
+   "published": "2026-12-29T19:00:03.000Z"
+  },
   {
    "id": "42998fc41373",
    "title": "Reuse Layer: What compounds when AI engineers leave the room",
@@ -3582,101 +3600,83 @@
    "source": "arXiv cs.AI",
    "category": "Robotics and Automation",
    "published": "2026-12-29T05:00:00.000Z"
-  },
-  {
-   "id": "412893f539bf",
-   "title": "AdaPolar: Noise-Aware Polar Optimization for Deep Learning",
-   "summary": "arXiv:2612.44591v1 Announce Type: cross Abstract: A small singular value of a stochastic gradient can reflect either a weak, persistent learning signal or minibatch noise -- two cases calling for opposite updates. Because raw singular energy multiplies cross-batch persistence by directional scale, l",
-   "url": "https://arxiv.org/abs/2612.44591",
-   "source": "arXiv cs.AI",
-   "category": "AI Research",
-   "published": "2026-12-29T05:00:00.000Z"
-  },
-  {
-   "id": "dd67ce69f61e",
-   "title": "PrivRepair: Defending LLM Agents against Privacy Leakage in Multi-Skill Workflows via Task-Aware Bidirectional Tracing and Repair",
-   "summary": "arXiv:2612.44616v1 Announce Type: cross Abstract: When LLM agents combine specialized skills, intermediate outputs may contain both the findings needed for subsequent decisions and sensitive records. Cross-skill authorization ambiguity arises when users authorize each step of a workflow without spec",
-   "url": "https://arxiv.org/abs/2612.44616",
-   "source": "arXiv cs.AI",
-   "category": "AI Research",
-   "published": "2026-12-29T05:00:00.000Z"
   }
  ],
  "sources": {
   "aws-ml": {
    "ok": true,
    "count": 20,
-   "at": "2026-12-29T23:04:04.581Z"
+   "at": "2026-12-30T04:51:44.860Z"
   },
   "arxiv-ai": {
    "ok": true,
    "count": 904,
-   "at": "2026-12-29T23:04:04.582Z"
+   "at": "2026-12-30T04:51:44.861Z"
   },
   "huggingface": {
    "ok": true,
    "count": 100,
-   "at": "2026-12-29T23:04:04.580Z"
+   "at": "2026-12-30T04:51:44.858Z"
   },
   "github": {
    "ok": true,
    "count": 10,
-   "at": "2026-12-29T23:04:04.583Z"
+   "at": "2026-12-30T04:51:44.862Z"
   },
   "openai": {
    "ok": true,
    "count": 1492,
-   "at": "2026-12-29T23:04:04.557Z"
+   "at": "2026-12-30T04:51:44.826Z"
   },
   "meta-eng": {
    "ok": true,
    "count": 9,
-   "at": "2026-12-29T23:04:04.584Z"
+   "at": "2026-12-30T04:51:44.864Z"
   },
   "ars": {
    "ok": true,
    "count": 20,
-   "at": "2026-12-29T23:04:04.590Z"
+   "at": "2026-12-30T04:51:44.871Z"
   },
   "aws": {
    "ok": true,
    "count": 20,
-   "at": "2026-12-29T23:04:04.588Z"
+   "at": "2026-12-30T04:51:44.868Z"
   },
   "ieee": {
    "ok": true,
    "count": 30,
-   "at": "2026-12-29T23:04:04.589Z"
+   "at": "2026-12-30T04:51:44.870Z"
   },
   "mit-tr": {
    "ok": true,
    "count": 10,
-   "at": "2026-12-29T23:04:04.589Z"
+   "at": "2026-12-30T04:51:44.870Z"
   },
   "cloudflare": {
    "ok": true,
    "count": 20,
-   "at": "2026-12-29T23:04:04.588Z"
+   "at": "2026-12-30T04:51:44.869Z"
   },
   "cisa": {
    "ok": true,
    "count": 30,
-   "at": "2026-12-29T23:04:04.586Z"
+   "at": "2026-12-30T04:51:44.865Z"
   },
   "krebs": {
    "ok": true,
    "count": 10,
-   "at": "2026-12-29T23:04:04.586Z"
+   "at": "2026-12-30T04:51:44.866Z"
   },
   "google-ai": {
    "ok": true,
    "count": 20,
-   "at": "2026-12-29T23:04:04.579Z"
+   "at": "2026-12-30T04:51:44.857Z"
   },
   "android": {
    "ok": true,
    "count": 20,
-   "at": "2026-12-29T23:04:04.589Z"
+   "at": "2026-12-30T04:51:44.869Z"
   }
  }
 }
