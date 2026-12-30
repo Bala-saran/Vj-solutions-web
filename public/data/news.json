@@ -1,6 +1,69 @@
 {
- "updated": "2026-12-30T13:39:16.389Z",
+ "updated": "2026-12-30T23:15:53.969Z",
  "articles": [
+  {
+   "id": "3e6002aa0527",
+   "title": "How Senpex built a logistics MCP server on Amazon Bedrock AgentCore",
+   "summary": "Senpex, a last-mile delivery platform across the US and Canada, built a self-serve logistics agent on Amazon Bedrock AgentCore. Dispatchers now query live operational data in plain language, often in under 60 seconds, and driver performance reports generate automatically. See how New Math Data built",
+   "url": "https://aws.amazon.com/blogs/machine-learning/how-senpex-built-a-logistics-mcp-server-on-amazon-bedrock-agentcore/",
+   "source": "AWS Machine Learning Blog",
+   "category": "Machine Learning",
+   "published": "2026-12-30T19:26:23.000Z"
+  },
+  {
+   "id": "292bf4b3ca38",
+   "title": "Dropbox transforms product launch process with AWS Quick",
+   "summary": "Learn how Dropbox used AWS Quick to automate product launch readiness. The Launch Readiness Content Orchestration Platform (LRCOP) replaces a 40-hour manual process of compiling release notes, FAQs, and support guides from more than 20 systems with an AI pipeline built on AWS Quick Flows and Knowled",
+   "url": "https://aws.amazon.com/blogs/machine-learning/dropbox-transforms-product-launch-process-with-aws-quick/",
+   "source": "AWS Machine Learning Blog",
+   "category": "Cloud Computing",
+   "published": "2026-12-30T16:32:47.000Z"
+  },
+  {
+   "id": "dcde6eacf214",
+   "title": "From first sign-in to working app: AWS Quick User Group – Bengaluru",
+   "summary": "Recap of the first AWS Quick User Group meetup in India and the APAC region, held in Bengaluru on October 13, 2026. Ninety-nine attendees, most seeing agentic AI for the first time, each built a working app in one afternoon. See how a consultant uses AWS Quick each week, what beginners built, and ho",
+   "url": "https://aws.amazon.com/blogs/machine-learning/from-first-sign-in-to-working-app-aws-quick-user-group-bengaluru/",
+   "source": "AWS Machine Learning Blog",
+   "category": "Cloud Computing",
+   "published": "2026-12-30T16:30:52.000Z"
+  },
+  {
+   "id": "38fd1b18e825",
+   "title": "Coding agents, automation, and Git under the hood: Top blog posts of 2026",
+   "summary": "Revisit the stories GitHub Blog readers turned to for building with agents and automating the busywork. The post Coding agents, automation, and Git under the hood: Top blog posts of 2026 appeared first on The GitHub Blog .",
+   "url": "https://blog.github.com/ai-and-ml/generative-ai/coding-agents-automation-and-git-under-the-hood-top-blog-posts-of-2026/",
+   "source": "GitHub Blog",
+   "category": "Robotics and Automation",
+   "published": "2026-12-30T16:00:00.000Z"
+  },
+  {
+   "id": "1d9594aaa21e",
+   "title": "11 Engineering Milestones to Expect in 2027",
+   "summary": "Sunlike Fusion Reactors Practical fusion reactors have been an elusive goal for decades. But in 2027, two test facilities may finally demonstrate net energy generation. In Devens, Mass., Commonwealth Fusion Systems plans to switch on its Sparc test reactor. If successful, it will be the first fusion",
+   "url": "https://spectrum.ieee.org/engineering-milestones-in-2027",
+   "source": "IEEE Spectrum",
+   "category": "Robotics and Automation",
+   "published": "2026-12-30T15:00:03.000Z"
+  },
+  {
+   "id": "0b12f0f16bec",
+   "title": "Top Tech 2027",
+   "summary": "2026 will go down as one of the weirder years in tech. On the doorstep of 2027, nobody is quite sure what to expect. But let’s make a few predictions nonetheless. Much of the activity this year will revolve around either keeping the AI boom going—like power-grid-aware data centers and faster and che",
+   "url": "https://spectrum.ieee.org/special-reports/top-tech-2027/",
+   "source": "IEEE Spectrum",
+   "category": "Robotics and Automation",
+   "published": "2026-12-30T13:51:35.000Z"
+  },
+  {
+   "id": "bb6d18169a65",
+   "title": "CISA Adds Eight Known Exploited Vulnerabilities to Catalog",
+   "summary": "CISA has added eight new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2026-13403 Trellix HX Console Server-Side Request Forgery Vulnerability CVE-2026-94182 PaperCut NG/MF Weak Authentication Vulnerability CVE-2026-107101 Trelli",
+   "url": "https://www.cisa.gov/news-events/alerts/2026/12/30/cisa-adds-eight-known-exploited-vulnerabilities-catalog",
+   "source": "CISA Advisories",
+   "category": "Cybersecurity",
+   "published": "2026-12-30T12:00:00.000Z"
+  },
   {
    "id": "443f8329e5c1",
    "title": "Job titles of the future: Neural implant trainer",
@@ -3537,146 +3600,83 @@
    "source": "arXiv cs.AI",
    "category": "AI Research",
    "published": "2026-12-29T05:00:00.000Z"
-  },
-  {
-   "id": "5ea308d74057",
-   "title": "Kanon: Infrastructure-Level Recursive Self-Improvement for LLM Accelerator Kernels",
-   "summary": "arXiv:2612.41831v1 Announce Type: new Abstract: Vendor kernel libraries for emerging AI accelerators struggle to keep pace with evolving LLM architectures. Across eight open-weight LLMs and VLMs on two Ascend NPU generations, 51% to 61% of device compute time falls outside linear projections and sta",
-   "url": "https://arxiv.org/abs/2612.41831",
-   "source": "arXiv cs.AI",
-   "category": "AI Research",
-   "published": "2026-12-29T05:00:00.000Z"
-  },
-  {
-   "id": "a0df70cdcc90",
-   "title": "Rethinking Rubric-Based Reinforcement Learning through Process Supervision",
-   "summary": "arXiv:2612.41847v1 Announce Type: new Abstract: Reinforcement learning with rubric-based rewards is widely used to post-train large language models (LLMs) on tasks without verifiable answers. However, outcome-level rewards can encourage reward hacking, leading to unnecessarily long and heavily struc",
-   "url": "https://arxiv.org/abs/2612.41847",
-   "source": "arXiv cs.AI",
-   "category": "AI Research",
-   "published": "2026-12-29T05:00:00.000Z"
-  },
-  {
-   "id": "84551772ccbe",
-   "title": "Clotho-v1.x: Harness Learning as World Model Refinement from Expert Feedback",
-   "summary": "arXiv:2612.41867v1 Announce Type: new Abstract: Life scientists need to turn scientific questions and data into reliable analyses, but assembling specialised tools and managing computational workflows remain substantial barriers. We introduce Clotho, a scalable and evolving agentic workbench for the",
-   "url": "https://arxiv.org/abs/2612.41867",
-   "source": "arXiv cs.AI",
-   "category": "AI Research",
-   "published": "2026-12-29T05:00:00.000Z"
-  },
-  {
-   "id": "11a41ff256b3",
-   "title": "APUS-Reflex4-10M: A Unified Foundation Architecture for Zero-CoT Multimodal Decision Modeling at 10M-Token Scale",
-   "summary": "arXiv:2612.41873v1 Announce Type: new Abstract: Autonomous agents face three structural barriers under monolithic serving: (i) generation-decision interference when fine-tuning a generalist backbone on structured decisions; (ii) chain-of-thought (CoT) tail latency and overthinking on perceptual or i",
-   "url": "https://arxiv.org/abs/2612.41873",
-   "source": "arXiv cs.AI",
-   "category": "AI Research",
-   "published": "2026-12-29T05:00:00.000Z"
-  },
-  {
-   "id": "2c3d034ad087",
-   "title": "Scaling Physical Intelligence through Verifiable Experience",
-   "summary": "arXiv:2612.41881v1 Announce Type: new Abstract: Deploying physical intelligence in the real world faces a practical dilemma. End-to-end policies demand massive demonstration data whenever tasks change, whereas running frontier models live in the control loop introduces latency and recurring API bill",
-   "url": "https://arxiv.org/abs/2612.41881",
-   "source": "arXiv cs.AI",
-   "category": "AI Research",
-   "published": "2026-12-29T05:00:00.000Z"
-  },
-  {
-   "id": "32d76ed8ce23",
-   "title": "Numerical Marginal Decoding for Video Temporal Grounding",
-   "summary": "arXiv:2612.41914v1 Announce Type: new Abstract: Multimodal large language models (MLLMs) generate timestamps for video temporal grounding as discrete token sequences and decode them greedily to maximize token-level likelihood. Yet temporal grounding necessitates continuous numerical timestamps, and ",
-   "url": "https://arxiv.org/abs/2612.41914",
-   "source": "arXiv cs.AI",
-   "category": "AI Research",
-   "published": "2026-12-29T05:00:00.000Z"
-  },
-  {
-   "id": "77ad46a1330b",
-   "title": "Flow-Driven Multi-Property Optimization with Preference-Conditioned Hypernetworks for Novel Crystal Material Discovery",
-   "summary": "arXiv:2612.41922v1 Announce Type: new Abstract: Crystalline materials underpin technological advances in numerous fields, yet discovering candidates that simultaneously satisfy multiple desired properties remains challenging. Deep generative models can learn from massive material data, but they are ",
-   "url": "https://arxiv.org/abs/2612.41922",
-   "source": "arXiv cs.AI",
-   "category": "AI Research",
-   "published": "2026-12-29T05:00:00.000Z"
   }
  ],
  "sources": {
   "aws-ml": {
    "ok": true,
    "count": 20,
-   "at": "2026-12-30T13:39:15.733Z"
+   "at": "2026-12-30T23:15:53.118Z"
   },
   "arxiv-ai": {
    "ok": true,
    "count": 358,
-   "at": "2026-12-30T13:39:15.734Z"
+   "at": "2026-12-30T23:15:53.119Z"
   },
   "huggingface": {
    "ok": true,
    "count": 100,
-   "at": "2026-12-30T13:39:15.732Z"
+   "at": "2026-12-30T23:15:53.117Z"
   },
   "github": {
    "ok": true,
    "count": 10,
-   "at": "2026-12-30T13:39:15.736Z"
+   "at": "2026-12-30T23:15:53.120Z"
   },
   "openai": {
    "ok": true,
    "count": 1492,
-   "at": "2026-12-30T13:39:15.709Z"
+   "at": "2026-12-30T23:15:53.083Z"
   },
   "meta-eng": {
    "ok": true,
    "count": 9,
-   "at": "2026-12-30T13:39:15.737Z"
+   "at": "2026-12-30T23:15:53.123Z"
   },
   "ars": {
    "ok": true,
    "count": 20,
-   "at": "2026-12-30T13:39:15.742Z"
+   "at": "2026-12-30T23:15:53.129Z"
   },
   "aws": {
    "ok": true,
    "count": 20,
-   "at": "2026-12-30T13:39:15.740Z"
+   "at": "2026-12-30T23:15:53.126Z"
   },
   "ieee": {
    "ok": true,
    "count": 30,
-   "at": "2026-12-30T13:39:15.742Z"
+   "at": "2026-12-30T23:15:53.129Z"
   },
   "mit-tr": {
    "ok": true,
    "count": 10,
-   "at": "2026-12-30T13:39:15.741Z"
+   "at": "2026-12-30T23:15:53.128Z"
   },
   "cloudflare": {
    "ok": true,
    "count": 20,
-   "at": "2026-12-30T13:39:15.740Z"
+   "at": "2026-12-30T23:15:53.127Z"
   },
   "cisa": {
    "ok": true,
    "count": 30,
-   "at": "2026-12-30T13:39:15.738Z"
+   "at": "2026-12-30T23:15:53.124Z"
   },
   "krebs": {
    "ok": true,
    "count": 10,
-   "at": "2026-12-30T13:39:15.738Z"
+   "at": "2026-12-30T23:15:53.124Z"
   },
   "google-ai": {
    "ok": true,
    "count": 20,
-   "at": "2026-12-30T13:39:15.732Z"
+   "at": "2026-12-30T23:15:53.116Z"
   },
   "android": {
    "ok": true,
    "count": 20,
-   "at": "2026-12-30T13:39:15.741Z"
+   "at": "2026-12-30T23:15:53.128Z"
   }
  }
 }
