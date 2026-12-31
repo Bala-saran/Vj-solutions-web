@@ -1,6 +1,15 @@
 {
- "updated": "2026-12-30T23:15:53.969Z",
+ "updated": "2026-12-31T04:56:06.720Z",
  "articles": [
+  {
+   "id": "b712c759b280",
+   "title": "Amazon SageMaker Optimized Generative AI inference recommendations are now available on your Amazon SageMaker HyperPod clusters",
+   "summary": "Amazon SageMaker AI inference recommendations now run on your Amazon SageMaker HyperPod clusters. A recommendation job benchmarks candidate serving configurations on a node it adds to your cluster, against your own traffic, and returns a ranked, deployment-ready Kubernetes manifest for each one.",
+   "url": "https://aws.amazon.com/blogs/machine-learning/amazon-sagemaker-optimized-generative-ai-inference-recommendations-are-now-available-on-your-amazon-sagemaker-hyperpod-clusters/",
+   "source": "AWS Machine Learning Blog",
+   "category": "AI Research",
+   "published": "2026-12-30T23:30:18.000Z"
+  },
   {
    "id": "3e6002aa0527",
    "title": "How Senpex built a logistics MCP server on Amazon Bedrock AgentCore",
@@ -3591,92 +3600,83 @@
    "source": "arXiv cs.AI",
    "category": "AI Research",
    "published": "2026-12-29T05:00:00.000Z"
-  },
-  {
-   "id": "e691137e317b",
-   "title": "SOLAR-MA: Automated ReAct with Planning-Time Determinism and Bounded Repair",
-   "summary": "arXiv:2612.41797v1 Announce Type: new Abstract: Large language model (LLM) agents remain expensive and brittle on long-horizon tasks that combine transient tool failures, missing capabilities, conflicting inputs, and multi-step tool use. Standard ReAct asks the model to decide the next action after ",
-   "url": "https://arxiv.org/abs/2612.41797",
-   "source": "arXiv cs.AI",
-   "category": "AI Research",
-   "published": "2026-12-29T05:00:00.000Z"
   }
  ],
  "sources": {
   "aws-ml": {
    "ok": true,
    "count": 20,
-   "at": "2026-12-30T23:15:53.118Z"
+   "at": "2026-12-31T04:56:05.857Z"
   },
   "arxiv-ai": {
    "ok": true,
    "count": 358,
-   "at": "2026-12-30T23:15:53.119Z"
+   "at": "2026-12-31T04:56:05.858Z"
   },
   "huggingface": {
    "ok": true,
    "count": 100,
-   "at": "2026-12-30T23:15:53.117Z"
+   "at": "2026-12-31T04:56:05.856Z"
   },
   "github": {
    "ok": true,
    "count": 10,
-   "at": "2026-12-30T23:15:53.120Z"
+   "at": "2026-12-31T04:56:05.860Z"
   },
   "openai": {
    "ok": true,
    "count": 1492,
-   "at": "2026-12-30T23:15:53.083Z"
+   "at": "2026-12-31T04:56:05.823Z"
   },
   "meta-eng": {
    "ok": true,
    "count": 9,
-   "at": "2026-12-30T23:15:53.123Z"
+   "at": "2026-12-31T04:56:05.862Z"
   },
   "ars": {
    "ok": true,
    "count": 20,
-   "at": "2026-12-30T23:15:53.129Z"
+   "at": "2026-12-31T04:56:05.869Z"
   },
   "aws": {
    "ok": true,
    "count": 20,
-   "at": "2026-12-30T23:15:53.126Z"
+   "at": "2026-12-31T04:56:05.865Z"
   },
   "ieee": {
    "ok": true,
    "count": 30,
-   "at": "2026-12-30T23:15:53.129Z"
+   "at": "2026-12-31T04:56:05.868Z"
   },
   "mit-tr": {
    "ok": true,
    "count": 10,
-   "at": "2026-12-30T23:15:53.128Z"
+   "at": "2026-12-31T04:56:05.868Z"
   },
   "cloudflare": {
    "ok": true,
    "count": 20,
-   "at": "2026-12-30T23:15:53.127Z"
+   "at": "2026-12-31T04:56:05.866Z"
   },
   "cisa": {
    "ok": true,
    "count": 30,
-   "at": "2026-12-30T23:15:53.124Z"
+   "at": "2026-12-31T04:56:05.863Z"
   },
   "krebs": {
    "ok": true,
    "count": 10,
-   "at": "2026-12-30T23:15:53.124Z"
+   "at": "2026-12-31T04:56:05.864Z"
   },
   "google-ai": {
    "ok": true,
    "count": 20,
-   "at": "2026-12-30T23:15:53.116Z"
+   "at": "2026-12-31T04:56:05.855Z"
   },
   "android": {
    "ok": true,
    "count": 20,
-   "at": "2026-12-30T23:15:53.128Z"
+   "at": "2026-12-31T04:56:05.867Z"
   }
  }
 }
