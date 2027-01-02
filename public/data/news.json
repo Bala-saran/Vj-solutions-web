@@ -1,6 +1,15 @@
 {
- "updated": "2027-01-01T23:14:44.536Z",
+ "updated": "2027-01-02T04:46:23.967Z",
  "articles": [
+  {
+   "id": "2c030d42b5d9",
+   "title": "The Trillion-Dollar Dead Heat in R&D Spending",
+   "summary": "The two largest economies in the world are those of the United States and China, whose economy overtook Japan’s around 2010. Not surprisingly, the U.S. and China are the two largest spenders on research and development. In fact, the two spent almost the exact same amount on R&D in 2024, if you corre",
+   "url": "https://spectrum.ieee.org/rd-spending",
+   "source": "IEEE Spectrum",
+   "category": "Robotics and Automation",
+   "published": "2027-01-01T14:00:02.000Z"
+  },
   {
    "id": "e4da0e864a27",
    "title": "Until breathing feels good",
@@ -3591,92 +3600,83 @@
    "source": "arXiv cs.AI",
    "category": "AI Research",
    "published": "2026-12-31T05:00:00.000Z"
-  },
-  {
-   "id": "1b44debd6c91",
-   "title": "Context-Aware LLM Agents as World-to-Game Bridges for Solving Open Games",
-   "summary": "arXiv:2612.48435v1 Announce Type: new Abstract: Game theory underpins many high-stakes applications---security, defense, resource allocation, auctions, and negotiation---yet practical deployment is blocked by a fundamental tension: models faithful enough to capture reality are typically intractable,",
-   "url": "https://arxiv.org/abs/2612.48435",
-   "source": "arXiv cs.AI",
-   "category": "AI Research",
-   "published": "2026-12-31T05:00:00.000Z"
   }
  ],
  "sources": {
   "aws-ml": {
    "ok": true,
    "count": 20,
-   "at": "2027-01-01T23:14:43.347Z"
+   "at": "2027-01-02T04:46:23.058Z"
   },
   "arxiv-ai": {
    "ok": true,
    "count": 334,
-   "at": "2027-01-01T23:14:43.348Z"
+   "at": "2027-01-02T04:46:23.059Z"
   },
   "huggingface": {
    "ok": true,
    "count": 100,
-   "at": "2027-01-01T23:14:43.346Z"
+   "at": "2027-01-02T04:46:23.057Z"
   },
   "github": {
    "ok": true,
    "count": 10,
-   "at": "2027-01-01T23:14:43.349Z"
+   "at": "2027-01-02T04:46:23.060Z"
   },
   "openai": {
    "ok": true,
    "count": 1492,
-   "at": "2027-01-01T23:14:43.320Z"
+   "at": "2027-01-02T04:46:23.031Z"
   },
   "meta-eng": {
    "ok": true,
    "count": 9,
-   "at": "2027-01-01T23:14:43.351Z"
+   "at": "2027-01-02T04:46:23.062Z"
   },
   "ars": {
    "ok": true,
    "count": 20,
-   "at": "2027-01-01T23:14:43.356Z"
+   "at": "2027-01-02T04:46:23.067Z"
   },
   "aws": {
    "ok": true,
    "count": 20,
-   "at": "2027-01-01T23:14:43.353Z"
+   "at": "2027-01-02T04:46:23.065Z"
   },
   "ieee": {
    "ok": true,
    "count": 30,
-   "at": "2027-01-01T23:14:43.355Z"
+   "at": "2027-01-02T04:46:23.067Z"
   },
   "mit-tr": {
    "ok": true,
    "count": 10,
-   "at": "2027-01-01T23:14:43.355Z"
+   "at": "2027-01-02T04:46:23.066Z"
   },
   "cloudflare": {
    "ok": true,
    "count": 20,
-   "at": "2027-01-01T23:14:43.354Z"
+   "at": "2027-01-02T04:46:23.065Z"
   },
   "cisa": {
    "ok": true,
    "count": 30,
-   "at": "2027-01-01T23:14:43.352Z"
+   "at": "2027-01-02T04:46:23.062Z"
   },
   "krebs": {
    "ok": true,
    "count": 10,
-   "at": "2027-01-01T23:14:43.352Z"
+   "at": "2027-01-02T04:46:23.063Z"
   },
   "google-ai": {
    "ok": true,
    "count": 20,
-   "at": "2027-01-01T23:14:43.345Z"
+   "at": "2027-01-02T04:46:23.056Z"
   },
   "android": {
    "ok": true,
    "count": 20,
-   "at": "2027-01-01T23:14:43.354Z"
+   "at": "2027-01-02T04:46:23.066Z"
   }
  }
 }
